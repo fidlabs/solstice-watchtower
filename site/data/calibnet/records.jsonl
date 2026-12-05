@@ -4473,3 +4473,7 @@
 {"kind":"read","epoch":4302200,"time":"2026-12-04T13:53:00.000Z","quarter":68,"source":"SRA","name":"SRA fpvOf(67, 0x22B1a2668fbFcb38AaD33E2d1e0b157216a22421)","fields":{"fpv":{"usd":"0"}}}
 {"kind":"read","epoch":4302920,"time":"2026-12-04T19:53:00.000Z","quarter":68,"source":"SRA","name":"SRA aggregatedFilecoinPayVolume(67)","fields":{"usd":"0"}}
 {"kind":"message","epoch":4303006,"time":"2026-12-04T20:36:00.000Z","quarter":68,"source":"SRA","name":"submitShares","fields":{"q":"67"},"from":"0xff000000000000000000000000000000000312ea","ok":true,"tx":"0xef33ca94ad534802ddb061f29b64a0894c984a102d245a900645ceadf0f06a7a","raw":{"input":"0x6e78e1d50000000000000000000000000000000000000000000000000000000000000043"}}
+{"kind":"read","epoch":4305043,"time":"2026-12-05T13:34:30.000Z","quarter":69,"source":"SRA","name":"SRA aggregatedFilecoinPayVolume(68)","fields":{"reverted":"NotBound(68)"}}
+{"kind":"read","epoch":4305043,"time":"2026-12-05T13:34:30.000Z","quarter":69,"source":"SRA","name":"SRA fpvOf(68, 0xfF0000000000000000000000000000000000005a)","fields":{"fpv":{"usd":"0"}}}
+{"kind":"read","epoch":4305043,"time":"2026-12-05T13:34:30.000Z","quarter":69,"source":"SRA","name":"SRA fpvOf(68, 0x72ad7C4d27fC9C2bDF8fde34ddd9BcbE34648AF3)","fields":{"fpv":{"usd":"0"}}}
+{"kind":"read","epoch":4305043,"time":"2026-12-05T13:34:30.000Z","quarter":69,"source":"SRA","name":"SRA fpvOf(68, 0x22B1a2668fbFcb38AaD33E2d1e0b157216a22421)","fields":{"fpv":{"usd":"0"}}}
