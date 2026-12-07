@@ -4,7 +4,7 @@ Approved by Irene 2026-09-17. Scope issue: https://github.com/filecoin-project/s
 
 ## What it is
 
-A reader runs every 10 minutes against calibnet and appends what it finds to a public record.
+A reader runs every hour against calibnet and mainnet and appends what it finds to a public record.
 One page shows that record in three parts:
 
 1. Queued writes: every write waiting in the f02 pending-write queue, with its decoded payload,
@@ -108,7 +108,7 @@ calls from a web page (`access-control-allow-origin: *`, checked 2026-09-18 on t
   message was checked by hand on Filfox: height 4078418, status OK, method `CreateExternal`.
 - First real f02 data, 2026-09-18: the reader was run once over butterflynet "alpha" (lotus-infra issue #1654;
   genesis 2026-09-17 20:04 UTC, FIP-0118 active from epoch 90, rvagg's test run; overwritten by a reset the same
-  evening), with the ok of BigLep (lotus-infra PR #1655). 318 records, kept in `site/data/butterfly-alpha/` as
+  evening), with the ok of BigLep (lotus-infra PR #1655). 318 records, kept in `archive/butterfly-alpha/` as
   the only copy, shown as the page's view `?data=butterfly-alpha`. What it proved on real data: the decoding of
   the state behind `streams_root` (three streams, share maps, accrued amounts); messages sent to f02 itself
   (7 `Claim`, 3 `SetShares`, 1 `ReplaceAddress`); the two-multisig pattern (`Submitted`, `Approved`, `Rejected`);
@@ -197,7 +197,7 @@ of 2026-09-21 went to the old SRA and must be sent again on the new one.
 Decisions (Irene, 2026-09-23):
 
 - `config/calibnet.json` points to the new contracts, from epoch 4092521 (three before the new SRA deployment); the
-  record of the first deployment is frozen in `site/data/calibnet-2026-09-17/` and the page shows it as the last group
+  record of the first deployment is frozen in `calibnet-2026-09-17/` on the `data` branch and the page shows it as the last group
   of the calibnet history, with a note. One calibnet view, not two.
 - A `mainnet` view from day one: the same two addresses were deployed on mainnet on 2026-09-22 (SRA at epoch 6393228,
   SWA at 6393232); `deployments.json` carries `activationEpoch` 6450120, but the mainnet upgrade date is not confirmed
@@ -242,56 +242,118 @@ Decisions (Irene, 2026-09-23):
 > FIP-0118 §2.2's; quarter Q binds inside quarter Q+1.
 
 Irene's ask: a second, independent cranker, so the two permissionless calls do not depend on one system.
-A step of the read workflow runs it on calibnet after the readers:
+A step of the read workflow runs it after the readers, for calibnet and mainnet:
 
 - What it sends: `submitShares(q)` on the SRA for a bound quarter the SRA has not submitted
   (`lastSubmittedQuarter` from the SRA's `QUARTER_SLOT`), and `quarterlyGateCheck()` on the SWA when the
   quarter it reads (`lastCheckedQuarter + 1`, from `GATE_PARAMS_SLOT`) is bound and `steps < 8`.
-- Simulate first: every call is tried with `eth_call`; a call that would revert is not sent (the reason is logged).
+- Simulate first: every call is tried with `Filecoin.StateCall`, as the exact message that would be sent; a call
+  that would revert is not sent (the revert data is decoded with the contracts' ABI and logged).
 - Backup, not a race: a call is sent only when its simulation has passed for `crankDelayEpochs` (60 = 30 minutes),
   so the primary cranker (decentramike/solstice-cranker) has time to act. The first passing epoch is kept in
   `site/data/calibnet/crank.json`, committed with the record.
-- The key: repository secret `CRANK_KEY`, a calibnet MetaMask account with tFIL and no other use; without it the
-  step is a dry run. The run refuses a key whose address is not the configured `cranker (watchtower backup)` wallet.
+- The key: see "One sender per network" below. The run refuses a key whose address is not the configured
+  `sender (watchtower backup)` wallet.
 - Mainnet (2026-10-15, Irene's decision): the cranker and the Claim keeper run for `config/mainnet.json` too, with
-  their own secrets `CRANK_KEY_MAINNET` (f410) and `CLAIM_KEY_MAINNET` (f1), real FIL, and a one-day delay
-  (`crankDelayEpochs` 2880) before a crank is sent. Dry runs until the secrets and the wallet addresses are in place.
+  real FIL and a one-day delay (`crankDelayEpochs` 2880) before a crank is sent.
 - The daily `Claim` is a second step, `bin/claim.js` (2026-10-12): once a day it reads the f02 state, lists every
   wallet in a live stream's share map or payable rows and every tombstone's payable rows, simulates `Claim(id,
 wallets)` per stream with `Filecoin.StateCall`, and sends only a batch that would pay something. `Claim` is a native
-  f02 message, so its key is a separate f1 account (repository secret `CLAIM_KEY`; the run checks that the key's
-  address is the configured `claimer (watchtower backup)` wallet, after a secret mix-up on 2026-10-12). A backup: Claims
-  are already sent on calibnet from another f1 address (t15gfg…), daily for A's wallet; the public solstice-cranker
-  repo has no Claim step, so who sends them is not known here. State: `site/data/calibnet/claim.json`.
+  f02 message, so it needs an f1 (or f3) sender; the run checks that the key's address is the configured sender, after
+  a secret mix-up on 2026-10-12. A backup: Claims are already sent on calibnet from another f1 address (t15gfg…),
+  daily for A's wallet; the public solstice-cranker repo has no Claim step, so who sends them is not known here.
+  State: `site/data/calibnet/claim.json`.
 - Limit: both crankers run on GitHub Actions. They differ in code, key, operator and trigger, but a GitHub outage
   stops both; said to Phi-rjan for the operational setup.
+
+### One sender per network (2026-11)
+
+Until 2026-11 each network had two watchtower accounts: an f410 (MetaMask) account for the crank, which signed
+Ethereum transactions with viem (secrets `CRANK_KEY`, `CRANK_KEY_MAINNET`), and an f1 account for the Claim, which
+signed native messages (`CLAIM_KEY`, `CLAIM_KEY_MAINNET`). Two balances to watch and top up per network, four
+secrets. An f1 can do both: a native message with method InvokeEVM (3844450837) and the calldata as one CBOR byte
+string for params is how Lotus itself carries an Ethereum call, and Irene checked on mainnet (FilOzone/infra#400,
+2026-11-11) that the f1 Claim account's InvokeEVM read of the SRA gave the same result as `eth_call`. The two crank
+calls are permissionless, so the sender does not matter to the contracts. So:
+
+- One f1 account per network, label `sender (watchtower backup)` in the config's `wallets`; its key is the
+  repository secret `SENDER_KEY_CALIBRATION` or `SENDER_KEY_MAINNET`, passed to both steps as `SENDER_KEY`
+  (`lib/sender.js` holds what the two steps share).
+- `bin/newkey.js mainnet|calibration` makes the key, run by a person in their own terminal: it sets the secret with
+  `gh secret set` (the key on stdin), copies the key to the clipboard for 1Password and prints only the address.
+  It refuses to replace an existing secret without `--overwrite`.
+- Dry runs: no secret, a `PLACEHOLDER` address in the config, or a sender with no FIL (it has no actor until its
+  first incoming FIL, and `Filecoin.StateCall` refuses a sender without one). Until the sender has FIL, the
+  simulations run as the f099 burn account, which every network has; the result is the same for permissionless calls.
+- The record shows the crank messages as before: Lotus lists a native message to a contract in the Ethereum block
+  view, with the f1's ID-masked `0xff…` address as `from` (checked 2026-11-11 on a mainnet message).
+- Moving the old FIL (done 2026-11-11, PR #7; the workflow and script were removed afterwards and are in the git
+  history): a one-time workflow (`.github/workflows/sweep.yml`, `bin/sweep.js`) sent each old account's FIL, minus gas,
+  to the new sender: first the old f1 (a native send, which creates the new account's actor), then the old f410
+  through the FilForwarder contract (`0x2B3ef6906429b580b7b2080de5CA893BC282c225`, same code on mainnet and calibnet,
+  checked 2026-11-11), since an Ethereum transaction cannot name an f1 address. Calibnet: 99.999968 + 104.999909 tFIL
+  ([run](https://github.com/FilOzone/solstice-watchtower/actions/runs/43103406130)); mainnet: 0.999969 + 1.499999 FIL
+  ([run](https://github.com/FilOzone/solstice-watchtower/actions/runs/43104066847)). The old secrets `CRANK_KEY`,
+  `CLAIM_KEY`, `CRANK_KEY_MAINNET` and `CLAIM_KEY_MAINNET` were deleted after that.
+
+> **FIDL fork (2026-12, merge of FilOzone/main).** The fork takes the one f1 sender and keeps its own safety layer on
+> top: no state files (the crank delay from the binding epoch, the Claim interval from the record), the fee caps
+> (`lib/sender.js` now prepares a message before signing, so `maxFee` is checked first), the chain id check, alerts
+> and exit codes. Crank and Claim share the account, so a message of ours still pending makes a step skip to the next
+> run instead of stacking on top or failing (`pendingCount`). The keys are `SENDER_KEY_MAINNET` and
+> `SENDER_KEY_CALIBRATION` in the `production` environment, read only by the `backup` job. The sweep above moved
+> FilOzone's accounts; FIDL's four CRANK/CLAIM secrets were never set, so nothing needed moving. FilOzone's sender
+> addresses are labelled `sender (FilOz watchtower)` in the configs, so their backup's messages are recognised.
+
+## Sector upgrades (`bin/upgrades.js`, 2026-11-10)
+
+Molly's question (2026-11-10): how many SPs converted committed-capacity sectors to the 10x quality, and how much extra
+FIL they locked. FIP-0118 §1.2 adds the miner method `UpgradeSectorQuality` (37) for this; it emits no event (decided
+2026-08-25), so the trace is the message and its two subcalls into f04: `UpdateClaimedPower` (the QAP added, bytes) and
+`UpdatePledgeTotal` (the pledge added, attoFIL). No public dashboard shows this, so a workflow step collects it from
+Filfox's public API (`/message/list?method=UpgradeSectorQuality`, `/message/<cid>/subcalls`, `/address/<miner>` for the
+owner and sector size) into `site/data/mainnet/upgrades.json`, cached per message cid; a failed read keeps the last
+file and the page says what could not be read. A message replaced by another with the same nonce shows in Filfox's list
+with no receipt; its old cid is kept under `replaced` and only the replacement is counted. Part 4 of the page sums it:
+messages, miner ids, owner addresses, QAP added, pledge added, a per-miner table. The raw-equivalent figure (QAP ÷ 9) assumes every upgraded sector went from 1x
+to 10x. Not counted: CC sectors raised to 10x through SnapDeals (`ProveReplicaUpdates3`). Checked on 2026-11-10: the 68
+messages of 2026-10-19 to 2026-11-09 gave 16 miners, 12 owners, 42.52 PiB QAP, 356,289 FIL; one message (f0137489,
+height 6531055) replayed on Glif with `Filecoin.StateReplay` gave the same 2.81 TiB and 25.4378 FIL as Filfox.
 
 ## Later steps (not built)
 
 1. Done 2026-09-18, again 2026-09-20 (adds the butterfly views): one manual publish of `site/` to Filecoin with
    the `publish` skill (mainnet only). Each publish gives a new link; the current one is in the README.
-2. The scheduled job: GitHub Actions runs the reader every 10 minutes and commits the record to this repo
-   (`.github/workflows/read.yml`; it holds no key and no secret, and starts running once it is on GitHub).
-   Three rules for when it fails (decided 2026-09-18); a watchtower that stops silently is worse than none:
-   - The page warns. If the newest read in the record is more than 30 minutes old, the header turns red:
+2. The scheduled job: GitHub Actions runs the reader every hour and commits the record to this repo's `data`
+   branch (`.github/workflows/read.yml`). The reader holds no key; the crank and Claim steps added later do.
+   Rules for when it fails (the first three decided 2026-09-18); a watchtower that stops silently is worse than none:
+   - The page warns. If the newest read in the record is more than 150 minutes old (two missed hourly runs), the header turns red:
      "The reader has not run since HH:MM UTC. The history below may be incomplete." The live read of f02
      keeps working, it does not depend on the job.
    - The job catches up by itself. Each run starts from the last epoch it finished and reads at most 720
      epochs (6 hours of chain), so one run heals a stop of up to 6 hours. The limit was 120 epochs until
      2026-09-18. That day GitHub started the job once in the first 5.5 hours (its scheduler is "best effort"),
      and with runs an hour or more apart a 1-hour limit meant the record fell further behind on every run.
+     Mainnet reads up to 2160 epochs (18 hours) per run since 2026-11-10 (`maxEpochsPerRun` in its config):
+     after the 2026-11-05 transfer only GitHub's schedule started the job, 4 to 10 hours apart, and the
+     record fell 14 hours behind. A run that starts with more than 6 hours unread says so in Slack
+     ("late run"). A job that is never started still needs an outside check.
    - A gap that cannot be healed is recorded, not hidden. If the endpoint no longer serves the blocks of the
      gap (limit 2 above), the job writes one record "epochs X to Y could not be read", and the page shows it
      in the history, so silence is never taken for "nothing happened".
+   - One network does not stop the other (2026-11). Every network step (readers, crank, Claim, upgrades) goes on
+     after a failure (`continue-on-error`), the record is committed, and a last step fails the run if any of them
+     failed. Before, a calibnet reader failure skipped everything after it, and a mainnet failure left the run green.
      Telling a person that the job stopped is the alert, which is outside the PoC.
 3. Hosting (decided 2026-09-17 and 2026-09-18): the website is served from IPFS/Filecoin through Filecoin
    Pin, not from GitHub Pages. The page is fixed and is re-published only when the page itself changes, so it
-   has one stable link. When it opens, it fetches the record from this repo, where the scheduled job commits
-   it; if the repo does not answer, it falls back to the record bundled at publish time. This is the shape of
+   has one stable link. When it opens, it fetches the record from this repo's `data` branch, where the scheduled
+   job commits it; if the repo does not answer, it falls back to the record bundled at publish time. This is the shape of
    the PDP explorer (`pdp.filecoin.cloud`): fixed page files, data fetched by the browser on load (there from
-   a Goldsky index; checked 2026-09-18 by listing the page's requests). Known delay: up to about 15 to 20
-   minutes (10-minute schedule, GitHub starting scheduled jobs late, and a 5-minute cache on raw files,
-   `cache-control: max-age=300`, measured 2026-09-18).
+   a Goldsky index; checked 2026-09-18 by listing the page's requests). Known delay: up to about 65 minutes
+   (hourly runs, plus a 5-minute cache on raw files, `cache-control: max-age=300`).
+   The record has its own branch so that `main` holds only code: every change to `main` goes through a PR, and
+   a merge to `main` during a run can't refuse the run's push.
    Rejected for now: re-uploading the whole folder on every change and re-pointing a name (ENS or a domain)
    to the newest CID. It adds the upload time and the gateway lag to the delay, needs a name someone has to
    give us and two secrets in CI, and none of the team's explorers works that way. It stays the later option
@@ -300,16 +362,19 @@ wallets)` per stream with `Filecoin.StateCall`, and sends only a batch that woul
    to shorten the delay for them. It cannot cover f02 (not a contract) or failed messages (no event).
 4. The alert, in its simplest form, built 2026-09-24 (Irene's ask, after the question how to follow the rehearsal
    without polling): the job posts one Slack message per run that found something new on mainnet (calibnet lines were switched off on 2026-10-22, `"notify": false` in its config, after the rehearsal)
-   (events, messages with their result, gaps, queued write outcomes, claim checks; routine reads left out; at most
-   40 lines) to `#fil-solstice-watchtower` (first to `#fil-upgrade-filplus`, moved the same day to a channel of its own),
+   (events, messages with their result, gaps, queued write outcomes; routine reads left out; at most 40 lines; Claim
+   lines, that is the Claim message, its claim-payout event and the claim check, left out since 2026-11-26 unless the
+   Claim failed or the check does not match, after the governance check-in of 2026-11-24; since 2026-11-26 also one
+   `unclaimed wallet` line when a wallet in the f02 share map or payable rows has had no claim-payout for 10 days,
+   repeated every 10 days while it stays unclaimed) to `#fil-solstice-watchtower` (first to `#fil-upgrade-filplus`, moved the same day to a channel of its own),
    through an Incoming WebHook created by TippyFlits (app `solstice-watchtower`, Irene is app collaborator). The URL is the repository secret `SLACK_WEBHOOK`; without it nothing is sent; a
    failed post never fails the run; butterflynet is opted out (`notify: false`). A manual start with `test_slack`
    posts one marked test line (`bin/slack-test.js`). No judgment: people compare the lines with the rehearsal
    plan's watchtower column and answer in the thread. Lesson from the same day: in a workflow file, `env` with
    `${{ }}` must be in block form; the inline `{ }` form is invalid YAML and stopped the job for two minutes.
-5. A proper timer for the reader (decided 2026-09-21). GitHub starts the scheduled job only every 2 to 5 hours
-   (measured 2026-09-18 to 2026-09-21). Stopgap for the PoC: an outside timer (cron-job.org) starts the job every
-   15 minutes through the GitHub API, with a token limited to this repo and the Actions permission, held by
-   Irene. To fix after the PoC, one of: (a) a timer on a FilOz machine, set up by infra, so the token is in team
-   hands; (b) remove the need for a job for the contract events with an index like the PDP explorer's Goldsky
-   subgraph. (b) cannot cover f02 or failed messages, so the reader stays for those.
+5. A proper timer for the reader. GitHub starts the scheduled job only every few hours (measured 2026-09-18 to
+   2026-09-21, and again after the 2026-11-05 transfer). A CronJob in FilOzone/infra (`solstice-watchtower-trigger`)
+   starts the job every hour through the GitHub API, with a token limited to this repo, and alerts when no run has
+   succeeded for 6 hours; GitHub's schedule stays as a backup. Details in OPERATIONS.md. A later option for the
+   contract events is an index like the PDP explorer's Goldsky subgraph; it cannot cover f02 or failed messages,
+   so the reader stays for those.

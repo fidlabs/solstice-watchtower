@@ -16,12 +16,13 @@ import {
   computeWeight,
 } from '../site/lib/f02.js'
 import { abi, decodeLog, decodeCall, decodeRevert, plain } from '../lib/evm.js'
-import { notify, emailRecords } from '../lib/notify.js'
+import { notify, lateLine, emailRecords } from '../lib/notify.js'
+import { isPlaceholder } from '../lib/sender.js'
 
 // ponytail: no reorg handling. The reader stays LAG epochs behind the head; a deeper reorg can leave an
 // orphaned line in the append-only record. Upgrade: re-check the last N epochs on every run.
 const LAG = 5
-// ponytail: messages are found by downloading every block (~50 KB each). Fine at one run per 10 minutes;
+// ponytail: messages are found by downloading every block (~50 KB each). Fine at one run an hour;
 // if that gets slow, move to an indexer or Filecoin.StateListMessages on a node that allows it.
 // 720 epochs = 6 hours of chain. It was 120 (1 hour) until 2026-09-18: GitHub then started the job about once an
 // hour or less, so each run read less chain than had passed and the record fell behind after every late run.
@@ -465,7 +466,8 @@ for (const [key, write] of Object.entries(status.pending)) {
   delete status.pending[key]
 }
 for (const [label, address] of Object.entries(cfg.wallets)) {
-  // an f1 wallet (the claimer) has no 0x form that eth_getBalance accepts; the native call takes both
+  if (isPlaceholder(address)) continue // a wallet whose address is not known yet (lib/sender.js)
+  // an f1 wallet (the sender) has no 0x form that eth_getBalance accepts; the native call takes both
   await read('balance', `balance of ${label}`, async () => ({
     address,
     attoFil: BigInt(
@@ -485,9 +487,9 @@ if (sra) {
       view(sra, 'aggregatedFilecoinPayVolume', [BigInt(past)]),
     )
   }
-  // Per-Orchestrator posted value for the quarter settling now and the one before (fpvOf; quarter Q posts inside Q+1, so
-  // fpvOf of the current quarter is always empty), and the Orchestrator each
-  // registered pair points to (bindingOf). Orchestrators and pairs come from the record's own events (rvagg's
+  // Per-Orchestrator posted value for the quarter being posted now (q-1) and the bound one before it (q-2):
+  // quarter q's own values are posted only in quarter q+1, and the SRA keeps two slots (fpvOf). Also the Orchestrator
+  // each registered pair points to (bindingOf). Orchestrators and pairs come from the record's own events (rvagg's
   // suggested reads, 2026-09-21). fpvOf reads 0 for a quarter whose slot was erased by a newer write.
   const { orchestrators, pairs } = knownFromRecord()
   for (const orch of orchestrators)
@@ -520,6 +522,42 @@ function knownFromRecord() {
   return { orchestrators: [...orchestrators], pairs: [...pairs.values()] }
 }
 
+// 7. unclaimed wallets (Irene, 2026-11-26): a wallet in the f02 share map or payable rows with no claim-payout for
+// UNCLAIMED_DAYS gets one "unclaimed wallet" record (sent to Slack); the count then starts again, so a wallet that
+// stays unclaimed gets one line every UNCLAIMED_DAYS. A wallet first seen in the map counts from that run.
+const UNCLAIMED_DAYS = 10
+if (!status.lastClaim) {
+  // first run with this check: start from the claims already in the record
+  status.lastClaim = {}
+  const past = existsSync(recordsPath)
+    ? readFileSync(recordsPath, 'utf8')
+        .split('\n')
+        .filter(Boolean)
+        .map((l) => JSON.parse(l))
+    : []
+  for (const r of past) if (r.name === 'claim-payout') status.lastClaim[r.fields.recipient] = r.epoch
+}
+for (const r of records)
+  if (r.name === 'claim-payout')
+    status.lastClaim[r.fields.recipient] = Math.max(r.epoch, status.lastClaim[r.fields.recipient] ?? 0)
+if (headStreams) {
+  const rows = [
+    ...headStreams.streams.flatMap((s) => [...(s.distribution?.shares ?? []), ...(s.distribution?.payable ?? [])]),
+    ...headStreams.tombstones.flatMap((t) => t.payable),
+  ]
+  const limit = (UNCLAIMED_DAYS * 86400) / cfg.epochSeconds
+  for (const w of new Set(rows.map((r) => r.recipient))) {
+    const last = (status.lastClaim[w] ??= to)
+    if (to - last < limit) continue
+    rec('read', to, 'f02', 'unclaimed wallet', {
+      wallet: w,
+      days: Math.floor(((to - last) * cfg.epochSeconds) / 86400),
+      lastClaimOrFirstSeenEpoch: last,
+    })
+    status.lastClaim[w] = to
+  }
+}
+
 records.sort((a, b) => a.epoch - b.epoch)
 if (records.length) appendFileSync(recordsPath, records.map((r) => JSON.stringify(r)).join('\n') + '\n')
 // rpcUrl, f02 and addressPrefix are here for the page's live read of f02
@@ -539,7 +577,7 @@ const {
 } = cfg
 console.log(`epochs ${from}..${to} (chain head ${chainHead}): ${records.length} new records -> ${recordsPath}`)
 await emailRecords(records, cfg) // email: only failures, control changes, gaps, claim mismatches (lib/notify.js)
-await notify(records, cfg, from, to, status) // Slack, only when SLACK_WEBHOOK is set and the network is not opted out; a failed post waits in status.slackPending
+await notify(records, cfg, from, to, status, lateLine(cfg, chainHead - LAG - from + 1, chainHead - LAG - to)) // Slack, only when SLACK_WEBHOOK is set and the network is not opted out; a failed post waits in status.slackPending
 writeFileSync(
   statusPath,
   JSON.stringify(
@@ -561,6 +599,7 @@ writeFileSync(
       reads: status.reads,
       pending: status.pending,
       slackPending: status.slackPending,
+      lastClaim: status.lastClaim,
     },
     null,
     2,

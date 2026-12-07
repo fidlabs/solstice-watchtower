@@ -16,7 +16,7 @@ import {
 } from '../site/lib/f02.js'
 import { abi, decodeLog, decodeCall, decodeRevert } from '../lib/evm.js'
 import { PCT, entry, idAddress, tokenBytes, flat, sampleLog } from './samples.js'
-import { slackText, notify } from '../lib/notify.js'
+import { slackText, notify, lateLine } from '../lib/notify.js'
 
 const stepTo15 = dagCbor.encode([[[2, flat(15n, 4100000)]]]) // payload of a StepWeightRecords write: stream 2 to 15%
 
@@ -393,6 +393,42 @@ test('slack text: one message per run, notable records only, reverted and gap ma
   assert.doesNotMatch(text, /balance/)
   assert.match(text, /\?data=calibnet$/) // calibnet is a secondary view since 2026-10-16
   assert.equal(slackText([records[0]], { network: 'calibnet' }, 1, 5), null) // nothing notable: no message
+  const claim = (name, kind, extra) => ({
+    kind,
+    epoch: 1,
+    time: t,
+    source: 'f02',
+    name,
+    fields: { wallets: ['f0123'] },
+    ...extra,
+  })
+  const claims = [
+    claim('Claim', 'message', { ok: true }),
+    claim('claim-payout', 'event'),
+    claim('claim check', 'read', { fields: { matches: true } }),
+  ]
+  assert.equal(slackText(claims, { network: 'mainnet' }, 1, 1), null) // a normal daily Claim: no message
+  assert.match(
+    slackText([claim('Claim', 'message', { ok: false, error: 'x' })], { network: 'mainnet' }, 1, 1),
+    /`Claim` FAILED x/,
+  )
+  assert.match(
+    slackText([claim('claim check', 'read', { fields: { matches: false } })], { network: 'mainnet' }, 1, 1),
+    /`claim check` DOES NOT MATCH/,
+  )
+  assert.match(
+    slackText(
+      [claim('unclaimed wallet', 'read', { fields: { wallet: 'f0123', days: 10 } })],
+      { network: 'mainnet' },
+      1,
+      1,
+    ),
+    /`unclaimed wallet` {2}· wallet: f0123, days: 10/,
+  )
+  assert.equal(lateLine({ epochSeconds: 30 }, 720, 0), null) // 6 hours unread at the start: not late
+  const late = lateLine({ epochSeconds: 30 }, 1680, 960)
+  assert.match(late, /14 h of chain were unread when it started, 8 h are still unread/)
+  assert.match(slackText([records[0]], { network: 'mainnet' }, 1, 5, late), /0 new\n⚠ late run/) // a late run is reported even with nothing notable
   assert.match(slackText(records, { network: 'mainnet' }, 1, 5), /solsticewatchtower\.eth\.limo\/$/) // mainnet is the default view
   const withTx = [
     { kind: 'event', epoch: 1, time: t, source: 'SRA', name: 'VolumePosted', fields: { q: 1 }, tx: '0xabc' },
@@ -519,6 +555,10 @@ test('email: only failures, control changes, gaps and claim mismatches are worth
   assert.equal(emailWorthy({ kind: 'message', source: 'SRA', name: 'submitShares', ok: true }), null)
   assert.ok(emailWorthy({ kind: 'event', source: 'SRA', name: 'Upgraded', fields: {} }))
   assert.ok(emailWorthy({ kind: 'event', source: 'SWA', name: 'OwnerReplaced', fields: {} }))
+  assert.match(
+    emailWorthy({ kind: 'read', source: 'f02', name: 'unclaimed wallet', fields: { wallet: 'f0123', days: 10 } }).title,
+    /f0123 has not been claimed for 10 days/,
+  )
   assert.equal(emailWorthy({ kind: 'event', source: 'SRA', name: 'VolumePosted', fields: {} }), null)
   assert.ok(
     emailWorthy({ kind: 'gap', source: 'reader', name: 'could not be read', fields: { fromEpoch: 1, toEpoch: 2 } }),
