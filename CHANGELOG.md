@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/fidlabs/solstice-watchtower/compare/v1.0.2...v2.0.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* redesign dashboard and add automatic refresh
+
+### Features
+
+* redesign dashboard and add automatic refresh ([15aba5c](https://github.com/fidlabs/solstice-watchtower/commit/15aba5cf64e34d706a3a7927aba9d9a66f94f84b))
+
 ## [1.0.2](https://github.com/fidlabs/solstice-watchtower/compare/v1.0.1...v1.0.2) (2026-11-19)
 
 
