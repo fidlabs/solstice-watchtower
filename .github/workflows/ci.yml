@@ -4,7 +4,6 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths-ignore: ["site/data/**"] # the reader's record commits
 permissions:
   contents: read
 jobs:

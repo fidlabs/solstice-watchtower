@@ -1,12 +1,15 @@
-# Every 10 minutes: the reader records what landed and commits it, the absence check says what has not landed, then the
-# backup cranker and the Claim keeper run in a separate job that holds the keys but cannot push.
+# Every 10 minutes: the reader records what landed and commits it to the data branch, the absence check says what has
+# not landed, then the backup cranker and the Claim keeper run in a separate job that holds the key but cannot push.
 #
 #   read    contents: write, no private key. Reads the public endpoints, appends the record, checks for overdue calls,
-#           commits site/data. Each network is its own step and a failure in one never skips the other.
-#   backup  contents: read, no git credential, the keys (environment `production`). Runs after `read` (so the Claim
-#           keeper sees the Claims just recorded) whether or not `read` succeeded. Nothing it does depends on a file it
-#           has to save: the crank delay is measured from the binding epoch, the Claim interval from the record.
+#           reads the sector upgrades, commits site/data to the data branch. Each network is its own step and a failure
+#           in one never skips the other.
+#   backup  contents: read, no git credential, the sender keys (environment `production`). Runs after `read` (so the
+#           Claim keeper sees the Claims just recorded) whether or not `read` succeeded. Nothing it does depends on a
+#           file it has to save: the crank delay is measured from the binding epoch, the Claim interval from the record.
 #
+# The code comes from main, the record from the data branch into site/data (gitignored on main), so the record never
+# lands on main and a merge to main during a run can't refuse the record's push.
 # Either job fails (red) when one of its steps failed, after all its steps have run. Rules for when it fails: DESIGN.md.
 name: read
 on:
@@ -33,24 +36,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
-      contents: write # to commit the record; this job holds no private key
+      contents: write # to commit the record to the data branch; this job holds no private key
     env:
       # The email alert service (alerts-service/): optional; without it, alerts go to Slack and the log only.
       ALERT_SERVICE_URL: ${{ vars.ALERT_SERVICE_URL }}
       ALERT_SERVICE_TOKEN: ${{ secrets.ALERT_SERVICE_TOKEN }}
       WATCHTOWER_PAGE_URL: ${{ vars.WATCHTOWER_PAGE_URL }}
     steps:
-      # ref: main, not the commit that triggered the run: a run that waited in the concurrency queue must start from the
-      # previous run's push, or its own push is refused (seen 2026-09-28 00:30 UTC, two runs started at the same moment).
-      # The git credential stays on the runner because this job pushes.
+      # Both checkouts take the branch head, not the commit that triggered the run: a run that waited in the concurrency
+      # queue must start from the previous run's push to data (seen 2026-09-28 00:30 UTC, two runs started at the same
+      # moment). The git credential stays on the runner because this job pushes.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: data
+          path: site/data
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - if: ${{ inputs.test_slack }}
         run: node bin/slack-test.js
         env:
@@ -83,29 +90,42 @@ jobs:
         continue-on-error: true
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
-      - name: Commit the record if it changed
+      # Sector upgrades (bin/upgrades.js, FilOzone 2026-11-10): the UpgradeSectorQuality messages and what they added,
+      # from Filfox's public API, into mainnet/upgrades.json on the data branch. Only new messages are fetched; a failed
+      # read keeps the last file. No key needed.
+      - id: upgrades
+        run: node bin/upgrades.js config/mainnet.json
+        continue-on-error: true
+      - name: Commit the record to the data branch if it changed
         if: ${{ !cancelled() }}
+        working-directory: site/data
         run: |
           git config user.name "watchtower reader"
           git config user.email "actions@users.noreply.github.com"
-          git add site/data/calibnet site/data/mainnet
-          git diff --cached --quiet || git commit -m "record: $(jq -r .lastEpoch site/data/mainnet/status.json)"
-          git push
+          git add calibnet mainnet
+          git diff --cached --quiet || git commit -m "record: $(jq -r .lastEpoch mainnet/status.json)"
+          git push origin HEAD:data
       # watch_* fail when a call is overdue: that is the alert, already sent; the red run makes the Actions tab agree.
       - name: Fail the job if a step failed
-        if: ${{ steps.read_mainnet.outcome == 'failure' || steps.watch_mainnet.outcome == 'failure' || steps.fees_mainnet.outcome == 'failure' || steps.read_calibnet.outcome == 'failure' || steps.watch_calibnet.outcome == 'failure' }}
+        if: ${{ !cancelled() }}
+        env:
+          OUTCOMES: >-
+            read_mainnet=${{ steps.read_mainnet.outcome }} watch_mainnet=${{ steps.watch_mainnet.outcome }}
+            fees_mainnet=${{ steps.fees_mainnet.outcome }}
+            read_calibnet=${{ steps.read_calibnet.outcome }} watch_calibnet=${{ steps.watch_calibnet.outcome }}
+            upgrades=${{ steps.upgrades.outcome }}
         run: |
-          echo "::error::read mainnet ${{ steps.read_mainnet.outcome }}, watch mainnet ${{ steps.watch_mainnet.outcome }}, fees mainnet ${{ steps.fees_mainnet.outcome }}, read calibnet ${{ steps.read_calibnet.outcome }}, watch calibnet ${{ steps.watch_calibnet.outcome }}"
-          exit 1
+          echo "$OUTCOMES"
+          if echo "$OUTCOMES" | grep -q '=failure'; then echo "::error::a step failed (see above)"; exit 1; fi
 
   backup:
     needs: read
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    # Holds the four keys. Store them as secrets of the `production` environment and limit that environment to the main
-    # branch (Settings -> Environments), so a run from any other branch cannot read them. No required reviewers: they
-    # would hold every scheduled run.
+    timeout-minutes: 45 # a crank waits up to 8 minutes for its message to land
+    # Holds the sender keys. Store them as secrets of the `production` environment (bin/newkey.js does) and limit that
+    # environment to the main branch (Settings -> Environments), so a run from any other branch cannot read them. No
+    # required reviewers: they would hold every scheduled run.
     environment: production
     permissions:
       contents: read
@@ -114,42 +134,54 @@ jobs:
       ALERT_SERVICE_TOKEN: ${{ secrets.ALERT_SERVICE_TOKEN }}
       WATCHTOWER_PAGE_URL: ${{ vars.WATCHTOWER_PAGE_URL }}
     steps:
+      # This job never pushes: no git credential next to the keys.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          ref: main # the record the read job just pushed
-          persist-credentials: false # this job never pushes; no git credential next to the keys
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: data # the record the read job just pushed: the Claim keeper reads the last Claims from it
+          path: site/data
+          persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
-      - run: npm ci --omit=dev
+      - run: npm ci --omit=dev --ignore-scripts
       # Backup cranker (bin/crank.js): sends submitShares / quarterlyGateCheck once the quarter has been bound for
-      # crankDelayEpochs and the call is still missing. Without the key, a dry run. Mainnet first.
+      # crankDelayEpochs and the call is still missing. Claim keeper (bin/claim.js): Claims every owed wallet once nobody
+      # has claimed for claimEveryHours. Both send from the network's one f1 sender (cfg.wallets "sender (watchtower
+      # backup)"); without the key, with a placeholder address in the config, or while the sender has no FIL, they are
+      # dry runs. Mainnet first.
       - id: crank_mainnet
         run: node bin/crank.js config/mainnet.json
         continue-on-error: true
         env:
-          CRANK_KEY: ${{ secrets.CRANK_KEY_MAINNET }}
+          SENDER_KEY: ${{ secrets.SENDER_KEY_MAINNET }}
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
-      # Claim keeper (bin/claim.js): Claims every owed wallet once nobody has claimed for claimEveryHours.
       - id: claim_mainnet
         run: node bin/claim.js config/mainnet.json
         continue-on-error: true
         env:
-          CLAIM_KEY: ${{ secrets.CLAIM_KEY_MAINNET }}
+          SENDER_KEY: ${{ secrets.SENDER_KEY_MAINNET }}
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
       - id: crank_calibnet
         run: node bin/crank.js config/calibnet.json
         continue-on-error: true
         env:
-          CRANK_KEY: ${{ secrets.CRANK_KEY }}
+          SENDER_KEY: ${{ secrets.SENDER_KEY_CALIBRATION }}
       - id: claim_calibnet
         run: node bin/claim.js config/calibnet.json
         continue-on-error: true
         env:
-          CLAIM_KEY: ${{ secrets.CLAIM_KEY }}
+          SENDER_KEY: ${{ secrets.SENDER_KEY_CALIBRATION }}
       - name: Fail the job if a step failed
-        if: ${{ steps.crank_mainnet.outcome == 'failure' || steps.claim_mainnet.outcome == 'failure' || steps.crank_calibnet.outcome == 'failure' || steps.claim_calibnet.outcome == 'failure' }}
+        if: ${{ !cancelled() }}
+        env:
+          OUTCOMES: >-
+            crank_mainnet=${{ steps.crank_mainnet.outcome }} claim_mainnet=${{ steps.claim_mainnet.outcome }}
+            crank_calibnet=${{ steps.crank_calibnet.outcome }} claim_calibnet=${{ steps.claim_calibnet.outcome }}
         run: |
-          echo "::error::crank mainnet ${{ steps.crank_mainnet.outcome }}, claim mainnet ${{ steps.claim_mainnet.outcome }}, crank calibnet ${{ steps.crank_calibnet.outcome }}, claim calibnet ${{ steps.claim_calibnet.outcome }}"
-          exit 1
+          echo "$OUTCOMES"
+          if echo "$OUTCOMES" | grep -q '=failure'; then echo "::error::a step failed (see above)"; exit 1; fi

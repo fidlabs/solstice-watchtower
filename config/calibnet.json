@@ -27,10 +27,13 @@
   "wallets": {
     "initialOrchestrator": "0x97A90f5696be5E3C8d3752C92Adac287c2b4484e",
     "cranker (decentramike)": "0x170356558bd57623d3df9877319014ec9de6e263",
-    "cranker (watchtower backup)": "0x049Ba5f9551c4372E1F9dCde82146E39D6689c7E",
-    "claimer (watchtower backup)": "t17onisyvqkb5h6ix43jplk45x7xfpbydvs34encq"
+    "sender (watchtower backup)": "PLACEHOLDER (bin/newkey.js calibration, then put the address here)",
+    "sender (FilOz watchtower)": "t1njhcrrzo6sggv36oxe5dk6errbt7oee6dp5snba",
+    "cranker (irenegia watchtower, previous)": "0x049Ba5f9551c4372E1F9dCde82146E39D6689c7E",
+    "claimer (irenegia watchtower, previous)": "t17onisyvqkb5h6ix43jplk45x7xfpbydvs34encq"
   },
   "crankDelayEpochs": 60,
+  "crankNote": "backup cranker and Claim keeper, sending from one f1 account: label 'sender (watchtower backup)', key in the secret SENDER_KEY_CALIBRATION of the production environment (bin/newkey.js calibration). While the label holds a placeholder, the secret is missing or the account has no FIL, the steps are dry runs. A crank is sent only once its quarter has been bound for crankDelayEpochs, so the primary cranker goes first; at most crankMaxFeeFil per message. The Claim keeper claims a stream when nobody has claimed it for claimEveryHours, at most claimMaxFeeFil per message and 10% of the payout. Neither keeps state between runs: the delay counts from the binding epoch, the Claim interval from the record. absenceAlertHours / gateAlertHours: when bin/watch.js calls submitShares / the gate check overdue. 'sender (FilOz watchtower)' is FilOzone/solstice-watchtower's backup, labelled so its messages are recognised; the '(irenegia watchtower, previous)' accounts sent until 2026-11.",
   "dataDir": "site/data/calibnet",
   "startEpoch": 4092521,
   "source": "solstice deployments.json on main at 0006edc (PR #83 'deploy v1', 2026-09-22, chain 314159): the contracts were REDEPLOYED at new addresses; activationEpoch 4109134 = Mon 2026-09-28 13:00 UTC (Lotus UpgradeSolsticeHeight 4109133, PR lotus #13809). startEpoch is three epochs before the new SRA deployment block 4092524 (Upgraded event, tx 0x20ed9f5b...); the SWA followed at 4092528. The record of the 2026-09-17 deployment (SRA 0xeDfC..., SWA 0xDE4f..., activation 4094734) is frozen in site/data/calibnet-2026-09-17/.",

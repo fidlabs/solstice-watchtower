@@ -552,6 +552,17 @@
         margin: 0 0 16px;
         color: var(--muted);
       }
+      .panel .metrics {
+        margin: 0 0 16px;
+      }
+      .panel .metric {
+        box-shadow: none;
+        padding: 16px;
+      }
+      .panel .metric-value {
+        font-size: 24px;
+        overflow-wrap: anywhere;
+      }
       .banner,
       .banner.stopped {
         background: var(--warn-bg);
@@ -910,6 +921,13 @@
         </div>
         <div id="landed"></div>
       </section>
+      <section class="panel" id="upgradesPanel" hidden>
+        <h2>Sector upgrades</h2>
+        <p class="section-note">
+          Committed-capacity sectors raised to the 10x quality with <code>UpgradeSectorQuality</code> (FIP-0118 §1.2).
+        </p>
+        <div id="upgrades"></div>
+      </section>
       <details class="panel state-panel">
         <summary>Contract state &amp; recorded values</summary>
         <div class="muted">
@@ -950,9 +968,10 @@
       // The f02 decoder is the same file the reader uses.
       import { decodeStreamsState, computeWeight as weightNow, fromBase64 } from './lib/f02.js'
 
-      // The repo the scheduled job commits the record to. The page asks it first, so the record is fresh even when
-      // this page was published long ago; the copy bundled next to the page is the fallback.
-      const REPO_RAW = 'https://raw.githubusercontent.com/fidlabs/solstice-watchtower/main/site/'
+      // The data branch of this repo, where the scheduled job commits the record; it holds what is site/data/ here, at
+      // its root. The page asks it first, so the record is fresh even when this page was published long ago; the copy
+      // bundled next to the page (data/) is the fallback.
+      const REPO_RAW = 'https://raw.githubusercontent.com/fidlabs/solstice-watchtower/refs/heads/data/'
       const STALE_MINUTES = 60
       // The email alert service (alerts-service/). Empty: the sign-up form stays hidden. Its ALLOWED_ORIGINS must include
       // the origin this page is served from.
@@ -972,7 +991,9 @@
       }
       const requested = new URLSearchParams(location.search).get('data')
       const dataset = requested in NOTES ? requested : 'mainnet'
-      const dir = `data/${dataset}/`
+      const dir = `${dataset}/`
+      // Where the bundled copy sits next to the page.
+      const BUNDLED = 'data/'
       const $ = (id) => document.getElementById(id)
       const esc = (s) =>
         String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
@@ -1103,9 +1124,9 @@
               .then((x) => ((from = 'the repo'), x))
               .catch((err) => {
                 if (displayedLastRun) throw err
-                return load('')
+                return load(BUNDLED)
               })
-          : load(''))
+          : load(BUNDLED))
         const records = text
           .split('\n')
           .filter(Boolean)
@@ -1142,7 +1163,7 @@
         $('head').innerHTML =
           `last epoch read ${status.lastEpoch} (${utc(epochTime(status.lastEpoch))}) · ` +
           (quarterNow ? `quarter ${quarterNow} now` : 'before activation') +
-          ` · <a href="${dir}records.jsonl">record file</a>`
+          ` · <a href="${BUNDLED}${dir}records.jsonl">record file</a>`
         // The network note is background, not a warning: it sits in the footer. Only warnings (the stopped reader) go on top.
         if (NOTES[dataset]) $('netnote').innerHTML = `<p><b>About this network.</b> ${esc(NOTES[dataset])}</p>`
         $('head').innerHTML +=
@@ -1257,9 +1278,9 @@
                       q === 0
                         ? 'Before activation'
                         : `Quarter ${q} · ${utc(epochTime(quarterStart(q)))} to ${utc(epochTime(quarterStart(q + 1)))}` +
-                          (q === 1
-                            ? ' · no settlement cycle (quarter 1 settles in quarter 2)'
-                            : ` · settlement cycle of quarter ${q - 1}`)
+                          (q > 1
+                            ? ` · settlement cycle of quarter ${q - 1}: its SharesSubmitted and gate check land here`
+                            : '')
                     const body = rows
                       .filter((r) => r.quarter === q)
                       .reverse()
@@ -1298,6 +1319,75 @@
             })
             .join('') +
           '</table></div>'
+
+        // 4. sector upgrades, from upgrades.json (bin/upgrades.js); the section exists only where that file does (mainnet)
+        const loadUp = (base) =>
+          fetch(base + dir + 'upgrades.json').then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        const up = await (useRepo ? loadUp(REPO_RAW).catch(() => loadUp(BUNDLED)) : loadUp(BUNDLED)).catch(() => null)
+        if (up) sectorUpgrades(up)
+      }
+
+      // 4. Sector upgrades (Molly's question, 2026-11-10: how many SPs converted CC sectors to 10x, how much FIL they locked).
+      // FIP-0118 §1.2 adds the miner method UpgradeSectorQuality (37), which raises committed-capacity sectors to the 10x quality
+      // against a pledge top-up. It emits no event, so bin/upgrades.js collects the messages and their two f04 subcalls from
+      // Filfox. The raw-equivalent line assumes every upgraded sector went from 1x to 10x (QAP delta = 9 x raw size).
+      function sectorUpgrades(up) {
+        const all = Object.values(up.messages),
+          ok = all.filter((m) => m.exitCode === 0 && m.qapDeltaBytes !== undefined)
+        const sum = (rows, k) => rows.reduce((a, m) => a + BigInt(m[k]), 0n)
+        const group = (s) => {
+          const [i, f] = s.split('.')
+          return i.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (f ? '.' + f : '')
+        }
+        const pib = (b) => group(scaled(b, 2n ** 50n, 2)) + ' PiB',
+          size = (b) => (b >= 2n ** 50n ? pib(b) : group(scaled(b, 2n ** 40n, 2)) + ' TiB'),
+          fil = (a) => group(scaled(a, E18, 2)) + ' FIL'
+        const qap = sum(ok, 'qapDeltaBytes'),
+          pledge = sum(ok, 'pledgeDeltaAttoFil')
+        const miners = [...new Set(ok.map((m) => m.miner))]
+          .map((id) => {
+            const rows = ok.filter((m) => m.miner === id)
+            return {
+              id,
+              ...up.miners[id],
+              n: rows.length,
+              qap: sum(rows, 'qapDeltaBytes'),
+              pledge: sum(rows, 'pledgeDeltaAttoFil'),
+            }
+          })
+          .sort((a, b) => (b.pledge > a.pledge) - (b.pledge < a.pledge))
+        const owners = new Set(miners.map((m) => m.owner).filter(Boolean)).size
+        const short = (a) => (a ? a.slice(0, 8) + '…' + a.slice(-4) : '–')
+        const failed = all.length - ok.length - up.unread
+        const tile = (label, value, note) =>
+          `<div class="metric"><span class="metric-label">${label}</span><strong class="metric-value">${value}</strong><span class="metric-note">${note}</span></div>`
+        $('upgradesPanel').hidden = false
+        $('upgrades').innerHTML = `${
+          ok.length
+            ? `<div class="metrics">
+        ${tile('Upgrade messages', ok.length, `${utc(ok[0].time).slice(0, 10)} to ${utc(ok.at(-1).time).slice(0, 10)}`)}
+        ${tile('Miners', miners.length, `${owners} owner address${owners === 1 ? '' : 'es'}`)}
+        ${tile('QAP added', pib(qap), `${pib(qap / 9n)} raw at 1x`)}
+        ${tile('Pledge added', fil(pledge).replace(/\.\d+/, ''), 'Locked by the upgrades')}
+      </div>`
+            : '<p class="muted">No upgrade message yet.</p>'
+        }${up.unread ? `<div class="banner">${up.unread} message(s) or miner(s) could not be read from Filfox on the last run; they are tried again on the next.</div>` : ''}
+    ${
+      miners.length
+        ? `<div class="scroll"><table><tr><th>Miner</th><th>Owner</th><th>Sector size</th><th>Messages</th><th>QAP added</th><th>Pledge added</th></tr>` +
+          miners
+            .map(
+              (m) =>
+                `<tr><td class="nowrap"><a href="${explorer.replace('/message/', '/address/')}${m.id}">${m.id}</a></td><td class="nowrap" title="${esc(m.owner ?? '')}">${short(m.owner)}</td><td class="nowrap">${m.sectorSize ? m.sectorSize / 2 ** 30 + ' GiB' : '–'}</td><td>${m.n}</td><td class="nowrap">${size(m.qap)}</td><td class="nowrap">${fil(m.pledge)}</td></tr>`,
+            )
+            .join('') +
+          '</table></div>'
+        : ''
+    }
+    <details class="help"><summary>How these are counted</summary><div class="muted">
+      The method emits no event, so <code>bin/upgrades.js</code> collects the messages from Filfox's public API: each message's two calls into f04 give the power and the pledge it added.
+      Raw at 1x assumes every upgraded sector went from 1x to 10x (QAP added = 9 × raw size). Not counted: CC sectors raised to 10x through SnapDeals (<code>ProveReplicaUpdates3</code>).${failed ? ` ${failed} failed message(s) are not counted.` : ''}
+      Last fetched ${utc(up.lastRun)}.</div></details>`
       }
 
       // Live read: the f02 state as of now, asked from the chain by this browser. Shown above the recorded values.
@@ -1506,8 +1596,20 @@
       // state, so this reads the four storage slots of GateParamsInfo (solstice src/lib/GateParams.sol: GATE_PARAMS_SLOT,
       // then lastCheckedQuarter, target.base, target.stepRatio, steps). The check reads quarter lastCheckedQuarter + 1 and
       // passes when AggregatedFPV >= base * stepRatio^steps (nextThreshold). Posted values come from this record.
+      // Before anything is posted on chain, the distance to the target is only visible off chain: Neti's fpv-indexer (read-only)
+      // counts the Filecoin Pay settlements between registered pairs and answers cross-origin. Its count for the quarter the
+      // next check reads is added to the line (Jennifer's ask, 2026-11-07); a failed read leaves that part out.
       const GATE_PARAMS_SLOT = 0xf9abab00248d945495524c8caf6be2b837274c1becd1964fb3775f62fd6e4600n,
         GATE_STEPS = 8n
+      const FPV_INDEXER = { mainnet: 'https://fpv-indexer.allocator.tech' }
+      async function indexerCount(network, q) {
+        const get = (p) =>
+          fetch(FPV_INDEXER[network] + p, { signal: AbortSignal.timeout(10000) }).then((r) =>
+            r.ok ? r.json() : Promise.reject(new Error(`${r.status}`)),
+          )
+        const [vol, st] = await Promise.all([get(`/volume/${q}`), get('/status')])
+        return { attoUsd: vol.volumeAttoUsd, epoch: st.indexedUpTo }
+      }
       async function glanceGate(status, rpc) {
         if (!status.swa || !status.activationEpoch) return
         const [last, base, ratio, steps] = await Promise.all(
@@ -1563,7 +1665,18 @@
         $('metricGateNote').prepend(gateStatus)
         if (lastCheck)
           parts.push(`last check: Q${lastCheck.fields.quarter} ${lastCheck.fields.passed ? 'passed' : 'failed'}`)
-        $('glanceGate').innerHTML = `<div class="glance-row"><b>Gate:</b> ${parts.join(' · ')}</div>`
+        let note = ''
+        const counted =
+          steps < GATE_STEPS && FPV_INDEXER[status.network]
+            ? await indexerCount(status.network, q).catch(() => null)
+            : null
+        if (counted) {
+          parts.push(
+            `counted so far by the fpv-indexer: ${usd(counted.attoUsd)} of the ${usd(target)} target for Q${q} (indexed to epoch ${counted.epoch})`,
+          )
+          note = `<div class="muted" style="font-size:12px">The fpv-indexer count is Neti's index of the Filecoin Pay settlements between registered pairs, not an on-chain value. The posted and bound values in this line are the on-chain ones, once posted.</div>`
+        }
+        $('glanceGate').innerHTML = `<div class="glance-row"><b>Gate:</b> ${parts.join(' · ')}</div>${note}`
         const cell = $('gateParamsCell')
         if (cell)
           cell.textContent = `target.base ${scaled(base, E18, 2)} USD · target.stepRatio ${scaled(ratio, E18, 2)} · steps ${steps} (as set at deployment, read live from the SWA)`

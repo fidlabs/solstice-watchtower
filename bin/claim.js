@@ -4,34 +4,39 @@
 // each live stream, the payable rows of each tombstone. Each batch (at most 64 wallets, FIP-0118 §2.4.9) is simulated
 // first (Filecoin.StateCall returns the amounts) and sent only if it pays more than 0, its maximum fee is under
 // claimMaxFeeFil and that fee is at most 10% of what it pays.
-// "When was this stream last claimed" comes from the record (site/data/<net>/records.jsonl), which the reader job writes
-// just before this runs: any successful Claim message on the stream counts, whoever sent it. Nothing is written back.
-// Claim is permissionless and the FIL always goes to the wallets in the map (FIP-0118 §2.4.5), so this key only pays
-// gas. It must be an f1 account: repository secret CLAIM_KEY, whose address must match
-// cfg.wallets["claimer (watchtower backup)"]; without the secret the run is a dry run. Exit 1 when something failed.
+// "When was this stream last claimed" comes from the record (site/data/<net>/records.jsonl, checked out from the data
+// branch), which the reader job writes just before this runs: any successful Claim message on the stream counts,
+// whoever sent it. Nothing is written back. --now ignores claimEveryHours (for a manual test).
+// Claim is permissionless and the FIL always goes to the wallets in the map (FIP-0118 §2.4.5), so the sender only pays
+// gas. The sender is the network's one f1 account (lib/sender.js), the same one that sends the crank calls; an f410
+// account cannot send a native f02 message. Without SENDER_KEY, with a placeholder in the config, or while the sender
+// has no FIL, the run is a dry run. Exit 1 when something failed.
 import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import * as dagCbor from '@ipld/dag-cbor'
 import { RPC } from 'iso-filecoin/rpc'
-import { Message } from 'iso-filecoin/message'
-import { accountFromPrivateKey, signMessage } from 'iso-filecoin/wallet'
 import { fromString } from 'iso-filecoin/address'
 import { makeRpc } from '../lib/chain.js'
 import { alert } from '../lib/notify.js'
+import {
+  prepareSender,
+  isoNetwork,
+  lotusMessage,
+  prepareMessage,
+  maxFee,
+  pushPrepared,
+  pendingCount,
+} from '../lib/sender.js'
 import { decodeStreamsState, bigFromBytes } from '../site/lib/f02.js'
 
 const cfg = JSON.parse(readFileSync(process.argv[2] ?? 'config/calibnet.json', 'utf8'))
 const CLAIM = 4045527845 // f02 method number of Claim (FRC-0042), as in bin/reader.js
 const MAX_RECIPIENTS = 64 // FIP-0118 §2.4.9: Claim checks this before resolving wallets
-const EVERY_EPOCHS = Math.round(((cfg.claimEveryHours ?? 24) * 3600) / cfg.epochSeconds)
+const EVERY_EPOCHS = process.argv.includes('--now')
+  ? 0
+  : Math.round(((cfg.claimEveryHours ?? 24) * 3600) / cfg.epochSeconds)
 const MAX_FEE = BigInt(Math.round(Number(cfg.claimMaxFeeFil ?? 0.05) * 1e6)) * 10n ** 12n
 const MAX_FEE_PERCENT = 10n
-const claimer = cfg.wallets?.['claimer (watchtower backup)']
-const network = cfg.network === 'mainnet' ? 'mainnet' : 'testnet'
-const key = process.env.CLAIM_KEY?.trim().replace(/^0x/, '')
-const account = key ? accountFromPrivateKey(Buffer.from(key, 'hex'), 'SECP256K1', network) : null
-if (account && account.address.toString() !== claimer)
-  throw new Error(`CLAIM_KEY is the key of ${account.address}, not of the configured claimer ${claimer}`)
 const fil = (atto) => (Number(atto / 10n ** 12n) / 1e6).toFixed(6)
 
 // The last successful Claim on each stream that the record holds, by epoch.
@@ -47,6 +52,8 @@ if (existsSync(recordsPath)) {
 }
 
 const rpc = makeRpc(cfg.rpcUrl)
+const sender = await prepareSender(cfg, rpc)
+const { why, simFrom } = sender
 const head = (await rpc('Filecoin.ChainHead', [])).Height
 const { State } = await rpc('Filecoin.StateReadState', [cfg.f02, null])
 const root = Object.values(State).find((v) => v && typeof v === 'object' && '/' in v)?.['/']
@@ -72,11 +79,12 @@ const batches = [
   .filter((b) => b.wallets.length)
   .flatMap((b) => chunk(b.wallets).map((wallets) => ({ id: b.id, wallets })))
 console.log(
-  `${cfg.network} claim · epoch ${head} · ${batches.length} batch(es) · every ${cfg.claimEveryHours ?? 24} h · ${account ? 'key ' + claimer : 'DRY RUN, no key'}`,
+  `${cfg.network} claim · epoch ${head} · ${batches.length} batch(es) · every ${cfg.claimEveryHours ?? 24} h · ${why || 'sender ' + sender.address}`,
 )
 
-const iso = new RPC({ api: cfg.rpcUrl, network })
+const iso = new RPC({ api: cfg.rpcUrl, network: isoNetwork(cfg) })
 const failures = []
+let sentThisRun = 0
 for (const b of batches) {
   const label = `claim(${b.id}, ${b.wallets.length} wallet(s))`
   try {
@@ -86,19 +94,10 @@ for (const b of batches) {
       continue
     }
     const params = Buffer.from(dagCbor.encode([b.id, b.wallets.map((w) => fromString(w).toBytes())])).toString('base64')
-    const sim = {
-      Version: 0,
-      To: cfg.f02,
-      From: claimer,
-      Nonce: 0,
-      Value: '0',
-      GasLimit: 0,
-      GasFeeCap: '0',
-      GasPremium: '0',
-      Method: CLAIM,
-      Params: params,
-    }
-    const { MsgRct } = await rpc('Filecoin.StateCall', [sim, null])
+    const { MsgRct } = await rpc('Filecoin.StateCall', [
+      lotusMessage({ to: cfg.f02, from: simFrom, method: CLAIM, params }),
+      null,
+    ])
     if (MsgRct.ExitCode !== 0) throw new Error(`simulation exit code ${MsgRct.ExitCode}`)
     const amounts = dagCbor.decode(Buffer.from(MsgRct.Return, 'base64'))[0].map(bigFromBytes) // a one-field tuple holding amounts[]
     const payout = amounts.reduce((s, a) => s + a, 0n)
@@ -106,28 +105,31 @@ for (const b of batches) {
       console.log(`${label}: nothing to pay`)
       continue
     }
-    if (!account) {
+    const owed = b.wallets.flatMap((w, i) => (amounts[i] > 0n ? [`${w} ${fil(amounts[i])} FIL`] : []))
+    console.log(`${label}: due ${owed.join(', ')}`)
+    if (why) {
       console.log(`${label}: would pay ${fil(payout)} FIL (dry run)`)
       continue
     }
 
-    // Nonce discipline: never stack a message on one of ours that is still pending.
-    const actor = await rpc('Filecoin.StateGetActor', [claimer, null]).catch(() => null)
-    const nonce = await rpc('Filecoin.MpoolGetNonce', [claimer])
-    if (actor && Number(actor.Nonce) !== Number(nonce))
-      throw new Error(`${claimer} has ${Number(nonce) - Number(actor.Nonce)} message(s) pending; not sending on top`)
-
-    const m = await new Message({ to: cfg.f02, from: claimer, value: '0', method: CLAIM, params }).prepare(iso)
-    const maxFee = BigInt(m.gasLimit) * BigInt(m.gasFeeCap)
-    if (maxFee > MAX_FEE || maxFee * 100n > payout * MAX_FEE_PERCENT) {
+    // One sender for crank and Claim: never stack a message on one that has not landed yet (a crank sent just before
+    // this step, or a stuck one), except the Claims this run sent itself. The next run tries again.
+    const pending = await pendingCount(rpc, sender.address)
+    if (pending > sentThisRun) {
+      console.log(`${label}: ${sender.address} has ${pending} message(s) pending; the next run tries again`)
+      continue
+    }
+    const m = await prepareMessage(iso, sender.account, { to: cfg.f02, method: CLAIM, params })
+    const fee = maxFee(m)
+    if (fee > MAX_FEE || fee * 100n > payout * MAX_FEE_PERCENT) {
       console.log(
-        `${label}: not sent, max fee ${fil(maxFee)} FIL against a payout of ${fil(payout)} FIL (cap ${fil(MAX_FEE)} FIL, at most ${MAX_FEE_PERCENT}%)`,
+        `${label}: not sent, max fee ${fil(fee)} FIL against a payout of ${fil(payout)} FIL (cap ${fil(MAX_FEE)} FIL, at most ${MAX_FEE_PERCENT}%)`,
       )
       continue
     }
-    const res = await iso.pushMessage({ msg: m, signature: signMessage(account.privateKey, 'SECP256K1', m) })
-    if (res.error) throw res.error
-    console.log(`${label}: sent ${res.result['/']}, pays ${fil(payout)} FIL, max fee ${fil(maxFee)} FIL`)
+    const cid = await pushPrepared(iso, sender.account, m)
+    sentThisRun++
+    console.log(`${label}: sent ${cid}, pays ${fil(payout)} FIL, max fee ${fil(fee)} FIL`)
   } catch (err) {
     failures.push(label)
     console.error(`${label}: FAILED ${err.message}`)
