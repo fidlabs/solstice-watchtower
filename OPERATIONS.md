@@ -13,8 +13,12 @@ described here.
 1. **Reads** FIP-0118 chain state from public endpoints ([`bin/reader.js`](bin/reader.js)) and appends it to the record.
 2. **Checks for overdue calls** ([`bin/watch.js`](bin/watch.js)): `submitShares` or the gate check not landed in time is
    an alert (Slack and email) and fails the step.
-3. **Records mainnet sector upgrades** ([`bin/upgrades.js`](bin/upgrades.js), from Filfox's public API).
-4. Commits the record to the `data` branch as `record: <epoch>`.
+3. **Checks the fee auctions** ([`bin/fees.js`](bin/fees.js), mainnet): recomputes FIP-0118's FIL price from every
+   Filecoin Pay fee-auction claim and alerts on what could make FIL volume count for more than it is worth. Its state
+   is `mainnet/fees.json` on the `data` branch. Glif keeps traces for 14 days, so if this step stops for longer, a
+   critical alert names the epochs it could not read; fill those from an explorer.
+4. **Records mainnet sector upgrades** ([`bin/upgrades.js`](bin/upgrades.js), from Filfox's public API).
+5. Commits the record to the `data` branch as `record: <epoch>`.
 
 **backup** (environment `production`, holds the sender keys, no git credential), after `read`:
 

@@ -73,6 +73,13 @@ jobs:
         continue-on-error: true
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
+      # Fee-auction check (bin/fees.js): the FIP-0118 FIL price from the Filecoin Pay fee auctions, FIL settled on bound
+      # pairs, self-bindings. Mainnet only (calibnet has no feeWatch). Fails only on a critical finding or an error.
+      - id: fees_mainnet
+        run: node bin/fees.js config/mainnet.json
+        continue-on-error: true
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
       - id: read_calibnet
         run: node bin/reader.js config/calibnet.json
         continue-on-error: true
@@ -104,6 +111,7 @@ jobs:
         env:
           OUTCOMES: >-
             read_mainnet=${{ steps.read_mainnet.outcome }} watch_mainnet=${{ steps.watch_mainnet.outcome }}
+            fees_mainnet=${{ steps.fees_mainnet.outcome }}
             read_calibnet=${{ steps.read_calibnet.outcome }} watch_calibnet=${{ steps.watch_calibnet.outcome }}
             upgrades=${{ steps.upgrades.outcome }}
         run: |
