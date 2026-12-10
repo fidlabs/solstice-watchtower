@@ -22,23 +22,6 @@
         --shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
         --net: #0b57d0;
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #141413;
-          --fg: #e8e7e2;
-          --muted: #9f9e97;
-          --line: #2f2f2b;
-          --card: #1c1c1a;
-          --stripe: #212120;
-          --bad: #ff8a80;
-          --bad-bg: #4a211d;
-          --ok: #7bd88f;
-          --ok-bg: #1a3b26;
-          --warn-bg: #3f3412;
-          --accent: #8ab4f8;
-          --shadow: none;
-        }
-      }
       body {
         margin: 0;
         padding: 28px 16px 64px;
@@ -336,16 +319,566 @@
       table.params td:first-child {
         white-space: nowrap;
       }
+
+      /* Operational dashboard: neutral surfaces, blue navigation, semantic status colours. */
+      :root {
+        --bg: #f3f6fb;
+        --fg: #14243c;
+        --muted: #60718a;
+        --line: #dce4ef;
+        --stripe: #f8fafd;
+        --accent: #245ee8;
+        --bad: #b42336;
+        --bad-bg: #fff0f2;
+        --ok: #177653;
+        --ok-bg: #e9f7ef;
+        --warn-bg: #fff6df;
+        --shadow: 0 4px 20px #14243c05;
+      }
+      body {
+        border-top: 0;
+        padding: 0 28px 48px;
+        font-size: 14px;
+      }
+      main {
+        max-width: 1320px;
+      }
+      .masthead {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 32px 0 24px;
+        border-bottom: 1px solid var(--line);
+      }
+      .eyebrow {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-weight: 700;
+        color: var(--accent);
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-size: 29px;
+        letter-spacing: -0.04em;
+        margin: 0;
+      }
+      .subtitle {
+        margin: 7px 0 0;
+        color: var(--muted);
+      }
+      .toolbar {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      button,
+      select {
+        font: inherit;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 9px 13px;
+        background: white;
+        color: var(--fg);
+      }
+      button {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      button:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: wait;
+      }
+      :focus-visible {
+        outline: 3px solid #90b4ff;
+        outline-offset: 3px;
+      }
+      .net {
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        background: var(--ok-bg);
+        color: var(--ok);
+        padding: 4px 8px;
+      }
+      body[data-net='calibnet'] .net {
+        background: #e9efff;
+        color: var(--accent);
+      }
+      .views {
+        margin: 0;
+        padding: 4px;
+        background: #e7edf6;
+        border-radius: 10px;
+        gap: 3px;
+      }
+      .views a {
+        border: 0;
+        background: transparent;
+        border-radius: 7px;
+        padding: 7px 13px;
+      }
+      .views a.here {
+        background: white;
+        color: var(--accent);
+        box-shadow: 0 1px 3px #14243c12;
+      }
+      #head {
+        font-size: 12px;
+        margin: 16px 0;
+        overflow-wrap: anywhere;
+      }
+      .health {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 13px 18px;
+      }
+      .health-item {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-size: 12px;
+      }
+      .health-item strong {
+        font-weight: 600;
+      }
+      .health-value {
+        color: var(--muted);
+      }
+      .health-value[data-tone='ok'] {
+        color: var(--ok);
+      }
+      .health-value[data-tone='warn'] {
+        color: #986500;
+      }
+      .health-value[data-tone='bad'] {
+        color: var(--bad);
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+        margin: 20px 0;
+      }
+      .metric {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: var(--shadow);
+      }
+      .metric-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .metric-value {
+        display: block;
+        font-size: 32px;
+        font-weight: 650;
+        letter-spacing: -0.04em;
+        margin: 9px 0 4px;
+      }
+      .metric-note {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      details#glance {
+        padding: 22px;
+        border-radius: 12px;
+        margin: 0;
+      }
+      details#glance > summary {
+        font-size: 16px;
+      }
+      .glance-row {
+        margin: 16px 0 8px;
+        line-height: 1.8;
+      }
+      #glanceQuarter {
+        margin-top: 20px;
+        border-top: 1px solid var(--line);
+        padding-top: 4px;
+      }
+      .bar {
+        height: 14px;
+        margin: 16px 0;
+        border-radius: 5px;
+      }
+      .seg-none {
+        background: #dfe8f7;
+      }
+      .seg-cut {
+        background: #8b9fc2;
+      }
+      .phases {
+        display: grid;
+        gap: 8px;
+      }
+      .phases li {
+        color: var(--muted);
+      }
+      .phases li.here {
+        color: var(--fg);
+      }
+      .panel {
+        margin-top: 24px;
+        padding: 22px;
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 0 0 8px;
+        border: 0;
+        padding: 0;
+        letter-spacing: -0.02em;
+      }
+      .section-note {
+        font-size: 13px;
+        margin: 0 0 16px;
+        color: var(--muted);
+      }
+      .panel .metrics {
+        margin: 0 0 16px;
+      }
+      .panel .metric {
+        box-shadow: none;
+        padding: 16px;
+      }
+      .panel .metric-value {
+        font-size: 24px;
+        overflow-wrap: anywhere;
+      }
+      .banner,
+      .banner.stopped {
+        background: var(--warn-bg);
+        color: #805600;
+        border: 1px solid #eed9a4;
+        padding: 12px 16px;
+        font-size: 13px;
+        font-weight: 500;
+      }
+      .filters {
+        padding: 12px 0;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+      }
+      .filters label {
+        display: flex;
+        gap: 9px;
+        align-items: center;
+      }
+      input[type='checkbox'] {
+        accent-color: var(--accent);
+      }
+      th {
+        background: #f7f9fd;
+        font-size: 10px;
+        padding: 12px 14px;
+      }
+      td {
+        padding: 13px 14px;
+        font-size: 12px;
+      }
+      .scroll {
+        box-shadow: none;
+      }
+      details.quarter > summary {
+        padding: 12px 0;
+        font-size: 13px;
+      }
+      .help {
+        margin: 12px 0;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .help summary {
+        cursor: pointer;
+      }
+      .state-panel > summary {
+        cursor: pointer;
+        font-size: 17px;
+        font-weight: 600;
+      }
+      .state-panel .section-note {
+        margin-top: 12px;
+      }
+      footer {
+        margin-top: 32px;
+        font-size: 11px;
+        line-height: 1.8;
+      }
+      @media (max-width: 850px) {
+        .masthead {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .metrics {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 480px) {
+        body {
+          padding: 0 14px 32px;
+        }
+        h1 {
+          font-size: 25px;
+        }
+        .metric {
+          padding: 14px;
+        }
+        .metric-value {
+          font-size: 27px;
+        }
+        .panel,
+        details#glance {
+          padding: 16px;
+        }
+        .health {
+          gap: 12px;
+          flex-direction: column;
+        }
+        .toolbar {
+          width: 100%;
+          justify-content: space-between;
+        }
+      }
+      .updated {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .data-details {
+        margin: 14px 0;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .data-details summary {
+        cursor: pointer;
+      }
+      .attention {
+        margin: 16px 0;
+        padding: 14px 18px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: white;
+      }
+      .attention h2 {
+        font-size: 13px;
+        margin: 0;
+      }
+      .attention .banner {
+        margin-bottom: 0;
+      }
+      .attention-clear {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .empty-state {
+        padding: 18px;
+        background: var(--stripe);
+        border-radius: 8px;
+        color: var(--muted);
+      }
+      .copy-address {
+        font:
+          11px ui-monospace,
+          monospace;
+        padding: 3px 6px;
+        margin: 3px;
+      }
+      .action-name {
+        font-weight: 600;
+      }
+      .action-detail {
+        display: block;
+        margin-top: 5px;
+      }
+      .gate-status {
+        display: block;
+        color: var(--fg);
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      .timeline-heading {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--muted);
+        margin-top: 16px;
+      }
+      .timeline-position {
+        position: relative;
+        height: 42px;
+        margin-top: 8px;
+      }
+      .timeline-position span {
+        position: absolute;
+        font-size: 11px;
+        color: var(--accent);
+        white-space: nowrap;
+        line-height: 1.6;
+      }
+      .timeline-position b {
+        display: block;
+        font-size: 15px;
+        font-weight: 750;
+      }
+      .timeline-dates {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 11px;
+        color: var(--muted);
+        margin: -6px 0 16px;
+      }
+      .timeline-dates time {
+        display: block;
+        color: var(--fg);
+        font-weight: 600;
+      }
+      .timeline-dates > :last-child {
+        text-align: right;
+      }
+      .bar {
+        overflow: visible;
+      }
+      .bar > .timeline-segment {
+        overflow: visible;
+        cursor: help;
+      }
+      .timeline-segment:first-child {
+        border-radius: 5px 0 0 5px;
+      }
+      .timeline-segment:nth-last-child(2) {
+        border-radius: 0 5px 5px 0;
+      }
+      .timeline-tooltip {
+        display: none;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 20;
+        box-sizing: border-box;
+        width: min(260px, calc(100vw - 16px));
+        padding: 9px 11px;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: var(--fg);
+        color: white;
+        box-shadow: 0 4px 16px #14243c25;
+        white-space: normal;
+        font-size: 11px;
+        line-height: 1.45;
+        pointer-events: none;
+      }
+      .timeline-tooltip strong,
+      .timeline-tooltip time {
+        display: block;
+      }
+      .timeline-tooltip time {
+        margin-top: 6px;
+        color: #c7d7f0;
+        font-size: 11px;
+      }
+      .timeline-segment:hover .timeline-tooltip,
+      .timeline-segment:focus .timeline-tooltip {
+        display: block;
+      }
+      .bar .now {
+        pointer-events: auto;
+        cursor: help;
+        width: 18px;
+        margin-left: -9px;
+        top: -6px;
+        bottom: -6px;
+        background: transparent;
+        overflow: visible;
+        z-index: 6;
+      }
+      .bar .now::before {
+        content: '';
+        position: absolute;
+        left: 6px;
+        width: 6px;
+        top: 0;
+        bottom: 0;
+        border-radius: 3px;
+        background: var(--accent);
+        box-shadow: 0 0 0 2px white;
+      }
+      .bar .now:hover .timeline-tooltip,
+      .bar .now:focus .timeline-tooltip {
+        display: block;
+      }
     </style>
   </head>
   <body>
     <main>
-      <h1>Solstice watchtower <span id="net" class="net"></span></h1>
-      <div id="views" class="views muted"></div>
-      <div id="head" class="muted">loading…</div>
-      <div id="banner"></div>
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">Filecoin / Network intelligence</p>
+          <h1>Solstice Watchtower <span id="net" class="net"></span></h1>
+          <p class="subtitle">Governance activity and service rewards, in view.</p>
+        </div>
+        <div class="toolbar">
+          <nav id="views" class="views" aria-label="Network"></nav>
+          <span id="updatedLabel" class="updated">Waiting for data</span>
+          <button id="refreshButton" type="button">↻ Refresh</button>
+        </div>
+      </header>
+      <section class="data-details" id="dataDetails" aria-label="Data details">
+        <strong>Data details</strong>
+        <div id="head" class="muted">Loading network data…</div>
+      </section>
+      <div class="health" aria-label="Data health" role="status">
+        <div class="health-item">
+          <strong>Reader record</strong><span id="readerHealth" class="health-value">Waiting</span>
+        </div>
+        <div class="health-item"><strong>Live RPC</strong><span id="rpcHealth" class="health-value">Waiting</span></div>
+        <div class="health-item">
+          <strong>Data freshness</strong><span id="freshHealth" class="health-value">Waiting</span>
+        </div>
+      </div>
+      <section class="attention" aria-label="Data checks">
+        <h2 id="attentionTitle">Checking data</h2>
+        <p id="attentionClear" class="attention-clear">Waiting for reader and RPC results.</p>
+        <div id="banner" role="status"></div>
+      </section>
+      <section class="metrics" aria-label="Network overview">
+        <div class="metric">
+          <span class="metric-label">Current quarter</span><strong id="metricQuarter" class="metric-value">—</strong
+          ><span class="metric-note">Network settlement cycle</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Orchestrators</span><strong id="metricOrch" class="metric-value">—</strong
+          ><span class="metric-note">Admitted in the recorded history</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Queued writes</span><strong id="metricQueue" class="metric-value">—</strong
+          ><span class="metric-note">Latest successful live read</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Next gate check</span><strong id="metricGate" class="metric-value">—</strong
+          ><span id="metricGateNote" class="metric-note">Waiting for contract state</span>
+        </div>
+      </section>
       <details id="glance" open>
-        <summary>At a glance</summary>
+        <summary>Quarter &amp; network overview</summary>
         <div id="glanceStreams" class="glance-row muted">streams: waiting for the live read…</div>
         <div id="glanceQuarter"></div>
         <div id="glanceGate"></div>
@@ -353,36 +886,55 @@
         <div id="glanceTasks"></div>
       </details>
 
-      <h2>1. Queued writes</h2>
-      <div class="muted">Writes waiting in the f02 pending-write queue. Time left runs in your browser.</div>
-      <div id="live"></div>
-      <div class="muted">Recorded by the reader:</div>
-      <div id="queue"></div>
-
-      <h2>2. What landed</h2>
-      <div class="muted">
-        Result: for a message, <b>ok</b> or <b>failed</b> with the reason (reverted by the contract, out of gas, or the
-        call inside a Safe failed); for a claim check, whether the wallet balance moved by the event's amount; for a gap
-        (epochs the reader could not read from the node), <b>not read</b>. Events have no result of their own: the
-        result is on the message that emitted them.
-      </div>
-      <div class="filters">
-        <label
-          >Source
-          <select id="fSource">
-            <option value="">all</option>
-            <option>f02</option>
-            <option>SRA</option>
-            <option>SWA</option>
-          </select></label
-        >
-        <label><input type="checkbox" id="fBad" /> only failed messages</label>
-      </div>
-      <div id="landed"></div>
-
-      <h2>3. State</h2>
-      <div class="muted">Values that leave no event. Each line shows the last value read and when it last changed.</div>
-      <div id="state"></div>
+      <section class="panel">
+        <h2>Scheduled on-chain changes</h2>
+        <p class="section-note">Changes accepted on-chain, waiting to take effect.</p>
+        <div id="live"></div>
+        <details class="data-details" id="recordedQueue">
+          <summary>Compare with reader snapshot</summary>
+          <div id="queue"></div>
+        </details>
+      </section>
+      <section class="panel">
+        <h2>Activity history</h2>
+        <p class="section-note">On-chain events, transaction results and verification checks.</p>
+        <details class="help">
+          <summary>How to read results</summary>
+          <div class="muted">
+            Result: for a message, <b>ok</b> or <b>failed</b> with the reason (reverted by the contract, out of gas, or
+            the call inside a Safe failed); for a claim check, whether the wallet balance moved by the event's amount;
+            for a gap (epochs the reader could not read from the node), <b>not read</b>. Events have no result of their
+            own: the result is on the message that emitted them.
+          </div>
+        </details>
+        <div class="filters">
+          <label
+            >Source
+            <select id="fSource">
+              <option value="">all</option>
+              <option>f02</option>
+              <option>SRA</option>
+              <option>SWA</option>
+            </select></label
+          >
+          <label><input type="checkbox" id="fBad" /> only failed messages</label>
+        </div>
+        <div id="landed"></div>
+      </section>
+      <section class="panel" id="upgradesPanel" hidden>
+        <h2>Sector upgrades</h2>
+        <p class="section-note">
+          Committed-capacity sectors raised to the 10x quality with <code>UpgradeSectorQuality</code> (FIP-0118 §1.2).
+        </p>
+        <div id="upgrades"></div>
+      </section>
+      <details class="panel state-panel">
+        <summary>Contract state &amp; recorded values</summary>
+        <div class="muted">
+          Values that leave no event. Each line shows the last value read and when it last changed.
+        </div>
+        <div id="state"></div>
+      </details>
       <section id="alerts" hidden>
         <h2>Email alerts</h2>
         <div class="muted">
@@ -402,7 +954,6 @@
           <button type="submit">Subscribe</button> <span id="alertsMsg" class="muted"></span>
         </form>
       </section>
-      <div id="upgrades"></div>
       <footer class="muted">
         <div id="netnote"></div>
         <div id="foot"></div>
@@ -421,8 +972,7 @@
       // its root. The page asks it first, so the record is fresh even when this page was published long ago; the copy
       // bundled next to the page (data/) is the fallback.
       const REPO_RAW = 'https://raw.githubusercontent.com/fidlabs/solstice-watchtower/refs/heads/data/'
-      // The reader runs about hourly, so a single late or failed run doesn't show the warning; two missed runs do.
-      const STALE_MINUTES = 150
+      const STALE_MINUTES = 60
       // The email alert service (alerts-service/). Empty: the sign-up form stays hidden. Its ALLOWED_ORIGINS must include
       // the origin this page is served from.
       const ALERTS_URL = ''
@@ -486,25 +1036,108 @@
 
       const slot = (w) => `${w.op}|${w.streamId ?? ''}|${w.effectiveEpoch}`
 
+      let fetchedAt = null
+      const disclosureState = new Map()
+      function disclosureKey(el) {
+        return (
+          el.id ||
+          el.dataset.key ||
+          `${el.parentElement.id}|${el.className}|${el.querySelector('summary')?.textContent}`
+        )
+      }
+      function rememberDetails() {
+        document.querySelectorAll('details').forEach((el) => disclosureState.set(disclosureKey(el), el.open))
+      }
+      function restoreDetails() {
+        document.querySelectorAll('details').forEach((el) => {
+          const key = disclosureKey(el)
+          if (disclosureState.has(key)) el.open = disclosureState.get(key)
+        })
+      }
+      function updateAge() {
+        if (fetchedAt) {
+          const minutes = Math.max(0, Math.floor((Date.now() - fetchedAt) / 60000))
+          $('updatedLabel').textContent = minutes ? `Fetched ${minutes} min ago` : 'Fetched just now'
+        }
+      }
+      function updateAttention() {
+        const problems = $('banner').textContent.trim() || refreshError.textContent.trim()
+        $('attentionTitle').textContent = problems ? 'Needs attention' : 'Data checks'
+        $('attentionClear').hidden = Boolean(problems)
+        $('attentionClear').textContent =
+          'No data freshness or connection warnings. Transaction results are listed below.'
+      }
+      const addressButton = (address) =>
+        `<button type="button" class="copy-address" data-copy="${esc(address)}" title="Copy ${esc(address)}" aria-label="Copy address ${esc(address)}">${esc(address.slice(0, 7))}…${esc(address.slice(-5))} ⧉</button>`
+      function positionTimelineTip(segment, x, y) {
+        const tip = segment.querySelector('.timeline-tooltip')
+        if (!tip) return
+        const box = tip.getBoundingClientRect()
+        const left = Math.max(8, Math.min(x + 14, window.innerWidth - box.width - 8))
+        const top = y + 14 + box.height <= window.innerHeight - 8 ? y + 14 : Math.max(8, y - box.height - 14)
+        tip.style.left = `${left}px`
+        tip.style.top = `${top}px`
+      }
+      document.addEventListener('pointermove', (event) => {
+        const segment = event.target.closest('.timeline-segment, .now')
+        if (segment) positionTimelineTip(segment, event.clientX, event.clientY)
+      })
+      document.addEventListener('focusin', (event) => {
+        const segment = event.target.closest('.timeline-segment, .now')
+        if (!segment) return
+        const box = segment.getBoundingClientRect()
+        positionTimelineTip(segment, box.left + box.width / 2, box.bottom)
+      })
+      document.addEventListener('click', async (event) => {
+        const button = event.target.closest('[data-copy]')
+        if (!button) return
+        try {
+          await navigator.clipboard.writeText(button.dataset.copy)
+          button.textContent = 'Copied'
+        } catch {
+          button.textContent = button.dataset.copy
+          button.title = 'Copy unavailable; select this address to copy manually'
+        }
+      })
+      let refreshing = false
+      let displayedLastRun = null
+      let tickTimer
+
       async function main() {
-        // Record: the repo first (not when developing on localhost, and only for the real record), else the bundled copy.
+        // Live networks use the repo first, including on localhost; the bundled copy is the initial fallback.
         const load = (base) =>
           Promise.all([
-            fetch(base + dir + 'status.json').then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
-            fetch(base + dir + 'records.jsonl').then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
+            fetch(base + dir + 'status.json', { cache: 'no-cache', signal: AbortSignal.timeout(30000) }).then((r) =>
+              r.ok ? r.json() : Promise.reject(r.status),
+            ),
+            fetch(base + dir + 'records.jsonl', { cache: 'no-cache', signal: AbortSignal.timeout(30000) }).then((r) =>
+              r.ok ? r.text() : Promise.reject(r.status),
+            ),
           ])
-        const useRepo = LIVE.includes(dataset) && !['localhost', '127.0.0.1'].includes(location.hostname)
+
+        const useRepo = LIVE.includes(dataset)
+
         let from = 'the copy published with this page'
+
         const [status, text] = await (useRepo
           ? load(REPO_RAW)
               .then((x) => ((from = 'the repo'), x))
-              .catch(() => load(BUNDLED))
+              .catch((err) => {
+                if (displayedLastRun) throw err
+                return load(BUNDLED)
+              })
           : load(BUNDLED))
         const records = text
           .split('\n')
           .filter(Boolean)
           .map((l) => JSON.parse(l))
           .sort((a, b) => a.epoch - b.epoch)
+        if (displayedLastRun && new Date(status.lastRun) < new Date(displayedLastRun))
+          throw new Error('Received an older record; keeping the displayed data')
+        displayedLastRun = status.lastRun
+        fetchedAt = Date.now()
+        updateAge()
+        $('banner').innerHTML = ''
         records0 = records
         const nowEpoch = () => Math.floor((Date.now() / 1000 - status.genesisTimestamp) / status.epochSeconds)
         const quarterStart = (q) => status.activationEpoch + (q - 1) * status.epochsPerQuarter
@@ -520,27 +1153,32 @@
           status.network === 'mainnet'
             ? 'https://filfox.info/en/message/'
             : 'https://calibration.filfox.info/en/message/'
-        $('views').innerHTML =
-          'You are looking at <b>' +
-          esc(status.network) +
-          '</b>. Other networks: ' +
-          Object.entries(VIEWS)
-            .map(([k, v]) =>
-              k === dataset ? `<a class="here">${v}</a>` : `<a href="${k === 'mainnet' ? '?' : `?data=${k}`}">${v}</a>`,
-            )
-            .join(' | ')
+        $('views').innerHTML = Object.entries(VIEWS)
+          .map(
+            ([k]) =>
+              `<a class="${k === dataset ? 'here' : ''}" ${k === dataset ? 'aria-current="page"' : ''} href="${k === 'mainnet' ? '?' : '?data=' + k}">${k === 'mainnet' ? 'Mainnet' : 'Calibnet'}</a>`,
+          )
+          .join('')
+        $('metricQuarter').textContent = quarterNow ? `Q${quarterNow}` : 'Pre-launch'
         $('head').innerHTML =
           `last epoch read ${status.lastEpoch} (${utc(epochTime(status.lastEpoch))}) · ` +
           (quarterNow ? `quarter ${quarterNow} now` : 'before activation') +
           ` · <a href="${BUNDLED}${dir}records.jsonl">record file</a>`
         // The network note is background, not a warning: it sits in the footer. Only warnings (the stopped reader) go on top.
         if (NOTES[dataset]) $('netnote').innerHTML = `<p><b>About this network.</b> ${esc(NOTES[dataset])}</p>`
-        $('head').innerHTML += ` · record from ${from}`
+        $('head').innerHTML +=
+          ` · record from ${from} · reader updated ${utc(status.lastRun)} · fetched ${utc(new Date().toISOString())}`
         // Rule: a reader that stopped must be visible. The live read below does not depend on the reader.
-        const ageMin = Math.round((Date.now() - new Date(status.lastRun)) / 60000)
+        const ageMin = Math.floor((Date.now() - new Date(status.lastRun)) / 60000)
+        health('readerHealth', 'Record loaded', 'ok')
+        health(
+          'freshHealth',
+          ageMin > STALE_MINUTES ? `${ageMin} min old` : 'Up to date',
+          ageMin > STALE_MINUTES ? 'warn' : 'ok',
+        )
         if (LIVE.includes(dataset) && ageMin > STALE_MINUTES)
           $('banner').innerHTML +=
-            `<div class="banner stopped">The reader has not run since ${utc(status.lastRun)} (${ageMin} minutes ago). The history below may be incomplete.</div>`
+            `<div class="banner stopped">Displayed data is outdated: the latest reader timestamp received is ${utc(status.lastRun)} (${ageMin} minutes ago). The history below may be incomplete.</div>`
         glanceQuarter(status, records, nowEpoch, epochTime, quarterStart)
         glanceOrchestrators(records)
         glanceParams(status, records, nowEpoch, epochTime, quarterStart)
@@ -554,10 +1192,14 @@
             } catch {}
           }
         } catch {}
-        liveRead(status, nowEpoch, epochTime).catch((err) => {
-          $('live').innerHTML =
-            `<div class="banner stopped">Live read of f02 failed: ${esc(err.message)}. Parts 1 and 3 show recorded values only.</div>`
-        })
+        health('rpcHealth', 'Checking…', '')
+        await liveRead(status, nowEpoch, epochTime)
+          .then(() => health('rpcHealth', 'Connected', 'ok'))
+          .catch((err) => {
+            health('rpcHealth', 'Refresh failed', 'bad')
+            $('banner').innerHTML +=
+              `<div class="banner stopped">Could not refresh live f02 data: ${esc(err.message)}. Any previously displayed live values have been retained.</div>`
+          })
 
         // 1. queued writes: from the f02 state when the reader has it, and rebuilt from events as a cross-check
         const fromEvents = new Map()
@@ -598,22 +1240,26 @@
                 .join('') +
               '</table></div>'
         $('queue').innerHTML = queueHtml
-        const tick = () =>
+        const tick = () => {
+          updateAge()
           document.querySelectorAll('[data-effective]').forEach((td) => {
             td.innerHTML = timeLeft(td.dataset.effective - nowEpoch(), status.epochSeconds)
           })
+        }
         tick()
-        setInterval(tick, 30000)
+        clearInterval(tickTimer)
+        tickTimer = setInterval(tick, 30000)
 
         // 2. what landed: events, messages and claim checks, one table per quarter, newest quarter first and newest row first
         const landedRow = (r) => `<tr>
-        <td class="nowrap">${utc(r.time)}<br><span class="muted">epoch ${r.epoch}</span></td>
+        <td><span class="action-name">${esc(r.name)}</span><details class="row action-detail" data-key="${esc(JSON.stringify(r))}"><summary class="muted">View details</summary><div>${summary(r.fields)}</div><pre>${esc(JSON.stringify(r, null, 2))}</pre></details>
+          ${r.from ? `<span class="muted">from ${addressButton(r.from)}${r.via ? ` via ${addressButton(r.via)}` : ''}</span>` : ''}</td>
         <td class="nowrap">${esc(r.source)}<br><span class="muted">${r.kind}</span></td>
-        <td><details class="row"><summary><b>${esc(r.name)}</b> ${summary(r.fields)}</summary><pre>${esc(JSON.stringify(r, null, 2))}</pre></details>
-          ${r.from ? `<span class="muted">from ${esc(r.from)}${r.via ? ` via ${esc(r.via)}` : ''}</span>` : ''}</td>
         <td class="result">${r.kind === 'message' ? (r.ok ? '<span class="ok">ok</span>' : `<span class="bad">failed</span><br>${esc(r.error ?? '')}`) : r.name === 'claim check' ? (r.fields.matches ? '<span class="ok">matches</span>' : '<span class="bad">does not match</span>') : r.kind === 'gap' ? '<span class="bad">not read</span>' : '<span class="muted">–</span>'}</td>
+        <td class="nowrap">${utc(r.time)}<br><span class="muted">epoch ${r.epoch}</span></td>
         <td class="nowrap">${r.tx ? `<a href="${msgLink(r.tx)}">message</a>` : r.msgCid ? `<a href="${msgLink(r.msgCid)}">message</a>` : ''}</td></tr>`
         function renderLanded() {
+          rememberDetails()
           const source = $('fSource').value,
             onlyBad = $('fBad').checked
           const rows = records.filter(
@@ -625,7 +1271,7 @@
           const quarters = [...new Set(rows.map((r) => r.quarter))].sort((a, b) => b - a)
           $('landed').innerHTML =
             rows.length === 0
-              ? '<p>Nothing yet.</p>'
+              ? '<p class="empty-state">No activity matches the selected filters.</p>'
               : quarters
                   .map((q, i) => {
                     const label =
@@ -640,11 +1286,13 @@
                       .reverse()
                       .map(landedRow)
                       .join('')
-                    return `<details class="quarter" ${i === 0 ? 'open' : ''}><summary>${label} <span class="muted">(${rows.filter((r) => r.quarter === q).length})</span></summary>
-        <div class="scroll"><table><tr><th>time</th><th>source</th><th>what</th><th>result</th><th>link</th></tr>${body}</table></div></details>`
+                    return `<details class="quarter" data-key="quarter-${q}" ${i === 0 ? 'open' : ''}><summary>${label} <span class="muted">(${rows.filter((r) => r.quarter === q).length})</span></summary>
+        <div class="scroll"><table><tr><th>Action</th><th>Source</th><th>Result</th><th>Time (UTC)</th><th>Explorer</th></tr>${body}</table></div></details>`
                   })
                   .join('')
+          restoreDetails()
         }
+        restoreDetails()
         $('fSource').onchange = $('fBad').onchange = renderLanded
         renderLanded()
 
@@ -711,15 +1359,22 @@
         const owners = new Set(miners.map((m) => m.owner).filter(Boolean)).size
         const short = (a) => (a ? a.slice(0, 8) + '…' + a.slice(-4) : '–')
         const failed = all.length - ok.length - up.unread
-        $('upgrades').innerHTML = `<h2>4. Sector upgrades (${esc(up.network)})</h2>
-    <div class="muted">Committed-capacity sectors raised to the 10x quality with the miner method <code>UpgradeSectorQuality</code> (FIP-0118 §1.2, method 37), which costs the miner a pledge top-up and emits no event.
-      Collected from Filfox's public API by <code>bin/upgrades.js</code>: each message's two calls into f04 give the power and the pledge it added. Last fetched ${utc(up.lastRun)}.</div>
-    <div class="glance-row">${ok.length ? `<b>${ok.length}</b> successful upgrade messages · <b>${miners.length}</b> miner ids · <b>${owners}</b> owner addresses · QAP added <b>${pib(qap)}</b> · pledge added <b>${fil(pledge)}</b> · ${utc(ok[0].time)} to ${utc(ok.at(-1).time)}` : 'No upgrade message yet.'}</div>
-    <div class="muted" style="font-size:12px">Raw-equivalent at 1x: ${pib(qap / 9n)}, assuming every upgraded sector went from 1x to 10x (QAP delta = 9 × raw size).
-      Not counted: CC sectors raised to 10x through SnapDeals (<code>ProveReplicaUpdates3</code>).${failed ? ` ${failed} failed message(s) not counted.` : ''}${up.unread ? ` <span class="bad">${up.unread} message(s) or miner(s) could not be read from Filfox on the last run; they are tried again on the next.</span>` : ''}</div>
+        const tile = (label, value, note) =>
+          `<div class="metric"><span class="metric-label">${label}</span><strong class="metric-value">${value}</strong><span class="metric-note">${note}</span></div>`
+        $('upgradesPanel').hidden = false
+        $('upgrades').innerHTML = `${
+          ok.length
+            ? `<div class="metrics">
+        ${tile('Upgrade messages', ok.length, `${utc(ok[0].time).slice(0, 10)} to ${utc(ok.at(-1).time).slice(0, 10)}`)}
+        ${tile('Miners', miners.length, `${owners} owner address${owners === 1 ? '' : 'es'}`)}
+        ${tile('QAP added', pib(qap), `${pib(qap / 9n)} raw at 1x`)}
+        ${tile('Pledge added', fil(pledge).replace(/\.\d+/, ''), 'Locked by the upgrades')}
+      </div>`
+            : '<p class="muted">No upgrade message yet.</p>'
+        }${up.unread ? `<div class="banner">${up.unread} message(s) or miner(s) could not be read from Filfox on the last run; they are tried again on the next.</div>` : ''}
     ${
       miners.length
-        ? `<div class="scroll"><table><tr><th>miner</th><th>owner</th><th>sector size</th><th>messages</th><th>QAP added</th><th>pledge added</th></tr>` +
+        ? `<div class="scroll"><table><tr><th>Miner</th><th>Owner</th><th>Sector size</th><th>Messages</th><th>QAP added</th><th>Pledge added</th></tr>` +
           miners
             .map(
               (m) =>
@@ -728,7 +1383,11 @@
             .join('') +
           '</table></div>'
         : ''
-    }`
+    }
+    <details class="help"><summary>How these are counted</summary><div class="muted">
+      The method emits no event, so <code>bin/upgrades.js</code> collects the messages from Filfox's public API: each message's two calls into f04 give the power and the pledge it added.
+      Raw at 1x assumes every upgraded sector went from 1x to 10x (QAP added = 9 × raw size). Not counted: CC sectors raised to 10x through SnapDeals (<code>ProveReplicaUpdates3</code>).${failed ? ` ${failed} failed message(s) are not counted.` : ''}
+      Last fetched ${utc(up.lastRun)}.</div></details>`
       }
 
       // Live read: the f02 state as of now, asked from the chain by this browser. Shown above the recorded values.
@@ -738,6 +1397,7 @@
           const body = await (
             await fetch(status.rpcUrl, {
               method: 'POST',
+              signal: AbortSignal.timeout(30000),
               headers: { 'content-type': 'application/json' },
               body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }),
             })
@@ -745,7 +1405,7 @@
           if (body.error) throw new Error(`${method}: ${body.error.message}`)
           return body.result
         }
-        glanceGate(status, rpc).catch(() => {}) // the gate line is extra: a failed read leaves it out
+        await glanceGate(status, rpc).catch(() => {}) // the gate line is extra: a failed read leaves it out
         const { State } = await rpc('Filecoin.StateReadState', [status.f02, null])
         const root = Object.values(State).find((v) => v && typeof v === 'object' && '/' in v)?.['/']
         const at = `live from the chain, f02 epoch ${State.Epoch} (${utc(epochTime(State.Epoch))})`
@@ -763,10 +1423,11 @@
           recorded &&
           JSON.stringify(recorded.fields.pendingWrites.map(slot).sort()) !==
             JSON.stringify(live.pendingWrites.map(slot).sort())
+        $('metricQueue').textContent = live.pendingWrites.length
         footnote(live, status)
         glanceStreams(live, nowEpoch)
         $('live').innerHTML =
-          `<p><b>Live:</b> ${at}. ${live.pendingWrites.length} queued write(s).` +
+          `<p class="${live.pendingWrites.length ? '' : 'empty-state'}"><b>${live.pendingWrites.length ? `${live.pendingWrites.length} scheduled changes` : 'No scheduled changes'}</b><br><span class="muted">${at}.</span>` +
           (differs
             ? ` <span class="bad">This differs from the recorded queue of ${utc(recorded.time)}.</span> The recorded one is older; if the difference stays after the next reader run, check both.`
             : '') +
@@ -803,6 +1464,7 @@
             pairOf.set(`${f.payer}|${f.operator}`, f.orchestrator)
           if (r.name === 'BindingCanceled') pairOf.delete(`${f.payer}|${f.operator}`)
         }
+        $('metricOrch').textContent = admitted.size
         const short = (a) => a.slice(0, 6) + '…' + a.slice(-4)
         const counts = [...admitted].map((o) => {
           const n = [...pairOf.values()].filter((x) => x === o).length
@@ -845,13 +1507,36 @@
         const cutoff = priced ? Number(priced.fields.registrationCutoff) : 0
         const pct = (x) => ((100 * x) / L).toFixed(2) + '%'
         // The bar carries only colours; the phase list under it gives each phase with its times (readable on a phone).
-        const seg = (cls, len, label) =>
-          len > 0 ? `<div class="${cls}" style="width:${pct(len)}" title="${label}"></div>` : ''
+        let segmentStart = s
+        const seg = (cls, len, label) => {
+          if (len <= 0) return ''
+          const from = segmentStart
+          segmentStart += len
+          const descriptions = {
+            'seg-none':
+              Q === 1
+                ? 'Activity accumulates during Q1. Its volume is posted and verified in Q2.'
+                : 'The settlement window dates are not available in the current record.',
+            'seg-post': `Orchestrators publish their Filecoin Pay volume for Q${Q - 1}.`,
+            'seg-verify': 'Posted volume can be verified and corrected before it becomes binding.',
+            'seg-bound': 'The volume is binding. Share submission and the quarterly gate check can take place.',
+            'seg-cut': `Pairs registered in this window apply from Q${Q + 1}; they do not cover the current quarter.`,
+          }
+          const names = {
+            'seg-none': Q === 1 ? 'Activity collection' : label,
+            'seg-post': 'Posting window',
+            'seg-verify': 'Verification window',
+            'seg-bound': 'Settlement',
+            'seg-cut': 'Registration cutoff',
+          }
+          const id = `timeline-tip-${cls}`
+          return `<div class="${cls} timeline-segment" style="width:${pct(len)}" tabindex="0" aria-label="${esc(names[cls])}" aria-describedby="${id}"><span class="timeline-tooltip" id="${id}" role="tooltip"><strong>${esc(names[cls])}</strong>${esc(descriptions[cls])}<time>${utc(epochTime(from))} → ${utc(epochTime(segmentStart))}</time></span></div>`
+        }
         // Quarters of a day or more cross midnight: then each time carries its day ("Mon 28 13:00").
         const hhmm = (x) => {
           const d = new Date(epochTime(x))
           const t = d.toISOString().slice(11, 16)
-          return L * status.epochSeconds >= 86400 ? `${d.toUTCString().slice(0, 3)} ${d.getUTCDate()} ${t}` : t
+          return L * status.epochSeconds >= 86400 ? `${d.toISOString().slice(0, 10)} ${t}` : t
         }
         const phases = []
         const phaseRow = (cls, from, to, label) =>
@@ -900,7 +1585,10 @@
             : ''
         $('glanceQuarter').innerHTML =
           `<div class="glance-row"><b>Quarter:</b> Q${Q} · ${phase}${inCut}</div>` +
-          `<div class="bar">${segs}<div class="now" style="left:${pct(now - s)}" title="now, epoch ${now}"></div></div>` +
+          `<div class="timeline-heading">Quarter timeline · UTC · Hover or focus a segment for details</div>` +
+          `<div class="timeline-position"><span style="left:clamp(0px, ${pct(now - s)}, calc(100% - 150px))"><b>You are here</b>${utc(epochTime(now))}</span></div>` +
+          `<div class="bar">${segs}<div class="now" style="left:${pct(now - s)}" tabindex="0" aria-label="You are here" aria-describedby="timeline-now-tip"><span id="timeline-now-tip" class="timeline-tooltip" role="tooltip"><strong>You are here · Q${Q}</strong>Position at the last dashboard refresh.<time>${utc(epochTime(now))}</time>Epoch ${now}</span></div></div>` +
+          `<div class="timeline-dates"><div>Quarter starts<time datetime="${epochTime(s)}">${utc(epochTime(s))}</time></div><div>Quarter ends<time datetime="${epochTime(e)}">${utc(epochTime(e))}</time></div></div>` +
           `<ul class="phases">${phases.join('')}</ul><div class="muted" style="font-size:12px">Q${Q}: ${utc(epochTime(s))} to ${utc(epochTime(e))}${cutoff ? '' : ' · REGISTRATION_CUTOFF not set'}</div>`
       }
 
@@ -964,6 +1652,17 @@
                   ? `Q${q} bound: ${usd(bound.fields.usd)}, ${BigInt(bound.fields.usd) >= target ? 'at or above' : 'below'} the target`
                   : `Q${q} not bound yet`,
               ]
+        $('metricGate').textContent = steps >= GATE_STEPS ? 'Complete' : `Q${q}`
+        $('metricGateNote').textContent = steps >= GATE_STEPS ? 'All gate steps completed' : `Target ${usd(target)}`
+        const gateStatus = document.createElement('span')
+        gateStatus.className = 'gate-status'
+        gateStatus.textContent =
+          steps >= GATE_STEPS
+            ? 'No further checks'
+            : bound
+              ? 'Quarter volume recorded'
+              : 'Awaiting bound quarter volume'
+        $('metricGateNote').prepend(gateStatus)
         if (lastCheck)
           parts.push(`last check: Q${lastCheck.fields.quarter} ${lastCheck.fields.passed ? 'passed' : 'failed'}`)
         let note = ''
@@ -1174,9 +1873,47 @@
       let explorer = 'https://calibration.filfox.info/en/message/'
       const msgLink = (id) => explorer + id
 
-      main().catch((err) => {
-        $('head').textContent = `Could not load ${dir}: ${err.message}`
-      })
+      function health(id, label, tone) {
+        $(id).textContent = label
+        $(id).dataset.tone = tone
+      }
+      $('refreshButton').onclick = () => refresh()
+      const refreshError = document.createElement('div')
+      $('banner').after(refreshError)
+      async function refresh() {
+        if (refreshing) return
+        rememberDetails()
+        refreshing = true
+        $('refreshButton').disabled = true
+        $('refreshButton').textContent = 'Refreshing…'
+        try {
+          await main()
+          refreshError.innerHTML = ''
+        } catch (err) {
+          refreshError.innerHTML = `<div class="banner stopped">Could not refresh data: ${esc(err.message ?? String(err))}. ${displayedLastRun ? 'Previously displayed data has been retained.' : 'No record loaded yet.'} Retrying automatically.</div>`
+        } finally {
+          restoreDetails()
+          updateAttention()
+          refreshing = false
+          $('refreshButton').disabled = false
+          $('refreshButton').textContent = '↻ Refresh'
+        }
+      }
+
+      refresh()
+
+      if (LIVE.includes(dataset)) {
+        setInterval(
+          () => {
+            if (!document.hidden) refresh()
+          },
+          5 * 60 * 1000,
+        )
+
+        document.addEventListener('visibilitychange', () => {
+          if (!document.hidden) refresh()
+        })
+      }
 
       if (ALERTS_URL) {
         $('alerts').hidden = false

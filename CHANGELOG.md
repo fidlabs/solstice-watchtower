@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.0.1](https://github.com/fidlabs/solstice-watchtower/compare/v2.0.0...v2.0.1) (2026-12-09)
+
+
+### CI
+
+* exclude sie/data path from changelog ([d454501](https://github.com/fidlabs/solstice-watchtower/commit/d454501ae8909fe9ba8e7497ab3d751b6b082222))
+
+## [2.0.0](https://github.com/fidlabs/solstice-watchtower/compare/v1.0.2...v2.0.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* redesign dashboard and add automatic refresh
+
+### Features
+
+* redesign dashboard and add automatic refresh ([15aba5c](https://github.com/fidlabs/solstice-watchtower/commit/15aba5cf64e34d706a3a7927aba9d9a66f94f84b))
+
 ## [1.0.2](https://github.com/fidlabs/solstice-watchtower/compare/v1.0.1...v1.0.2) (2026-11-19)
 
 

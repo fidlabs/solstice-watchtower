@@ -4,6 +4,7 @@
   "packages": {
     ".": {
       "release-type": "node",
+      "exclude-paths": ["site/data"],
       "include-component-in-tag": false,
       "include-v-in-tag": true,
       "changelog-path": "CHANGELOG.md",
