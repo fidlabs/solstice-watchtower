@@ -1,5 +1,5 @@
 {
- "lastEpoch": 6622660,
+ "lastEpoch": 6622781,
  "seededFrom": "Blockscout (filecoin.blockscout.com) transaction inputs, decoded; epochs 6470280-6539999 predate the node trace lookback; epochs 6574112-6582427 (one claim, tx 0x1fb355b6…, 2026-11-25) also from Blockscout: they fell out of the node's trace lookback while the check was not yet running",
  "pricing": {
   "seed": [
@@ -6500,17 +6500,17 @@
    "decimals": 6
   }
  },
- "lastRun": "2026-12-11T10:53:18.346Z",
+ "lastRun": "2026-12-11T11:53:42.353Z",
  "status": {
   "USDFC": {
-   "potUsd": 0.6675289173894986,
-   "auctionPriceFil": 1.6129750144383037,
-   "wholePotUsdPerFil": 0.413849,
+   "potUsd": 0.6692289173894986,
+   "auctionPriceFil": 1.5996099082137554,
+   "wholePotUsdPerFil": 0.41837,
    "lastPrintUsdPerFil": 0.556666
   },
   "axlUSDC": {
    "potUsd": 0,
-   "auctionPriceFil": 0.0264782988973486,
+   "auctionPriceFil": 0.026258899790579646,
    "wholePotUsdPerFil": 0,
    "lastPrintUsdPerFil": 105.696705
   },
