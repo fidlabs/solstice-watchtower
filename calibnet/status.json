@@ -11,8 +11,8 @@
   "postPeriod": 240,
   "verificationWindow": 480,
   "swa": "0x66C11A9F6dfEC3c1557958cF9f575a023EB01421",
-  "lastEpoch": 4323074,
-  "lastRun": "2026-12-11T19:54:39.880Z",
+  "lastEpoch": 4323194,
+  "lastRun": "2026-12-11T20:54:37.790Z",
   "reads": {
     "f02 state": "{\"SWAActor\":\"t0200118\",\"SWATimelockEpochs\":720,\"StreamsRoot\":{\"/\":\"bafy2bzacec5zjhiaqpzpgz6idmd3px3st5y4nyrr5rlschmc74zabhfeh527e\"}}",
     "balance of f099 (burn)": "{\"address\":\"0xff00000000000000000000000000000000000063\",\"attoFil\":\"48716952490984598903145205\"}",
