@@ -11,8 +11,8 @@
   "postPeriod": 8640,
   "verificationWindow": 20160,
   "swa": "0x66C11A9F6dfEC3c1557958cF9f575a023EB01421",
-  "lastEpoch": 6623739,
-  "lastRun": "2026-12-11T19:53:22.418Z",
+  "lastEpoch": 6623859,
+  "lastRun": "2026-12-11T20:53:21.034Z",
   "reads": {
     "f02 state": "{\"SWAActor\":\"f03835943\",\"SWATimelockEpochs\":20160,\"StreamsRoot\":{\"/\":\"bafy2bzaced2utgjiyhe4cygf65qdrkoeifvs254hgk6lpwkstzvkc22axcdvu\"}}",
     "balance of f099 (burn)": "{\"address\":\"0xff00000000000000000000000000000000000063\",\"attoFil\":\"42970969265118239614733324\"}",
@@ -25,7 +25,8 @@
     "f02 streams": "{\"streams\":[{\"id\":1,\"weight\":{\"vStart\":\"950000000000000000\",\"slope\":\"-190132864846\",\"tStart\":6470280,\"floor\":\"500000000000000000\",\"cap\":\"950000000000000000\"},\"distribution\":null},{\"id\":2,\"weight\":{\"vStart\":\"50000000000000000\",\"slope\":\"190132864846\",\"tStart\":6470280,\"floor\":\"50000000000000000\",\"cap\":\"100000000000000000\"},\"distribution\":{\"writer\":\"f03835939\",\"shares\":[{\"recipient\":\"f03825491\",\"share\":\"1000000000000000000\"}],\"payable\":[],\"claimedPeriod\":[{\"recipient\":\"f03825491\",\"amountAttoFil\":\"191054475861985950905000\"}]}}],\"tombstones\":[],\"pendingWrites\":[]}",
     "SRA fpvOf(1, 0x97A90f5696be5E3C8d3752C92Adac287c2b4484e)": "{\"fpv\":{\"usd\":\"0\"}}",
     "SRA bindingOf(0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F, 0x9D4f07b948E87941a4Bf4Ab335d7A7d854843d75)": "{\"orchestrator\":\"0x97A90f5696be5E3C8d3752C92Adac287c2b4484e\"}",
-    "SRA bindingOf(0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F, 0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F)": "{\"orchestrator\":\"0x97A90f5696be5E3C8d3752C92Adac287c2b4484e\"}"
+    "SRA bindingOf(0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F, 0x5B27DbC6efeFbb5Ba8106fB19433048D60D6878F)": "{\"orchestrator\":\"0x97A90f5696be5E3C8d3752C92Adac287c2b4484e\"}",
+    "SRA bindingOf(0x34f143468CAF0961f0b700aB3A07b20963166719, 0xE1Ee0a4c050db89882Feabffd421085084BbDe4e)": "{\"orchestrator\":\"0x97A90f5696be5E3C8d3752C92Adac287c2b4484e\"}"
   },
   "pending": {},
   "slackPending": []
