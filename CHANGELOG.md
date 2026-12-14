@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.2.0](https://github.com/fidlabs/solstice-watchtower/compare/v2.1.0...v2.2.0) (2026-12-14)
+
+
+### Features
+
+* sync with FilOzone: one sender per network, sector upgrades ([860864a](https://github.com/fidlabs/solstice-watchtower/commit/860864a2ccac405bdaf8a2ff9ee33590d9d09241))
+
+
+### Build System
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#16](https://github.com/fidlabs/solstice-watchtower/issues/16)) ([25d9d43](https://github.com/fidlabs/solstice-watchtower/commit/25d9d43343d9274ba639349f6ad14af2e32feb17))
+* **deps:** bump ws and viem ([#15](https://github.com/fidlabs/solstice-watchtower/issues/15)) ([c8e841d](https://github.com/fidlabs/solstice-watchtower/commit/c8e841d9e2c67f1771111d1b484aad3f69751521))
+
 ## [2.1.0](https://github.com/fidlabs/solstice-watchtower/compare/v2.0.1...v2.1.0) (2026-12-14)
 
 
