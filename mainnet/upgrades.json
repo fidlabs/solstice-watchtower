@@ -1,0 +1,4055 @@
+{
+  "network": "mainnet",
+  "lastRun": "2026-12-14T09:28:43.205Z",
+  "source": "https://filfox.info/api/v1/message/list?method=UpgradeSectorQuality, then /message/<cid>/subcalls and /address/<miner>",
+  "unread": 2,
+  "messages": {
+    "bafy2bzacebpjxjyvp6xccoolgw7wdslzbxaeb7ity3ubswm7fyij4ugk3xa6w": {
+      "height": 6470458,
+      "time": "2026-10-19T14:29:00.000Z",
+      "miner": "f03046733",
+      "exitCode": 0,
+      "qapDeltaBytes": "155751832092672",
+      "pledgeDeltaAttoFil": "1211331776686556052203"
+    },
+    "bafy2bzacearc6k6noggigp6l3yhd4kqrc5rdzl4kvmaynwoz55k42dg7wub3i": {
+      "height": 6470648,
+      "time": "2026-10-19T16:04:00.000Z",
+      "miner": "f02860778",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "9169840004554278885"
+    },
+    "bafy2bzaceb6nxlmkdr4nbkxn7nacikfvlyxkb4e7xq6hrmbajx3pfhwkebg6u": {
+      "height": 6471770,
+      "time": "2026-10-20T01:25:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4500886829871754248"
+    },
+    "bafy2bzacebq2337yznryvjbsgdczi56czqbxhm5n2wh7vs6xxtwh36tzstrlq": {
+      "height": 6472006,
+      "time": "2026-10-20T03:23:00.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "22364784922898182708"
+    },
+    "bafy2bzaceda4v74diveohtihsdi2nkaknqxvyoet64wji3hale3tvuufl35ui": {
+      "height": 6472009,
+      "time": "2026-10-20T03:24:30.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312000",
+      "pledgeDeltaAttoFil": "2238477956778781982513"
+    },
+    "bafy2bzaceahylpfju4wp4sb7cize7qddbmcqbbg7kln2r66dr76mlpi2pugnk": {
+      "height": 6472013,
+      "time": "2026-10-20T03:26:30.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120000",
+      "pledgeDeltaAttoFil": "22392039093390763477939"
+    },
+    "bafy2bzaceas3negid3ict5t5myqnxmavi6gzijajy25uyj6oessmtnrhlhkvm": {
+      "height": 6472017,
+      "time": "2026-10-20T03:28:30.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "2164663517184000",
+      "pledgeDeltaAttoFil": "15693856326760434356369"
+    },
+    "bafy2bzacebxb7hrlhx7jozta4z4ab3etd4qdzbnaclncy2btzucdvppsk75wq": {
+      "height": 6472019,
+      "time": "2026-10-20T03:29:30.000Z",
+      "miner": "f01082688",
+      "exitCode": 0,
+      "qapDeltaBytes": "2164663517184000",
+      "pledgeDeltaAttoFil": "15707152889418065673601"
+    },
+    "bafy2bzaceb7r6bvrrvwgbxwch3ppxskcffmg4yggs5hj6pscmo35fk3jqobpa": {
+      "height": 6472023,
+      "time": "2026-10-20T03:31:30.000Z",
+      "miner": "f01082688",
+      "exitCode": 0,
+      "qapDeltaBytes": "1082331758592000",
+      "pledgeDeltaAttoFil": "7853647657972136294423"
+    },
+    "bafy2bzacec4tzoecz5ya3qxprqomnsp4wjl6h2vmd3rcg32nqkxix2zwnezik": {
+      "height": 6472180,
+      "time": "2026-10-20T04:50:00.000Z",
+      "miner": "f01082688",
+      "exitCode": 0,
+      "qapDeltaBytes": "77309411328000",
+      "pledgeDeltaAttoFil": "561676028955103851125"
+    },
+    "bafy2bzacec7xyy4sytcug4374rtecilijfe6t5ho5bxkjds2gxgsrlnlui63a": {
+      "height": 6472184,
+      "time": "2026-10-20T04:52:00.000Z",
+      "miner": "f01082688",
+      "exitCode": 0,
+      "qapDeltaBytes": "30923764531200",
+      "pledgeDeltaAttoFil": "224685910973550435083"
+    },
+    "bafy2bzacedjmh2qyry2cqnumju57b6lyyd2kvdyzhv2sitieijpd4vcbmd5r2": {
+      "height": 6473067,
+      "time": "2026-10-20T12:13:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "9259586507271857349"
+    },
+    "bafy2bzacebhvr75hjvom4o4nvlu3w6zpngb7ocfb7qkfmnv26j66jmn3ifyl6": {
+      "height": 6473070,
+      "time": "2026-10-20T12:15:00.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "9259880987398324263"
+    },
+    "bafy2bzacedrt2vhf2nzsrc2sqsi5bsatu5ciwgqo6a4xhlnzeauvn7gyt2ixu": {
+      "height": 6473075,
+      "time": "2026-10-20T12:17:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "9260231605276893112"
+    },
+    "bafy2bzacecq7535jye7qumsv7akvm2em4yoh6edcn7evg3yshwwkxkjvs7le6": {
+      "height": 6473079,
+      "time": "2026-10-20T12:19:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "9260568650703311538"
+    },
+    "bafy2bzacecx5ictqzsfu6wl2jgub7gl666pfyijtkmjlvrafzgi5abr3nfeym": {
+      "height": 6473371,
+      "time": "2026-10-20T14:45:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "95863670046720",
+      "pledgeDeltaAttoFil": "719258842002858845737"
+    },
+    "bafy2bzacebgsnyxtu6ijchkfulbxrdk74tljk46o5giyqsuj4y5lt6unnhigc": {
+      "height": 6473386,
+      "time": "2026-10-20T14:53:00.000Z",
+      "miner": "f03623017",
+      "exitCode": 0,
+      "qapDeltaBytes": "30923764531200",
+      "pledgeDeltaAttoFil": "237379552202376049609"
+    },
+    "bafy2bzacedo6avj6zmslldq57em2ihs35cthhzzdk2jlqdkhesz4jvjd5uluq": {
+      "height": 6473398,
+      "time": "2026-10-20T14:59:00.000Z",
+      "miner": "f03623017",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546188226560000",
+      "pledgeDeltaAttoFil": "11867204781474905385490"
+    },
+    "bafy2bzaceatygudvkac3fmt5f5vlmcwvpsmfgo2fuk4kwcta7bcyrjzafbh3u": {
+      "height": 6473402,
+      "time": "2026-10-20T15:01:00.000Z",
+      "miner": "f03623017",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546033607737344",
+      "pledgeDeltaAttoFil": "11814091411154336490146"
+    },
+    "bafy2bzacec3ytuza5lie6viihlpjoiq5xiqehtbcy6srdq4x3yhmbigogchqu": {
+      "height": 6473406,
+      "time": "2026-10-20T15:03:00.000Z",
+      "miner": "f03623017",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546188226560000",
+      "pledgeDeltaAttoFil": "11869854552764907583750"
+    },
+    "bafy2bzaceavkc55666mbniya6a2fw4f4ic6ktqk3jma2vusj2d7buuu7nnmd2": {
+      "height": 6473410,
+      "time": "2026-10-20T15:05:00.000Z",
+      "miner": "f03623017",
+      "exitCode": 0,
+      "qapDeltaBytes": "1218396322529280",
+      "pledgeDeltaAttoFil": "9353443754321544345430"
+    },
+    "bafy2bzacedrxbutkuptyml3nvxeqotheeawfketto3qloiqoomrwumdqjlp4w": {
+      "height": 6473421,
+      "time": "2026-10-20T15:10:30.000Z",
+      "miner": "f03644168",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546110917148672",
+      "pledgeDeltaAttoFil": "11811288084581354150740"
+    },
+    "bafy2bzacebw2dcuiyoi6zryehqtt5b5mornbhwnbc62gzhsktfg73vwrj5wlu": {
+      "height": 6473425,
+      "time": "2026-10-20T15:12:30.000Z",
+      "miner": "f03644168",
+      "exitCode": 0,
+      "qapDeltaBytes": "850712762253312",
+      "pledgeDeltaAttoFil": "6491565146077829579927"
+    },
+    "bafy2bzaceczgyp3jgfuhezj3gbt6dngvh6dlr5wmdallrmh5fs6txr3dffj7c": {
+      "height": 6473429,
+      "time": "2026-10-20T15:14:30.000Z",
+      "miner": "f03644168",
+      "exitCode": 0,
+      "qapDeltaBytes": "695475464306688",
+      "pledgeDeltaAttoFil": "5279687472339982312681"
+    },
+    "bafy2bzacedd4cg6ul7dcfp3g5j4xgt5ras7iqr26d3tx4sxfakl42lonx6yy6": {
+      "height": 6473433,
+      "time": "2026-10-20T15:16:30.000Z",
+      "miner": "f03644168",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546188226560000",
+      "pledgeDeltaAttoFil": "11475914581408690906191"
+    },
+    "bafy2bzacec4nvmceqky6cec65z6amlnnxmdp3jobmsaaxx22xvivoyjtedqe4": {
+      "height": 6473437,
+      "time": "2026-10-20T15:18:30.000Z",
+      "miner": "f03644168",
+      "exitCode": 0,
+      "qapDeltaBytes": "597447130742784",
+      "pledgeDeltaAttoFil": "4362099385752448740385"
+    },
+    "bafy2bzaced2hgifjex63cvcqhib6kfmlooxd53p3yr3kiyn2dnarjttohuuis": {
+      "height": 6473451,
+      "time": "2026-10-20T15:25:30.000Z",
+      "miner": "f03644166",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546110917148672",
+      "pledgeDeltaAttoFil": "11810866099768664256309"
+    },
+    "bafy2bzacecappbjj25tgegc5td52estwfjqmxlzn6ucqzym3bhzw7b7f6jfjm": {
+      "height": 6473456,
+      "time": "2026-10-20T15:28:00.000Z",
+      "miner": "f03644166",
+      "exitCode": 0,
+      "qapDeltaBytes": "1545878988914688",
+      "pledgeDeltaAttoFil": "11770199787614161708899"
+    },
+    "bafy2bzacec7pyxbdnqzxbz5k2ogtvnjweqamcpmwrzadqwsginzg7gkphu3su": {
+      "height": 6473460,
+      "time": "2026-10-20T15:30:00.000Z",
+      "miner": "f03644166",
+      "exitCode": 0,
+      "qapDeltaBytes": "1284495869214720",
+      "pledgeDeltaAttoFil": "9647392379872113677360"
+    },
+    "bafy2bzacebumblplwwjo6ojquhv64teqfkkpyg2z6rn5w6w2bcz6zlv6tudoo": {
+      "height": 6473500,
+      "time": "2026-10-20T15:50:00.000Z",
+      "miner": "f03623016",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546033607737344",
+      "pledgeDeltaAttoFil": "11842249329645848221640"
+    },
+    "bafy2bzacectgux7tmik6xgqbfabwydwu22ecagpm5pkl3hhxm5i4u5dqg2ifo": {
+      "height": 6473504,
+      "time": "2026-10-20T15:52:00.000Z",
+      "miner": "f03623016",
+      "exitCode": 0,
+      "qapDeltaBytes": "1545724370092032",
+      "pledgeDeltaAttoFil": "11863146668637481846218"
+    },
+    "bafy2bzacebp7lqlplxaz24yl6knxmxrdwbgqa2bbo4bgyofucw2tmdizshzbk": {
+      "height": 6473508,
+      "time": "2026-10-20T15:54:00.000Z",
+      "miner": "f03623016",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546188226560000",
+      "pledgeDeltaAttoFil": "11854706792969322058932"
+    },
+    "bafy2bzaceasj3l4td3oauikjkxabyd6kgnelxyhq5uu6cdyqssgpn66ez6mlu": {
+      "height": 6473513,
+      "time": "2026-10-20T15:56:30.000Z",
+      "miner": "f03623016",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546188226560000",
+      "pledgeDeltaAttoFil": "11864661921804118870002"
+    },
+    "bafy2bzacebf66gw5buacshuj3kbwzmnlbuk3nudzaqjf3f3bis3er7u55dzpy": {
+      "height": 6473517,
+      "time": "2026-10-20T15:58:30.000Z",
+      "miner": "f03623016",
+      "exitCode": 0,
+      "qapDeltaBytes": "1066869876326400",
+      "pledgeDeltaAttoFil": "8185850102209951514522"
+    },
+    "bafy2bzacebqyrrj5jzfkpdjw6uuso7yhtreigondsgetvnlqgwkrx3vbs6hwc": {
+      "height": 6474489,
+      "time": "2026-10-21T00:04:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4514613689199982936"
+    },
+    "bafy2bzacedbtbwkbexn6eb6tpdwrobbdts56isjn3g2byl4ss5kpooz4p3v4k": {
+      "height": 6474490,
+      "time": "2026-10-21T00:05:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4517016774598483798"
+    },
+    "bafy2bzacecuchs3g5uvab3bzxikyygntndqgvd5dphy7p4bsasrxxjqer4zpy": {
+      "height": 6474491,
+      "time": "2026-10-21T00:05:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "9032237272324465186"
+    },
+    "bafy2bzacec54yc6meqho2u2dikgojywzkyf6qykscvnmkvz3h75tsj2hozfvy": {
+      "height": 6474491,
+      "time": "2026-10-21T00:05:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4509363957238077525"
+    },
+    "bafy2bzaced5tckovs6gfqng4rbgjker6jmq7eyvuwmwd4tuxxjsgchq5vwzdm": {
+      "height": 6474491,
+      "time": "2026-10-21T00:05:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4509100076168596700"
+    },
+    "bafy2bzacedomretzdm3q6uggg5kty7cqxvbsx4s5lzxm5zqgkrtrugbnvnz64": {
+      "height": 6474495,
+      "time": "2026-10-21T00:07:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "22583111807496421993"
+    },
+    "bafy2bzacecmyqwjtelzrih63xl2kxu4m7hxk6i4boo3v2znezluua6humxz6y": {
+      "height": 6474681,
+      "time": "2026-10-21T01:40:30.000Z",
+      "miner": "f02846602",
+      "exitCode": 0,
+      "qapDeltaBytes": "143344407674880",
+      "pledgeDeltaAttoFil": "1386133883087420951524"
+    },
+    "bafy2bzaced24jf5yjlagwaywphodcgijgu5fxqw3olyxlcjyzt5pv4xyuwxpq": {
+      "height": 6475005,
+      "time": "2026-10-21T04:22:30.000Z",
+      "miner": "f03234631",
+      "exitCode": 0,
+      "qapDeltaBytes": "18554258718720",
+      "pledgeDeltaAttoFil": "141534188706698538458"
+    },
+    "bafy2bzacec54oj3jt7kp3ebbipltsrrsabqfm5h37tcv3qs4eplhyocewv25a": {
+      "height": 6475186,
+      "time": "2026-10-21T05:53:00.000Z",
+      "miner": "f02826602",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2352070851280228198"
+    },
+    "bafy2bzaceafjyh52vzuasaayb5dfzzlegm3jfb3gumjstmzfof5uttkjc5mo6": {
+      "height": 6475580,
+      "time": "2026-10-21T09:10:00.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "402008938905600",
+      "pledgeDeltaAttoFil": "3007156809903664190503"
+    },
+    "bafy2bzacea7myrs3xa73r4x34zypyaygdxliqoysef3xunnonivxuz3glwjzs": {
+      "height": 6477865,
+      "time": "2026-10-22T04:12:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "401081225969664",
+      "pledgeDeltaAttoFil": "2999016779804070512243"
+    },
+    "bafy2bzaceao3yzurq3oitypkzuviimctglnodkm44oaboe37jveqakfbcs5xa": {
+      "height": 6479013,
+      "time": "2026-10-22T13:46:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "405719790649344",
+      "pledgeDeltaAttoFil": "2999487748390697485150"
+    },
+    "bafy2bzaceaa6q5es2k74xdkeknkifezbxh6ki3imyag6eudml3d6h2gw6yaps": {
+      "height": 6480443,
+      "time": "2026-10-23T01:41:30.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "4638564679680",
+      "pledgeDeltaAttoFil": "33551822829860398844"
+    },
+    "bafy2bzacebigqvpje2sa4fchbj4tk6rjkdvnyetgwkeichy7hzvf7gw2h3slq": {
+      "height": 6487666,
+      "time": "2026-10-25T13:53:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4511367809856050958"
+    },
+    "bafy2bzacecqgbezoyy64ssqaphmwp4wn5z5g3mbsosoq4ra5dfcvcs3tw2wy2": {
+      "height": 6490655,
+      "time": "2026-10-26T14:47:30.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120000",
+      "pledgeDeltaAttoFil": "22416617517154903349610"
+    },
+    "bafy2bzacedvpmn25izoqbpy2agjflnghpfrjop7atr7qwwdishwvzrqhyuc6k": {
+      "height": 6490676,
+      "time": "2026-10-26T14:58:00.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "3865470566400000",
+      "pledgeDeltaAttoFil": "28016473798587208385681"
+    },
+    "bafy2bzacecat4p4ps5zyyncsvzk7jlf5bs6tcakujaip7of4i3w5kqwnr447g": {
+      "height": 6490687,
+      "time": "2026-10-26T15:03:30.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "3865470566400000",
+      "pledgeDeltaAttoFil": "28032692299403806986734"
+    },
+    "bafy2bzacebdd6oy7sgnnwohke2dmnbzacuo43cvwi7uky2kzee5ynehpajhsq": {
+      "height": 6490688,
+      "time": "2026-10-26T15:04:00.000Z",
+      "miner": "f01081439",
+      "exitCode": 0,
+      "qapDeltaBytes": "1613602033238016",
+      "pledgeDeltaAttoFil": "11687302470013005207243"
+    },
+    "bafy2bzacebpkn6s34upbfi7ssib2onfo4k5v24obt5o4qxmzvlfku4xyux5d2": {
+      "height": 6490706,
+      "time": "2026-10-26T15:13:00.000Z",
+      "miner": "f01082688",
+      "exitCode": 0,
+      "qapDeltaBytes": "1789249015775232",
+      "pledgeDeltaAttoFil": "12949289724131221271529"
+    },
+    "bafy2bzaceb2w6hkhwaosywe5uybwwhswnsg4lsawsy7wzxap7nkqvtsz3sahm": {
+      "height": 6491931,
+      "time": "2026-10-27T01:25:30.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "12369505812480",
+      "pledgeDeltaAttoFil": "89875031684552339382"
+    },
+    "bafy2bzaceawba5b3e6iavki3wvnh4cc5worzx7epihdvyjzv7s75lkfl4sf4y": {
+      "height": 6491950,
+      "time": "2026-10-27T01:35:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "30923764531200",
+      "pledgeDeltaAttoFil": "224702416297997331512"
+    },
+    "bafy2bzacea76qgu6fjwsadrvfrsetbxiuumvjzwnjgm6e5r5m32qhbvi2ijmy": {
+      "height": 6491981,
+      "time": "2026-10-27T01:50:30.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "30923764531200",
+      "pledgeDeltaAttoFil": "224543813794129404957"
+    },
+    "bafy2bzacebrgmn4kxzwjxtgnh4baj6id76xax5hmn6tzk5oykcqs7vy3c27ee": {
+      "height": 6493165,
+      "time": "2026-10-27T11:42:30.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2375107736889885569"
+    },
+    "bafy2bzacebha4ztqfngb5irfplmmzwn2tvznyajqzkqjgddu5w7y5lw4o5kik": {
+      "height": 6497973,
+      "time": "2026-10-29T03:46:30.000Z",
+      "miner": "f02860783",
+      "exitCode": 0,
+      "qapDeltaBytes": "136064563937280",
+      "pledgeDeltaAttoFil": "1032245392077561927882"
+    },
+    "bafy2bzacealmx3hkbkaadcvw2pd4wxpk42jvpzfipudvquezhygh52a6vrfru": {
+      "height": 6500401,
+      "time": "2026-10-30T00:00:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4577632031544707330"
+    },
+    "bafy2bzaced4tzufvlbeahcy2pducqeajcgqyqm6adr6uu3tt7df7ucwouafvy": {
+      "height": 6501122,
+      "time": "2026-10-30T06:01:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "10823317585920",
+      "pledgeDeltaAttoFil": "79823869364171258387"
+    },
+    "bafy2bzaceai432vt2h42qu75zw3dk2zctxm5je5xnqscpqccpeh7efmlmw2uo": {
+      "height": 6506355,
+      "time": "2026-11-01T01:37:30.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2540290889095767782"
+    },
+    "bafy2bzacebzj72xrwehliupbpiafx472ynazjbqq2usm33ky7kgc2rhqtef7k": {
+      "height": 6510281,
+      "time": "2026-11-02T10:20:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4870864995337925867"
+    },
+    "bafy2bzacealpnbyorpy7f6hyy2f6dtll7e7pmtbt4tnyadltwcxu57cj5rhyq": {
+      "height": 6512510,
+      "time": "2026-11-03T04:55:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "48859547959296",
+      "pledgeDeltaAttoFil": "382608344680918915444"
+    },
+    "bafy2bzaceczvk3fya2bsyva3hsh74kwomeja7q77evkhve5kcokvwysclljoy": {
+      "height": 6512790,
+      "time": "2026-11-03T07:15:00.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2538569944861388399"
+    },
+    "bafy2bzacec3ixpmybfowvdbbh3pswwcqte5gzfxgdbdpkfbkjhxdeqmo6jzd4": {
+      "height": 6517753,
+      "time": "2026-11-05T00:36:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4875387807839346396"
+    },
+    "bafy2bzaceadob3mvqjserphl5tneovgaul25ewe44jxctufcy5smhoagoqhhy": {
+      "height": 6521228,
+      "time": "2026-11-06T05:34:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "51024211476480",
+      "pledgeDeltaAttoFil": "400843933138252366582"
+    },
+    "bafy2bzacea4hgpv7bgokssdj3u652wmmrols7idm3nuivajlkg2srovvva67y": {
+      "height": 6527861,
+      "time": "2026-11-08T12:50:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4879649628776656470"
+    },
+    "bafy2bzaceakmatdxhs2tb2st727cmp4gisshacij7izrrwy3e57r3fszodcti": {
+      "height": 6531055,
+      "time": "2026-11-09T15:27:30.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25437798460952403661"
+    },
+    "bafy2bzacedsgxrlllnyd3r544ddiegmb6u7ukfp3ye5xyrqz626ez466obzlo": {
+      "height": 6533857,
+      "time": "2026-11-10T14:48:30.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25454616270746084585"
+    },
+    "bafy2bzacedyvvpri6f5rcvpxge76rzeh455ineiw4aat3c6eobyqg4nvx6eza": {
+      "height": 6533874,
+      "time": "2026-11-10T14:57:00.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25455767651918952178"
+    },
+    "bafy2bzacecxrv73jhyle77aevyhsftfeyr5bbrlr5yfjhrlnsbyha72whme4k": {
+      "height": 6533876,
+      "time": "2026-11-10T14:58:00.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "6184752906240",
+      "pledgeDeltaAttoFil": "50918638622256010763"
+    },
+    "bafy2bzacec7aobobp4ikcmpjitynqvujfwo7l3mjqs4oml2dovhlufr4wbtmi": {
+      "height": 6535035,
+      "time": "2026-11-11T00:37:30.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "38654705664000",
+      "pledgeDeltaAttoFil": "303347823620790252470"
+    },
+    "bafy2bzacecpfaucx3jahqibjt7kwk65yk3q5zixtmjqdidau2tppmxziim5cg": {
+      "height": 6538835,
+      "time": "2026-11-12T08:17:30.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2549148279951757673"
+    },
+    "bafy2bzaceckhyfb2umk7e3twhyssdawwbczjc7zi6mdoobl3n5ckd2cj6gnvu": {
+      "height": 6538852,
+      "time": "2026-11-12T08:26:00.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "7730941132800",
+      "pledgeDeltaAttoFil": "63726767560873870224"
+    },
+    "bafy2bzaceakgr46vqyo2rbw4pzhst2mecv4zq6scmkb2tdkecvt6k5clgsejw": {
+      "height": 6538944,
+      "time": "2026-11-12T09:12:00.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "1236950581248",
+      "pledgeDeltaAttoFil": "10200121779284081553"
+    },
+    "bafy2bzacebt63v6ijrskb6l7p5rkwkm2tx62ao2gbrknqejuxpu2t76lmipsq": {
+      "height": 6538966,
+      "time": "2026-11-12T09:23:00.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25468145893413141695"
+    },
+    "bafy2bzacedwkupj3xbt7stj5eey7geundz6my4fmtaw4rxqmmbnvrhqmzte54": {
+      "height": 6541585,
+      "time": "2026-11-13T07:12:30.000Z",
+      "miner": "f02826253",
+      "exitCode": 0,
+      "qapDeltaBytes": "218321777590272",
+      "pledgeDeltaAttoFil": "1797207131342498607719"
+    },
+    "bafy2bzacec2ykfntvrphniyqdcvxs7k2dlf7b5eq2fok4xbyqxh4xjtx7g43c": {
+      "height": 6541600,
+      "time": "2026-11-13T07:20:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508765771161791756222"
+    },
+    "bafy2bzaceb4agng5pdzcfikgnpa73443ajzu4xawezafuyzoa3rtkoodi3zuq": {
+      "height": 6541788,
+      "time": "2026-11-13T08:54:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "41747082117120",
+      "pledgeDeltaAttoFil": "344514323471019828681"
+    },
+    "bafy2bzacebo4q4ugw3vusatu32afixyh5gvkunj7hxuvenzwrmb5dwyw67vca": {
+      "height": 6541788,
+      "time": "2026-11-13T08:54:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510370367423505905319"
+    },
+    "bafy2bzacebsxbn5hnzrsayzlflntnhkmarfpy2g4j4jthz4h2heznrnvzeez2": {
+      "height": 6541788,
+      "time": "2026-11-13T08:54:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "61538291417088",
+      "pledgeDeltaAttoFil": "507818985904906947879"
+    },
+    "bafy2bzaced3gm2ufp34iyarev4v7b5bagt2354trck36r7arvp23gjrmx5jbi": {
+      "height": 6541788,
+      "time": "2026-11-13T08:54:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510276868527931465821"
+    },
+    "bafy2bzacea2pdwuqcvf5dt25buvozygwzl6xb2wbmxodrh5wogssjwf32ta74": {
+      "height": 6541788,
+      "time": "2026-11-13T08:54:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "54735063220224",
+      "pledgeDeltaAttoFil": "450583802961397015222"
+    },
+    "bafy2bzacebforvi4rsml5mlhg3rsx6n5oq7sazgxs5wcoen5mjwd325rfbqw4": {
+      "height": 6541788,
+      "time": "2026-11-13T08:54:00.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "8967891714048",
+      "pledgeDeltaAttoFil": "73789528313936627850"
+    },
+    "bafy2bzacedmz7inbaryl7473w7ixezhysk3bbma6vofgjzlpz3xdpnsgqzwac": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "46076409151488",
+      "pledgeDeltaAttoFil": "380704941873492243711"
+    },
+    "bafy2bzacebbrffmbvhnrbzi2slsh3shzsj2yar5uensfot66e5nrtfrfxbegk": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510997083627052003417"
+    },
+    "bafy2bzaced6ilmsfrdbfxgo7pag7uh2nukpo6y6dpikrqdccupfxuwejxguwo": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510999315433929961645"
+    },
+    "bafy2bzacede4gtf6g7ymqomzgyfkccjywou3uz75i3w5ovpugitj35kgroey2": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510978361613640628671"
+    },
+    "bafy2bzaceclgltjbks3yfag7dbe65ket3mxlyel4uvawuro7wwxrtfz6xulji": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510975901948772251172"
+    },
+    "bafy2bzaceccg655ht3cxg6ftyakx3fax3zaxzofs57dh7fkawclivxf7b67mk": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510970168787108263207"
+    },
+    "bafy2bzacedt64skw3lia3wd7m554bk2oggdq2vd3rllzhx6ssnymeg6bqgrqq": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510957826394715716204"
+    },
+    "bafy2bzacedksxufud4zljbru46wt7cfynjinfohehmclwrdccpedu4cyxtrpm": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510949080333433419665"
+    },
+    "bafy2bzacednncuoj7caywhvz6j6avokndrdbxjaxusmiiuv7i2zfwjqd4s3ii": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510945064507031625942"
+    },
+    "bafy2bzaceazzjpftxww3u2jv7nukiqdszrolbglielzyz2rx6lvtiahhmwhzu": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510943087513156205340"
+    },
+    "bafy2bzacece37x325hzh6lvn2d7zjx34wtk5shhqcsuqb32afozsreivak7z4": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510941044417085834455"
+    },
+    "bafy2bzacedwndmahabl4fxmoj2xe7w7fm4sqjaorjciuhd4hd2kwlxbgkkrpg": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510872861764847931766"
+    },
+    "bafy2bzacedcovng6jd4wc25baqttqodtjyfovwpwzztfcqrzzqr2sfndfqfwu": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510666720700294189748"
+    },
+    "bafy2bzaceavdebr4hofzcv4h6qf7ztupcwk6m4tc7elxy54wxbinz7bwcal5w": {
+      "height": 6541829,
+      "time": "2026-11-13T09:14:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510448403218408659296"
+    },
+    "bafy2bzacearob2zj74cngqesc2lkzccp7khreksx7ytownahng6lfyylk7nv4": {
+      "height": 6541895,
+      "time": "2026-11-13T09:47:30.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503010578486664572454"
+    },
+    "bafy2bzacebu7pw2ow4xrta4vkocyqq6knr3eg2cgkhle3zdwkbhzz5tvdsc4i": {
+      "height": 6541895,
+      "time": "2026-11-13T09:47:30.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502989671590629589863"
+    },
+    "bafy2bzacebtjpfzksaiivsmhrwutvqaj26avab3mvpcyhsyzjg2tnbcxf6jeo": {
+      "height": 6541895,
+      "time": "2026-11-13T09:47:30.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503210988302666570471"
+    },
+    "bafy2bzacea2bivns3lxkbl7eh4soykycnzc35rom5karogghszibggdcu2ake": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "50405736185856",
+      "pledgeDeltaAttoFil": "408848362888952878432"
+    },
+    "bafy2bzacebebaofkptbzumcxlt7dkegbjuicrpew6j2ejhbwnxsfohqk2x5iq": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501694404197924424177"
+    },
+    "bafy2bzacebt4ea5yzhpj5odteag6rsga6ee5ur2si7yypvmopt7yujnnxk65y": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501662494174724292402"
+    },
+    "bafy2bzacearm2qett4mmrgkg4j7qto3sg7mjjwhnawuazem5ha3z4jlsotwts": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501618246165785281606"
+    },
+    "bafy2bzacea43kz7o7uxrtidkgm5l5nqoo2uhrvnl2zkhxb4qh7ssrjlabarkm": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501612343372963901858"
+    },
+    "bafy2bzaceccbqwg33si46vzkkmcfkbuwqx3uoq5g22y6zqyikjey5wwj6sxx4": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501588322042115940414"
+    },
+    "bafy2bzacedt4rj2bspjn2iuequ7klnxngltjekbvah4yqqyjn3gfbzaerxxzg": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502236538607879808260"
+    },
+    "bafy2bzacea3rhouf35o6n24qjtcfjqw7wr5b6m7lunhw4x6osi2rbuxifo57i": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503093111060464036445"
+    },
+    "bafy2bzacedwflces2b7yubaqpm3e4kirgzgpvztbkpxxrikpbalahgrowmg26": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503049491435598034659"
+    },
+    "bafy2bzaceautj6h5npgdpa46qmxsxg7hj45lh5nltvqgy3mjiapvemyyrpp2e": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503075315652971114998"
+    },
+    "bafy2bzacedx4bucqlkk77zdyqn6olpyr2bknlytfkurffnp756ge5jijc5rzw": {
+      "height": 6541896,
+      "time": "2026-11-13T09:48:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503075688394334037166"
+    },
+    "bafy2bzaced3ca235c7hrilbh4cseggsvhszpfxgy2fs3aemnbsll7zibeo3zs": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510488031076915907698"
+    },
+    "bafy2bzacecceh7vd5z6wr2ka5grmo7bqmgtproqq4gtzusyks6x5osteshurc": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03499693",
+      "exitCode": 0,
+      "qapDeltaBytes": "13606456393728",
+      "pledgeDeltaAttoFil": "112697295616509077701"
+    },
+    "bafy2bzacec6x6taqfonh52skxwnxkjl4cz2y7ia5zhjngrgr24wtrp73g3ysk": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503047261110053550874"
+    },
+    "bafy2bzacedvsllowheaqusfm3lo3tdx5irt65qhlhr5tf5alq67q3yihrslba": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503242405138449617184"
+    },
+    "bafy2bzaceapyvgpliuztnbybcww4lk3fcxwrdbag2lktazwfz75p4m73ldcps": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03499694",
+      "exitCode": 0,
+      "qapDeltaBytes": "26903675142144",
+      "pledgeDeltaAttoFil": "222845186753239941962"
+    },
+    "bafy2bzaceakkio7ojcaf6q5dmnlpq5dn4maq4m5qtnzh7frvfuywyshrzzzfk": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03499693",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512275523078361259645"
+    },
+    "bafy2bzacecoskhn5zxflsqj7y4u3c5edlkhy2y62n3g5vfino35ow5gslxovc": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "35871566856192",
+      "pledgeDeltaAttoFil": "297145603554588128179"
+    },
+    "bafy2bzacecykjvb6xvkgbp3fjr2hakqsrj4gqnal35xvocbtm2z2p6sq2o6um": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512320522221585636915"
+    },
+    "bafy2bzaceam4ecwfi2ycc4unfkx5edc76lg3boi7qe5vp6sxy4tnztw3ztj4g": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512332211477646551487"
+    },
+    "bafy2bzacecsk53gznyy44z2c5d7rxy5q5po67pgx25zwm2d3k43jdaq6rnxsw": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512342748642282316895"
+    },
+    "bafy2bzacebuggmc4yjbpp25smvir5mruqxx5ipogtwhbzjrvb6t5b4iwfyykm": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512335870375193963464"
+    },
+    "bafy2bzacedm4ok6qh6njfvguktod3ejjg7r7akxyflhxo7zcb2pcgdticxui4": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512407002189040438593"
+    },
+    "bafy2bzaceanabmzqyc6nqsjvs2ttpc5apy3g7lgw5azojba2ttiodggvfup34": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512395522818678307321"
+    },
+    "bafy2bzacecxnxulnxvi5tk4vm5fwlhdynh5vgade7ham6cqytct4umfn4x4xq": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "54735063220224",
+      "pledgeDeltaAttoFil": "443900662522445398285"
+    },
+    "bafy2bzacecdmvx6n3lo6s6f7xpybra3ftkyeu7tu7pndkv52btgqex4y7dpck": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501669959505854052262"
+    },
+    "bafy2bzaceac5zpkb3d4g3xpfw5qnq3fhrwn6xha3gplta3ul5gmhmbpsbr5ss": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501666172204606975465"
+    },
+    "bafy2bzacecjcqvgre5olui54pgy6m3xadatvyqe6dbos3s6kqzcltp7b6nnmi": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501625960337273375679"
+    },
+    "bafy2bzacedskjypkko6u6zgtlirwndqj77yk7rw6xfagxktjwrc23xbd6l45a": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501619717172314097833"
+    },
+    "bafy2bzacecixpkc2mnvyzwwosswp26u7tqymxoz5o56zytgygcnetavgkdbzk": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501594554785076654945"
+    },
+    "bafy2bzacectgpqnv6uqviczw7gwctzhftzfai6b4zryj7z3almnam7fc3kilg": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503071923579911046019"
+    },
+    "bafy2bzacecdo6gvle645y4m26njf7tjecxb7q3h5r7kztbbvveauu5rd4x3fe": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503048714555097801635"
+    },
+    "bafy2bzacebjgjdvba22sjbt5pnpxbhtatk4fvsyklmt4pyjmhylwxr5rdnokw": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503046758302106857807"
+    },
+    "bafy2bzacedb2me2oonqi5kvnu6zhmykh3gcdu2ykynz2x3jqkdg5bolz7p756": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503051969242159513712"
+    },
+    "bafy2bzacec2gzmjziwjcngmwlspcpbqkbjs2bxstqifon7a7g4xymgopmjo66": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503067411865635178673"
+    },
+    "bafy2bzacecdlpibcqvpioc3vdzu4thi4gwuk7vujvui2qymddtdj6oyp7ifoa": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503068437794209604976"
+    },
+    "bafy2bzacedcjvpa4sdis2nq3jigntykwvrwkydto2o2mjkcnsrb3birs2gwvo": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502969019100099816131"
+    },
+    "bafy2bzacebwki25syuls4fssuapegk2l2tu2qqmfahev4fr5f6ddoqh5qzxq6": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502933471849446807024"
+    },
+    "bafy2bzaceaa6dqu2zcnzyxndfsn3e3dksgxrmnube7k3rlfbzsed7qdl7py3i": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503171433342813627076"
+    },
+    "bafy2bzacebb7wegk5pfstq776k6bucb5xfn6syljlzzmwlcfrhrqjlsgohek4": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512235618691665638624"
+    },
+    "bafy2bzacedoxcc77yn55kn6vwfqe2zp64crfb7md5kqodffqluwmirr4i35uc": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501589302050858144399"
+    },
+    "bafy2bzacebmwoqpepnitscess7ugegrocdtebua7zq4tdgebwilcamm2ys6ss": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502785379226085235432"
+    },
+    "bafy2bzacedpgspvzolerfvjl73a4battmhrvlq7ph2yzdxxunuujxcpnynbtg": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503063404372976967540"
+    },
+    "bafy2bzaceccn6tzxuxv3jvnq3opistxrg2iha3oqhgdanuske4tpinnhecc3o": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503071785107063941306"
+    },
+    "bafy2bzacec7lhl66fij4xtogavrhewa4wrxqtwjaevjiwlvh5fvpzv4qgvzkc": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503030362445854605503"
+    },
+    "bafy2bzacebzftgxi736bp72crli6wfbegb74od7kn2hu3fbkeoztjgxcda4hk": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502930633363465329359"
+    },
+    "bafy2bzacea25v7akps7nrpe7tmi7uwpuqrwch46j6tj2qpnmtmxcm3nqvm6hk": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503037531349402841149"
+    },
+    "bafy2bzaceaupmzssg5ssvdd3ja2ksecv7pyul5fqczxthqrfknfnkvvdf45sk": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503238747083874533742"
+    },
+    "bafy2bzacebskas2qb5hqs2athq5ysonokh2pk2x6d6wan5s2i7mpxdjfpf6vm": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03253497",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512267540921725309131"
+    },
+    "bafy2bzaceajn56lnyar2lwe32t7by64btqonyzng7dsdxnclsxwfnu4zj5vzg": {
+      "height": 6541902,
+      "time": "2026-11-13T09:51:00.000Z",
+      "miner": "f03253497",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512238039977851875454"
+    },
+    "bafy2bzacedou5emg65zgsnwog2blxbto5tmg7fl3ov5mxxlykisogjdgroqq6": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02827151",
+      "exitCode": 0,
+      "qapDeltaBytes": "1546188226560",
+      "pledgeDeltaAttoFil": "12686544863120735998"
+    },
+    "bafy2bzacedtagzh2trgdtpen7j3thc2pyhlfsng5tawvykjugvvxiyuc274cm": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02827151",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507110386766747216247"
+    },
+    "bafy2bzacecfkakhg6qh345yvcll6jm4kfzqbdmoz722qtbgxvgaiuwe2im6uq": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503042205888460920370"
+    },
+    "bafy2bzaceavxrq5jy76pajw4txp24ev4dkfhuvotb24gska6w7mwqbakqkgye": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02827151",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506602438027047125865"
+    },
+    "bafy2bzacedpbbmibyhkt2g56ygstx5z3ngvb6sp5kuj5dufefaaghr5fmdwmg": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503051454733836579698"
+    },
+    "bafy2bzacea3zxrm4xmp6bd5co6p72ptjjxh4qr4uyxzba6merox3kjmqyniwq": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503012183122744265754"
+    },
+    "bafy2bzacebgij4cxqaqwxlfnxjbxn43vk2cmjty5rzhytivnbhpkqg2cq6hw6": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503247517078636894507"
+    },
+    "bafy2bzacecxzkov5zswhutlqd72oyglchuuzpde4kq5fviydk3ootafuyytjg": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507619655013698539817"
+    },
+    "bafy2bzacedkrl4jrww56w5cfe6bualyeefu5gygiyv7akptsbtaqgvln7chz6": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510880393161941879154"
+    },
+    "bafy2bzacebsquhhad763zqvgctcpls6bpzfvp24ogkt3r7ebz3wyegzlvzwyc": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510856022871359757098"
+    },
+    "bafy2bzacebnbyz2qfs23wsskzutrvb6v4qxc5rksp2wccz2tuzwsup3xniea6": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02826815",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509405636108668178183"
+    },
+    "bafy2bzacecyuaijjdbs5upkto2y7txgiybof7brmzfmd46mpez2vxyrtyuvog": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503103765004218512405"
+    },
+    "bafy2bzaceamag22qc5vseo2eezwuxictfxhsvnkdjcuzn2cwejly4ed4lrvjo": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511163607791788159868"
+    },
+    "bafy2bzacearhvwsrqq6jyppqqcgidscu7bquqnlt5kk5rmec64ihqydbawwza": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510854271285097064268"
+    },
+    "bafy2bzacecxd4v4cjb2bgsnseuhl5f7xs3pwrn6jvxr5cwiyynnjytlayn7ck": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510149995625752484251"
+    },
+    "bafy2bzacechad5cuvqke3p2knd7sqxdwwauc4dmrmqnn457x25kuipg75iviw": {
+      "height": 6541903,
+      "time": "2026-11-13T09:51:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511552840888439450429"
+    },
+    "bafy2bzaceaowusuzxmiayxolu5gsyeedftpbsa5p47uhzytosxjwlfo6nniu6": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505102835893471830891"
+    },
+    "bafy2bzacedpfyh6dzm2zhwpc7auegk6p7ygu66jpjiauxqg5x6jlosqvidnf4": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502908729158039041085"
+    },
+    "bafy2bzaceatvhiicw2u4ddsyjylwi3y24pytsexmddyeshnjx6z4fwmr725li": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505215127816646162955"
+    },
+    "bafy2bzacedasjkumbnwwzgxiz4ywei54ezkbyupinzkhanuyqj5uciistqeau": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511608851605106895977"
+    },
+    "bafy2bzaceacrxcnoqn33evkq2bbw6kv6tas47bowrtk43d2qg6ddnhizbm2qi": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505151540021001126747"
+    },
+    "bafy2bzacecinicuwcxv32qad6rtip45dremfwsjggr7ezsbjucwdacip3rq4u": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506555836386086558843"
+    },
+    "bafy2bzaceb7r7myhz3ettpnhhevfmrcz53ioghd2hixz3z6bpphmquk756rj2": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509981969444179459246"
+    },
+    "bafy2bzacecnb34naaqojo6aicacx6uccyy3sflz3p2vesbb25r2rh64dbqqbk": {
+      "height": 6541904,
+      "time": "2026-11-13T09:52:00.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509812685749532564819"
+    },
+    "bafy2bzaceblgapfwtjuuen3ix4s6k3yufc5tb34wfd6q56krti6mj4xyo5pyy": {
+      "height": 6541905,
+      "time": "2026-11-13T09:52:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503041706555820966617"
+    },
+    "bafy2bzacectyudz2z5tdznm7kcl4bbk7mlyacpje24xjwrj3yjbrgufc4mtt2": {
+      "height": 6541905,
+      "time": "2026-11-13T09:52:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502986343465024607857"
+    },
+    "bafy2bzacedoacwzqw5psnqwpk5guwqwhf56p4gpa6tgxilufk2v5k3lzx2gsw": {
+      "height": 6541905,
+      "time": "2026-11-13T09:52:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502916948984651993185"
+    },
+    "bafy2bzacea7dj3vukm6hlfkynugwaz7hzsdx6edpeztaasxm6uyrytr3bzgiy": {
+      "height": 6541905,
+      "time": "2026-11-13T09:52:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510860941316595706278"
+    },
+    "bafy2bzacea5ysldcv7dezt6dtjqwlsqdu7htbvnhg2xb4gza6fi4nhpppei6o": {
+      "height": 6541905,
+      "time": "2026-11-13T09:52:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510806188209888998879"
+    },
+    "bafy2bzacea6xfwvnlktxb7l2duwnpqhyhzpqvnlvhle2h4hz6xox4mqwbevzc": {
+      "height": 6541905,
+      "time": "2026-11-13T09:52:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510860627165016664528"
+    },
+    "bafy2bzacebuvy4gfjcsmwjnh7b2zldnkgkfe4beba35yh7ubjr6genqumghto": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02826815",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509465371534270090298"
+    },
+    "bafy2bzacebq3dfbeqnlmscnree7khr57xfmmpbwuqj445jilchiflmhpwmtgw": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02828242",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511930174188116220164"
+    },
+    "bafy2bzacedumdxswuf3nyy5nkt5pgghhw3wv44p4xtl3ixue74iji6ywl3oww": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512316991737095106584"
+    },
+    "bafy2bzacebjoqxwar52dfoj6ub34plnzsgh5vaua5th3gfffcqf7tayao5ypc": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512293869249413710370"
+    },
+    "bafy2bzacea355ohrwexm6fp2p4fm5iqmxpghiwgbgxxtj6poh26qspcf5m3hu": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512262136896812053435"
+    },
+    "bafy2bzaceccrm6rzwoeb4onqsgrsoyd3xpkqemw7rjujthwo25dakmgli4l5q": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512258002399665763213"
+    },
+    "bafy2bzacedki6elxdns5mxfrohqtrvmiqfxi7kapqlnvxhh66wdhbizqnxcaw": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506624045335591682127"
+    },
+    "bafy2bzacea653lb3otnvxjwv3r6muv5zl2kgiwm7fe6fc3prxdowu2uuqjbt4": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506582760036208203479"
+    },
+    "bafy2bzacecafpswubez2d3fnf2xnlis7smbkprrzxynw2ott3mfjvy5amfxag": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506539032513182960301"
+    },
+    "bafy2bzacechzvh3zc4ashsf23idu4tehiqumbi54qbhbkthnprfsqieqtuc4k": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504219641796995260197"
+    },
+    "bafy2bzacedptxggkdoatygbvz7u2eapcl75slqviwue24f2dhyhzvofkzscne": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504470145592207959310"
+    },
+    "bafy2bzacec4lfx3fmbgmdvjvoofbllbbkv3zqwpnd6p3z4fzgsknkoy6ekdbo": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504382564012045175135"
+    },
+    "bafy2bzacebv25lnxjzqoha3fl6upyxjichylduwhlrkko7mqte6ftlkid73wa": {
+      "height": 6541906,
+      "time": "2026-11-13T09:53:00.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510839185136082895751"
+    },
+    "bafy2bzacebkr27z3nug3jrudte3mw4ihu6lrmimbyk74bppjbd6ryyzum5swm": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503039749435500979681"
+    },
+    "bafy2bzaced5oqhpvsbb7xdpgpgzmz4vzsgwknyyz7lxrqajem6skcc6a6fjym": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504249056096291273299"
+    },
+    "bafy2bzaceash74v4slsmnjnne6qajyq2bmvvy3slievaqe7iszigxe63djoru": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504386544332808929691"
+    },
+    "bafy2bzaceaacvwuun2u2wnkdo3s6ztqr2zsn5mhyc4wcghjq5bkqtcepinz4c": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504685690989012964807"
+    },
+    "bafy2bzaceatuvt4p3zdk7sclju7bt7vzgbgzqgg5fkbsxbacvqzcpmqwsdmqu": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505110393680402316623"
+    },
+    "bafy2bzaced4fgb7wgk5yazsuy6lfirjoaruvzkcloi7vr36bitkksmkalz3eq": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508974044652703554562"
+    },
+    "bafy2bzaceduwxjtbkb257zgwqyc7mkxvvuixo346u2sphvjjd2pzbwiih5dho": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509845356550958869739"
+    },
+    "bafy2bzacec3s2s3damgntfgh3h3iwcdoct4fgbrptcai2jhozwd4w5pgdod3s": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504405837312520732917"
+    },
+    "bafy2bzacec4kgd3ygjncpocd4kp4wagyt7woxujiqvtdazvenwkz2a5tlvibk": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504944333781275836752"
+    },
+    "bafy2bzacedyafanb3geboxgd75facr3zfwswuf6lup6iiusy3qwh23hkutc3i": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505205556357663875889"
+    },
+    "bafy2bzaced7a7btm5iyrhyj3zhllytxvfxc2srrizxmuo3hwplyyttzbdibs4": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507613056938752130609"
+    },
+    "bafy2bzaceayoez7xo7nin32jcdrlx2xkc2cznq36h5ii6txszjrsolog54ygc": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503057424247456971445"
+    },
+    "bafy2bzacedvweutmfo7de33ghrwt7l6vccrd72w6c4hiueqwmqeqqeu2vif5k": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511544134195146322307"
+    },
+    "bafy2bzaceduwd3nhe6fezo3tukd2jyjebplnokhtreubh2snprm3kwr3pgrbs": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511540181009380540242"
+    },
+    "bafy2bzaceayn7j7slx7ulc6t7ov63da2hrch3wlg5ti5hotjqzifpuj3ushpa": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511509563674885454064"
+    },
+    "bafy2bzacebwmkzexvn5cfppskwuvd3cman76htwrsx2wrwl44olb3xyphlaje": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02826815",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509948401746650464845"
+    },
+    "bafy2bzacebarnaugcejhctuiisd345uy2wbewclnl5h7w3y5gta33o26lh6m2": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02826815",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509630369728197277105"
+    },
+    "bafy2bzacedwuuj53g4hks7b6hbvl6hhsnse3ygk5eveberfpnnklzkdqsh6su": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02828242",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512260899710040114162"
+    },
+    "bafy2bzacecrvnbqdlvww7tqjbsxto7wyhpocec762jtj3fjlwk3mqli6f5g64": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02826815",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509554451569079109709"
+    },
+    "bafy2bzacebanqndzoc3wnoywhv6cb5na23r46ni4lnjxxartw6hbysc26ztog": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507005648845477511481"
+    },
+    "bafy2bzaceafnqjy2bfbaysb67ba6qz34ixzrjmhxql3bciwnjexflw5gnagwa": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506890139135284094318"
+    },
+    "bafy2bzacea4p3l6su4ca6535ygn5ycl7x6j7hf3ucupwrads2q7d47vdq6ows": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506685140296776580034"
+    },
+    "bafy2bzaceatanyusequ7xhvoqovwanecz2gvzwbr4k2hziecfrnsmgt5p4xrg": {
+      "height": 6541907,
+      "time": "2026-11-13T09:53:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510879596419506857025"
+    },
+    "bafy2bzacebeqwcbcteetrhkxe3hdfr6fauyyumhljfo74qookz3ahdxfmbmki": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510846846975533826072"
+    },
+    "bafy2bzacedb5736npfyhbzhhwftm3kovpallqescqzesras7wrgnhphiqxgc6": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510859682938227810320"
+    },
+    "bafy2bzacedy2wkxrytjfibdwm2cyc4s35hk5ptnnaczjmwitrnutrff4fzf42": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511245290144319174784"
+    },
+    "bafy2bzacebknukte46g6mrrrjdwgt27gch2ncjy5q2kddq2vaiufdpwxtos2e": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827996",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511619830881470113814"
+    },
+    "bafy2bzaceboqavg76qg52s5n7xuh3c2yda4k7glnl5cl2vyyge7tvfyzsfzuy": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503014437179108066730"
+    },
+    "bafy2bzaceaytxhsnpx7cbmcz4eojyk6u4bykshhfpnf27k2gh3gibioponkyu": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02828242",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512246756558908481255"
+    },
+    "bafy2bzaceax22ugqav5nzaqmuwnxzrcyn6swmyoyxzhwrcekuo3tdqypchxxg": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "506022337920821602189"
+    },
+    "bafy2bzacecd7zo4b5zpt2fcenkoovxhcw6yaditscafa3ffc6s5d73yts4uis": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504142204215918625670"
+    },
+    "bafy2bzacecivb7yljrkltfun6tagezx7abzmg7rvh4rgpxxeozvqhs7p4gffe": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504154755430966768932"
+    },
+    "bafy2bzacedwl5xofok4cssjtze6zlbptqtukgjmmf6pmixlksusgpe47vq7qi": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504439278809652563635"
+    },
+    "bafy2bzaceaybdgcsvrps55ql5a4q6gkl3kooiqtrnw5np53rvrvsnkbt35k2a": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504590695029581451180"
+    },
+    "bafy2bzaced66zjbjldbo2xsapuo4yrn5hwwrfnwi437e3kxsau7frwd2ahxyw": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505113509218861789179"
+    },
+    "bafy2bzacebwcvstosvotlkbhr53l3dknv2aekrw3el7wk7ac4g2e5ox5qjwdc": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507086287146932557671"
+    },
+    "bafy2bzaceakwqcctwspuxpgu2hqesp76efltskgnonip2eeatxn7oezr7ab2o": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504146040058440286115"
+    },
+    "bafy2bzacecxbii4yxy7yx2vuqxlaezghjjodzgojfirsvaw6x7vxaesxifez4": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504198575298461090977"
+    },
+    "bafy2bzacedzagpdnf4v4azgkhg7objj4ut2me2mjdu3gykq6rar4g5ff7szy2": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504286951689236163472"
+    },
+    "bafy2bzacecnbs7zgxqf2o5yw46gpvyybe3x6yo73ngpfg7ek24jv7yyxfxwd4": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504405887551818326756"
+    },
+    "bafy2bzacebkgpthxqegkobltmq3b6ktzkn3j3gscyqmlovt4lgfrnte2oa4c2": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504413199954015663707"
+    },
+    "bafy2bzaceb2g37qdseia64fugmve3ncf2kazfbntnuu4hmf6stoyiws4sfjy6": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504162046148789752314"
+    },
+    "bafy2bzaceduqsjyslwteoces3z53hexfuywvaafy4cztfrmezl46nh3cdk4nq": {
+      "height": 6541908,
+      "time": "2026-11-13T09:54:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504378729805123893610"
+    },
+    "bafy2bzacednfcf56pqy5i3pnfjlhzwysxcx7oavihry2rthhzcppwsakvvhqy": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504144703086266125765"
+    },
+    "bafy2bzacebrlnaxove5hlqg27cznwcxntyrz6dofkbka3fzqoc7zautczqs6y": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504145415087707773332"
+    },
+    "bafy2bzacebfm2el3tr7vxq7dhpnihkht2vgdd2kwygsvxdsfkv2bmrznptseu": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504418307093343471325"
+    },
+    "bafy2bzaced4yfmpv3blkywgnxslboomjlt6abxohc2v3ttkkh4sokqwxpzb32": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504459057679650181428"
+    },
+    "bafy2bzacedadn32ngz7jfii6zw2o7fsq7o4ombqp4suomhzyqmvqyn5rvxq4m": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505105665626710100407"
+    },
+    "bafy2bzacedskkzrn53g5lqx2jsgmd5srqjxkoz3dws4dkkwafyauzglzohnve": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505341936042548376113"
+    },
+    "bafy2bzaced2qdtkxwp5qprddlyggfqhxcblsybuvauqykj2pxf6ubz6rqzd6y": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503063929717629944507"
+    },
+    "bafy2bzacea6hvteha3lmvdgpbp5by2ymie2xzas2si67hwe5heiuwfmwj2bie": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f02827694",
+      "exitCode": 0,
+      "qapDeltaBytes": "27831388078080",
+      "pledgeDeltaAttoFil": "228194720273963875236"
+    },
+    "bafy2bzaceahwpqthfexqh64ayhvwslmc7ntpw7ydvd6zb7rqcnjtuhfvtrz7o": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504322834185604627002"
+    },
+    "bafy2bzacechi4qed2cntzkqoly3msd5bvqeipdpmgmin5igjm2zviwsdeuhui": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "6493990551552",
+      "pledgeDeltaAttoFil": "53644375273117764145"
+    },
+    "bafy2bzacebmuogm756pidjm5qdz2kgurtrm75zzim3uvxev77rrfpf4wgwtje": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510863501288701660655"
+    },
+    "bafy2bzacebtgn6dziot2eojqwpcf32zltlpbxbq63eyuwnfomvvrksa4joznk": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510810476874868097154"
+    },
+    "bafy2bzacedizit7y7iczos5pabtcsxec2ytfmzaenus4vu3e7tmoipff2f44m": {
+      "height": 6541909,
+      "time": "2026-11-13T09:54:30.000Z",
+      "miner": "f03610683",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510811389276697568843"
+    },
+    "bafy2bzacectr3bdr3n2ud7dgehgqd4skvo6q64s3towefbzcelthcv3bmjpos": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503106578637526727648"
+    },
+    "bafy2bzaceap5ibht3huetmxcr377ftkzo76yf2vp3dn4ixqtptzfivvipsv6g": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503110626512904058939"
+    },
+    "bafy2bzaceco4nfb2gvqdz2bva5lzwrqb3gn3lynqei3qn7emyzbmf5v5jz5j6": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512020218272502583289"
+    },
+    "bafy2bzacedusvpm7tcwwsmhcj3ltpf7tdm2jv3z2wgyzpfbvwn4bmzzdwnhmy": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511941785652898989148"
+    },
+    "bafy2bzaceb34d2w5qwctkmrhgk67kzss5fjkc4o4wlojz2guzvnuf4lxfs3aq": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511778357059658542346"
+    },
+    "bafy2bzaceaviepwcnat3jkini2ix3wbgqylvlnurs3l3q5ynpgrtdheykvodo": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02826815",
+      "exitCode": 0,
+      "qapDeltaBytes": "17008070492160",
+      "pledgeDeltaAttoFil": "140344156434671856845"
+    },
+    "bafy2bzaceaaj2jsfgqxtlxte3zic72d5s3vpmdy2zpcs3g4nr6kym5lj6caww": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "47313359732736",
+      "pledgeDeltaAttoFil": "383662053321940026644"
+    },
+    "bafy2bzacec4z3dne7oxr6edtfb4m56yfgsupxcrj34qey2a6hyjjjdkdkelva": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501625351093732917601"
+    },
+    "bafy2bzaceaaydjwzndxub5vkxvklqjvqattquxmqbyv5bm7aw3ysj2rsygnge": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501655057542955552909"
+    },
+    "bafy2bzacea5f5s2oaotzok2ai3qh5nsi4q3nvlg3pyhkpikmgeeoqhld4xzfs": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501601051834295512387"
+    },
+    "bafy2bzacebysf5vdpbvdpbxzhfgn7twbnpcd4i2f2cibugl4liue5itdaxb7c": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501579889836407201306"
+    },
+    "bafy2bzacec4wi27n4bo2x4r633v5o2k5fyksujpx6dhjutjznpf4jsj5hsdkw": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501569116167063364552"
+    },
+    "bafy2bzacecwj2w4e6sbmjvry4klufwwcgbj22hhmbnc35gefvvtpmb3uh7z2y": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501549582818933490389"
+    },
+    "bafy2bzacedeh7vyxxfryzbz54x5xylrm5ggzfhkpk3mfxszzxdfx4izyy5ds4": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502413161026063161131"
+    },
+    "bafy2bzaceajim3hkcbojpzbpk3fddjdldcwlrbq37mxdl7jck6z72bovnt32w": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504196352051754881509"
+    },
+    "bafy2bzacecyk57qsotr7hrr224723z47tvx7oqhrwnafbx4eb4klc6wjzl2bi": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504385142088912003397"
+    },
+    "bafy2bzaceaxa4bqyhzusyqyg6nwdegn4zfem3zzavrxpatwxvnf7q6d6absfu": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504350795185534952162"
+    },
+    "bafy2bzacecgzppjuogaduvekyqzbmqdl2ck4f3iffdbbibvi2ubivsclzbbd4": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504127606944032750993"
+    },
+    "bafy2bzacecuiby32w2ffmnx2gjslonmbbb6fbkmrcnklki7wyp52zwfeptsq6": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504222487426727780262"
+    },
+    "bafy2bzaceclegp5p6imjwqlvrk4apxfbqprrwnesmaxhhjwvrthssvmu2nrcw": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504323440975251895499"
+    },
+    "bafy2bzacedxset5dl74azex2hyhw3tdqt2evc2mg3lcvrpypnk7ghea7adgjo": {
+      "height": 6541910,
+      "time": "2026-11-13T09:55:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504421508740833781327"
+    },
+    "bafy2bzacecrj4lfjyn5jqjoxxpffdc2c7vw4ax3s7kabucbjq6uld2o3qzdw2": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502741276542659923947"
+    },
+    "bafy2bzacea5eztu2ed5ucpzvw6ho4xkkcg6kidyxxtbd5zphfnvqwbm5ieidw": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509321152201567087329"
+    },
+    "bafy2bzacecrc3iwmiuueguqt2n5xuknwiytnilmaq7tqhn6dekgk7q4lznwyi": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509895683948608136832"
+    },
+    "bafy2bzacedxonfau3jotqmnmrogja33tc26evmlr5c3b5ojbr2x7ilzjq6vjq": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "509968451032558483781"
+    },
+    "bafy2bzaceagwpyqtfmywgcd5ip37c6l554dmjued3hjgqcj4h247iv6ypn26w": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "44530220924928",
+      "pledgeDeltaAttoFil": "362695990734034024686"
+    },
+    "bafy2bzacecxmiwm3xm5mecn4ycljupahzsailk2grojzech7s4wt4nb6gdlr4": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504120474080072327908"
+    },
+    "bafy2bzacebha5ij2ixxqrunskhsio3f2vgy3nsiy3awkfyhnyp6tk7ntefys4": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "48550310313984",
+      "pledgeDeltaAttoFil": "401979474257056083178"
+    },
+    "bafy2bzacebservucefyelqgxg6o7f32s5olhxnbaek7bo5nj3cg6tmoufevdc": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512069718077937304615"
+    },
+    "bafy2bzacecbzzcfv42swnmtwwfjaylgiimzbi5ngeymaf4d7djhfarnvgsmva": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512080594645426130001"
+    },
+    "bafy2bzacebd67louue4cbyxq65jujqtc2fxtabg7wkifgavms4s2d2msk2hhm": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512074668880731860724"
+    },
+    "bafy2bzacecfn3bdk2ljjxomi7b4ftsiwgvwazalbm33pb46jz3duaw5ihxcyw": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512066910165239979259"
+    },
+    "bafy2bzaceal4fgqu3r5y3pdwi36gcdbjkfomg2qzbah2t5xbm62ovnfrmdcdq": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512038555111993813503"
+    },
+    "bafy2bzacecoxarunyb2mmihkpponh2facz6shnmjg2dumnpr344zgua36pcvc": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03253497",
+      "exitCode": 0,
+      "qapDeltaBytes": "38345468018688",
+      "pledgeDeltaAttoFil": "317619603136343344493"
+    },
+    "bafy2bzacedb5tgz4vvetxwgb7gk3w6dtbxxe6pzazuao4wvoelsn2lambe3ca": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03253497",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512266348798422618968"
+    },
+    "bafy2bzacecbbt2thdsypwxbiiuxj7yol4apr6qi3t7rfskvu6fb2r34aicsxc": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "47622597378048",
+      "pledgeDeltaAttoFil": "387864059328777257522"
+    },
+    "bafy2bzacec5m7y5daf6vulswroqjicxulwe2yzg2qfrmnt3amkrvdmekqfhli": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503995432321087907219"
+    },
+    "bafy2bzacecsnna2ejsbld7go43dvoeicv5ozdwzbq6khaysnbtr4ogmikmwlm": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503108250174488514985"
+    },
+    "bafy2bzacebc2r72tzevpsbhvk4up7kt274uyhkmmtjjqpuf3vliovcmkezxoi": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503105107983606008671"
+    },
+    "bafy2bzaceat5raazlxo67vebf5bcofcgqdx2js5bfn5qhu223ctlp3loechiw": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504211902521860330568"
+    },
+    "bafy2bzaceapfj7s6bg23ugrhmjzxhffoy3w3g5vuv3briah4uthn6kggixptc": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504402370455909451099"
+    },
+    "bafy2bzaceck4g7sisdocrcgohcnmyphugh67rnrxjuifcxk3s6xibvv35icxg": {
+      "height": 6541911,
+      "time": "2026-11-13T09:55:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504368141552542144863"
+    },
+    "bafy2bzacecewbhlrsd5cyojtpnhcoqohiicmez3tmnvorb4alsgj2qnvzm6q6": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827996",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512042943229836297009"
+    },
+    "bafy2bzacecxdwqe5wj2jqykosa4t6r2jmoyclwshghzcnfupeb2zaafc3k2j4": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504120951829994961206"
+    },
+    "bafy2bzaceabffg2tskfrh3rt7z5mblsu7mluvkyblpc5vtsoisu2kti2ztlbi": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504208619671633118756"
+    },
+    "bafy2bzaceaaymyhxorplmaqxlbf3h3wdwy6lrbhspwdxc4dozdaxjx7ec723q": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504375489965832501342"
+    },
+    "bafy2bzacea25dcldt7h4cvhremvwxqo5xewdxk2374gyi4vwyp3y3pta4deia": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504503897072359455344"
+    },
+    "bafy2bzaceckcioa35giw3nhnklt47bl3iyt24tr2u45jqkua7tlwjdxvywz2c": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "505130397795209957298"
+    },
+    "bafy2bzacebwu5pqxgdgjadty6p2u3jcfkvgmqxb4bo55xi422lq36bozo6as2": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "8349416423424",
+      "pledgeDeltaAttoFil": "69154250798248226825"
+    },
+    "bafy2bzacecsuaxjdrpylvybaoupv6pc5vd2sslcweqaz4msktkcvgpexgmvs2": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512253901445792833020"
+    },
+    "bafy2bzacede6fwrq5pakm6f7fk7swxd5v5xyy66plecvnxbbsbclkxs2vsd2q": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f03253580",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512275449142049340157"
+    },
+    "bafy2bzaceavhwiauvsqxqdnzpubwvpoxblt2ydagcuymbo6zeq2i5c623nymq": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "57518202028032",
+      "pledgeDeltaAttoFil": "466445267078976120668"
+    },
+    "bafy2bzacebu5qjpikvsnfjzqohsfwc7drrhtk3hlmzhnavhcdsccfyhezjabk": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501555680525548550446"
+    },
+    "bafy2bzacech7njkclgdzlsfzo4bvtsl5ooe3tkw76h2hwft2r42dxwimvopwu": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501606327208766545718"
+    },
+    "bafy2bzacedbuzvb2jfjdw4b4ccbbk2vksdzsrluay5rdt3pnfdukar6uqmlhy": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501572063040920646276"
+    },
+    "bafy2bzacebcey3ykyfo4w7kbfgms3zl7h6ero6mwe2afkbn6l46vosrzsueha": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501567034085245769570"
+    },
+    "bafy2bzacebxf5ntemgvoqm7d54lafwhyvuqncubfexjg6bcmjnjuuujoy4npq": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501543374819527175742"
+    },
+    "bafy2bzacecmlwgaxwwfms7mkp75bvgunmoa3bx6z2mc2w2zzldx3efqyh7wso": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501882940878256166085"
+    },
+    "bafy2bzaceac54t67at22wjlspabzvuvba3ku4eagzlm564wfgnjhghsnbkbyo": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503088627039692453089"
+    },
+    "bafy2bzacedxk4zhe2ow367fpvnn7ruccrwn3if43eh2oy46ftvisb7jejysfo": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504356599756118324279"
+    },
+    "bafy2bzacectyewnlziljz2p3enztegqzjoyknbk4maqyh2mgtg2cuwizn4a64": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504798862399683652110"
+    },
+    "bafy2bzaceca6fhdijgjhhwu4e4mry3iutbyfmfiunr6k43bnubaklj7rmdfio": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "46076409151488",
+      "pledgeDeltaAttoFil": "375495691389156389446"
+    },
+    "bafy2bzaceceoekdnl5yzkmer72dol55kxhyj3l4annjvaabjiwjpb332qtelq": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504161971563498359381"
+    },
+    "bafy2bzacebxuqknaulsoqctv6w53sicyacg6w7s77bkvuclbnnuctzolc2sia": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501632774027067327086"
+    },
+    "bafy2bzacecttnx7vslg2k77p74yrwfrlos7mcjprclrorymau4uu26jwxzfjo": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501647912319325838224"
+    },
+    "bafy2bzacecwhyh2t63gz5nx6rovgia4bvmpnuf2n43bniibrt6lownwp6pcqe": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501587641576523683699"
+    },
+    "bafy2bzacebody4gseix57kkkq3cjueqoegjlqiqepvrgelqskebxvlpbor5rg": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501571076933247801233"
+    },
+    "bafy2bzacebb7shepgsvkncyydnwmo7ol2owzqytwnbynufm5rqxzl4oon7erc": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501554397481684475032"
+    },
+    "bafy2bzacedssx67wnugfwz3ff3e72tfllmer7onghuttdbkohyifvae6l2v22": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501537883753012563903"
+    },
+    "bafy2bzaceaxhhqxhlc3ytiz32vwwzbu5uan3mimxumqmj7zwn7auaht764xtq": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504157456453329558055"
+    },
+    "bafy2bzacebbedhdql7mcfnqbumt6fuwxogtornc5q5wptfmvoqxapg7bjbajy": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504183128732965612567"
+    },
+    "bafy2bzacedmmndoq47ksnwfn2t7tthy4ku262h5ytw2cp32ij5kle5er6m4os": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504363894245857218486"
+    },
+    "bafy2bzacecnzky4vlmgfvwidscgzpf4govkgzhegj6e6ig4onftqkgidqx3xk": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504402466688620686456"
+    },
+    "bafy2bzacecszsca6rt3b4lsxaan2l6o3jgtscsutl7msflak6k4bsbrqcp45s": {
+      "height": 6541912,
+      "time": "2026-11-13T09:56:00.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "53188874993664",
+      "pledgeDeltaAttoFil": "436838750386692085724"
+    },
+    "bafy2bzacea6grgddvmlwkgbftd5v47qbsswfyv3uu2cc23h4vescwqrl2yzpk": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "8967891714048",
+      "pledgeDeltaAttoFil": "73113416628677342818"
+    },
+    "bafy2bzacecq7mjjgtxspjdawazg4brcswmybr6cadyzvoe2tyobixuhkwxz3m": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02828242",
+      "exitCode": 0,
+      "qapDeltaBytes": "51951924412416",
+      "pledgeDeltaAttoFil": "430283307314578084124"
+    },
+    "bafy2bzacece7ajb2qstm3i24yczvkh7z47g2lir5m6ny7ff2czuge37xsjpf6": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02828242",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512236216576298839357"
+    },
+    "bafy2bzaced4qqlj75gsp4ndegwvlcunvcasnadsgmuxjqz7swbq4pprcgcvj4": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "34016140984320",
+      "pledgeDeltaAttoFil": "279270508530425077507"
+    },
+    "bafy2bzacebdyw5dasqn2hy7bd6nk7xhgb27d3j74itecw5ophqrdiqe4hwxbw": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504280514224062967119"
+    },
+    "bafy2bzacebozc254cqvnozxmqyjnpptxqtjdgbzfu42skq6dtsilcsp7avebk": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826007",
+      "exitCode": 0,
+      "qapDeltaBytes": "43602507988992",
+      "pledgeDeltaAttoFil": "361057923049771978276"
+    },
+    "bafy2bzacecwwd5md6uobnfartogq5e75rowpnh2j2heafxtgsm2itgiahjaro": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02827996",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512091492617006355855"
+    },
+    "bafy2bzaceblgwtq7auen5ytsfttqhuqe7dxu6gppdqqsjvsbwy2x5aoozw666": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511503098731220420496"
+    },
+    "bafy2bzaceb3qvu3co5vfz74a3d3qcdxsg7dqwjns5a46mzqbodcmmcj2swykk": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511973086488492384954"
+    },
+    "bafy2bzacecvcvaidg2szzvbjeuos3ujzqiwp737tm6fhq5tcuuxxztvjrzyka": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511254542372439261838"
+    },
+    "bafy2bzaceakw2kviugwgw3kbolxtjmczeecxz66ictsed2rxffkuegxyt3kbc": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504170608487444666617"
+    },
+    "bafy2bzacecuqwgoikejiucg36mkmfnyeoljyovrzaa63zmtxsi3jqai2mlzzu": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504203582389133687846"
+    },
+    "bafy2bzaceabxeowosewlkmt5hd4t2enc3366xmbikex4qz7qd4rlougokir4q": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504392829917380015682"
+    },
+    "bafy2bzacebe2scqzc7oupcrz2wldmzt3x6ds2sfyyqu6knnwmy4bxksdzhids": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504338577927097616087"
+    },
+    "bafy2bzaceczozllp36jbqwoyk7dm5omotxjdgjfohyzlcgnarh3yu7rhgrfjs": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "12060268167168",
+      "pledgeDeltaAttoFil": "99403926027626723278"
+    },
+    "bafy2bzacebdgvbtwziyytyshor2qhum5mjzbtz3oerkvmnpekdgab2sbgxlkw": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510763367682178117834"
+    },
+    "bafy2bzaced3tqknxf7ikib62nrl5pbmgchihya2mhf3zmtsnuyuhv6gjfrzwm": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03623232",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "510845381059309196969"
+    },
+    "bafy2bzaceajyxc2cdwi4w4kjy7f4r5uiq7bpryg7qurra47tui7y64oytrfey": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "501602592631714683638"
+    },
+    "bafy2bzaced2p57ufxblkst2h3lsrf2tvrmjmh4llmxfgb4cob3qgahfneuvva": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02828242",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512229325559080517463"
+    },
+    "bafy2bzacebimmhtaxyi6vygtylas3ooqmyniixigvqfgewm7qphz5zrgxinxi": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "47622597378048",
+      "pledgeDeltaAttoFil": "388319618295580016555"
+    },
+    "bafy2bzacedybdqhq327snowl4easmb2mhs273ildusta7thbejxxubtg7bac6": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504413228166404203721"
+    },
+    "bafy2bzacechft3gobjjhfzapjifj7reog75p56kgxwvzusjmzs6h3uaduzimy": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504282870652516555942"
+    },
+    "bafy2bzacedrlyjcbuktnd2zftyztmjybdgaw6qn2wcw4jxq5usawfprjfjpuk": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504101277349315024818"
+    },
+    "bafy2bzaceazjqg762es2vqzpd3smugqwbip67b5azftcgucruhrxqkxwu5feq": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504280835399983910620"
+    },
+    "bafy2bzacea44zkb47iuyepw6chuuenhbhyih57mnvlgqtfplmlnpb57tv3tdq": {
+      "height": 6541913,
+      "time": "2026-11-13T09:56:30.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504002441183789566181"
+    },
+    "bafy2bzaced7o2mbc5w7mn2y33codsuxg3ou25p4nq7dwmk7wjjwovkab62qy6": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511507412141027439788"
+    },
+    "bafy2bzacec5xh6vliamlqovdls2kwhls3qdtjvptklzaop2mtnd7h3manrn3k": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511506443604889760079"
+    },
+    "bafy2bzacecs4l5cc37eax4aouogmwxkpnabtzae23fy23ao3vagbmiapfhqai": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f02827996",
+      "exitCode": 0,
+      "qapDeltaBytes": "14224931684352",
+      "pledgeDeltaAttoFil": "117810876295595426506"
+    },
+    "bafy2bzacedzr5rvqzmjplsocnajeoihrmzzgyjct4irzrbobanunl2v4atztk": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f02827996",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "512157926618749156472"
+    },
+    "bafy2bzacedbejlxxyikocektm5cphr74hlwfd3gz2wvfwol4yto2gwignb6zg": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f02825420",
+      "exitCode": 0,
+      "qapDeltaBytes": "8040178778112",
+      "pledgeDeltaAttoFil": "65474677340797509518"
+    },
+    "bafy2bzaceaezrmkikmqsqerbsi4z67l4dml7ef76uo5mpkk4adukjcczhobwc": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "5257039970304",
+      "pledgeDeltaAttoFil": "42809787629844823423"
+    },
+    "bafy2bzacecmzm44kuu2zyziykxb6grfjlqdrkmdfe2ke4wrrep7jljdps4jns": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503869009976100985703"
+    },
+    "bafy2bzaceaidy2an7hx3nkkjgpxj6x2cqefpnvee5uqtcgho7lnahh4zedmny": {
+      "height": 6541914,
+      "time": "2026-11-13T09:57:00.000Z",
+      "miner": "f02826715",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504133054056007795123"
+    },
+    "bafy2bzacedmm7dmzzwzdw2vnwfywuuzqh2yrnpfba5j22sjjglp762xoq4bii": {
+      "height": 6541915,
+      "time": "2026-11-13T09:57:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "28759101014016",
+      "pledgeDeltaAttoFil": "237747907558119288075"
+    },
+    "bafy2bzaceb5scu3tsb232epurugjv7zonmmd5zpmpuxmpdtm4rx22cdi5h25o": {
+      "height": 6541915,
+      "time": "2026-11-13T09:57:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511404822939176503810"
+    },
+    "bafy2bzacedpqt3gby6c4urdey6athdukskauy2zz3rdr4zlsmx6b6ikp27ncc": {
+      "height": 6541915,
+      "time": "2026-11-13T09:57:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511499719928692494233"
+    },
+    "bafy2bzacebyvfdvoabsmowxvqrxrnekif5quto3rirfwd5gul77vfoc62ga36": {
+      "height": 6541915,
+      "time": "2026-11-13T09:57:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511493018570290372136"
+    },
+    "bafy2bzaceabj7kps4ioaply53boxg7vodht6zzuxmrkiqadqjebdkcaf7civg": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "28759101014016",
+      "pledgeDeltaAttoFil": "236298930850192494885"
+    },
+    "bafy2bzaceaq35cukdj4pm3yk6jdkbqldpudpkbwgpsdid6xjz26rlnyaunruo": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508200921557209843394"
+    },
+    "bafy2bzacebq2vnrb3aec7rukchcvtipbfojrp5dowqttbwxbuznjcg5nspdgo": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508205115703481336462"
+    },
+    "bafy2bzacedwm3tzfcpantlvdjoelkwbjfauqbihbqoxx2hvs5z7b77winqoyo": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508201095936886297764"
+    },
+    "bafy2bzacedftwb5bio5g76b7oziuuiji5m55vroiv3o6xvoit5vg2j4cyppmc": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508196084676921835650"
+    },
+    "bafy2bzacebv4a3ndsdjrpcbm7nnaos77ujxaxfq24jnwydrytizi47izjldyg": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508191413861178083858"
+    },
+    "bafy2bzacedz4qwxzlln5urher33ducfa5w37ddcyfnnfjpr2r52deezsmvgwa": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508187792810282645688"
+    },
+    "bafy2bzacebmxqdewykrubblo72gvrq7k2xc6j6hkw7hf6iicsigiurf37mbtk": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508184398138651346967"
+    },
+    "bafy2bzacednc7m2lh3bz6x6xw7iz3cbvfcya5sd35hkz4k76syuy2igrgj5la": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508182391481582178600"
+    },
+    "bafy2bzacedn6epni42yqxqgznfge4eqrl2tlykgbrh2tflypbr625jsgl5lti": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508180389590349675165"
+    },
+    "bafy2bzaceatoyvjtyfygmn2qbj5e7exlsgalbzbat63q3yvjyy3xioxb4odhq": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508186960582381109346"
+    },
+    "bafy2bzacedveyfw5ltrccqo22jgpfwgsedljqhl42ipzchlbjkjkl37n7vt3c": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508220828454929662991"
+    },
+    "bafy2bzacedrfg4bj36vlju2eaa7vx436bfysijlsasstewpne42heyozxsrji": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508219040092047796844"
+    },
+    "bafy2bzacebrmzk3ghdyvqzm7w5klmq3rimzqbt5cm3crwg7fwfzhnnhnfl4oy": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508225527065438311102"
+    },
+    "bafy2bzacea7kahnlccmp7pzrlt5z572vf2fwct353nmizqxeplp5ahta3vsdo": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508227469939504533886"
+    },
+    "bafy2bzaceamovjz45cucmnsbpxuwgedl6xjlvnjjlhtkiualzxk7d4cad5qdq": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508231268578537023022"
+    },
+    "bafy2bzacebtpsfgvgvcotbzdq6i3ystman2bq3xw7lnnykgvki77roumxhvqi": {
+      "height": 6542071,
+      "time": "2026-11-13T11:15:30.000Z",
+      "miner": "f03644142",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508237569376498395631"
+    },
+    "bafy2bzacec2miybdyto754qtyoyv2r2yfivzxcywdaft4d2wbghjxnfzyjnyw": {
+      "height": 6542076,
+      "time": "2026-11-13T11:18:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502995840072006635251"
+    },
+    "bafy2bzacecocx2ag5m5ylkqjayrhd7mmpvnavoeshhod5ys2mjb7vp3j4plgc": {
+      "height": 6542076,
+      "time": "2026-11-13T11:18:00.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502993926371027467999"
+    },
+    "bafy2bzacedlfp7jpamyt5j3pcr2g4hpyeoewtkz5paedd2lmqp3mmvqmebesm": {
+      "height": 6542076,
+      "time": "2026-11-13T11:18:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502996095492323602968"
+    },
+    "bafy2bzaceboxff2gvrn6wuevinjfzgshvvi2ffi2hwzpe6ypnntbbx75xp7a2": {
+      "height": 6542076,
+      "time": "2026-11-13T11:18:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502994068936208928350"
+    },
+    "bafy2bzacedeuol5i7xozr2ooxs3puspnheew74akk6gzlzemwbyv7zbpldeeo": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827565",
+      "exitCode": 0,
+      "qapDeltaBytes": "44839458570240",
+      "pledgeDeltaAttoFil": "365401435985956133238"
+    },
+    "bafy2bzacedn6be64jcm3e2gh4ebnof7w6rlomztdiisbt7cbhec7dmblwvwrk": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502996145873989261552"
+    },
+    "bafy2bzacechj2blznxeul47ffprealbxhpygdrqophzjj3qzmu7mofmdezxdc": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "13915694039040",
+      "pledgeDeltaAttoFil": "115021680270306504398"
+    },
+    "bafy2bzaceczujizikvjjuotavxyw6kxi2olkhw3ulxuya4xqpy623mpr6kxik": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511192991756934920109"
+    },
+    "bafy2bzacec2p7urqtm7lgqkmvukmxc6sz2h2u6m6y3hsezekzyhzkm7qw6fgu": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511434978484404769802"
+    },
+    "bafy2bzacea3yg252f5224rnjoyma54wtiv5ntjwspdj3b2mpzmmrpmoytxlzq": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511448228348399860390"
+    },
+    "bafy2bzaceasxhmbb3ajy2bzosmrwc54zoyijs3pzmjpagghk3qylrp3oy4itw": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03558501",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "511454098503915206734"
+    },
+    "bafy2bzacebvyfmtozjnhc22oajsq65w4alhvkhudzskzdscd3wrgmh6ieoe7q": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503032762529119421446"
+    },
+    "bafy2bzacedjo4icg5erf5iw4ccq75tslqzqfhz4s3pz4mszwqcqkilmytjrgs": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503035013772832645052"
+    },
+    "bafy2bzacedtlkjzpe37xjcsnjnjh2n3gpjqnyj6wjjuw4i5iil4rnc4sqvngs": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503032644549857563122"
+    },
+    "bafy2bzacebqgksel6sx2rctkij7wr56lojbdwf6puup5gpifoavk7ntwsede4": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503028101102444828260"
+    },
+    "bafy2bzaceawdjy47tdue7h3abyuogt2nh2kx57a6tpv7cfhwjyjbfrm754hna": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503005131741408330041"
+    },
+    "bafy2bzacebhwbdf56xkme3nby6zxogv5kglfj22oqo26ac2jwo3gmzulmpq6a": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502994703987480972460"
+    },
+    "bafy2bzacedkcwku3ae7rxfa5bxuab7m6xpt2y53sk3npovag3f7it5hvn56gi": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02826588",
+      "exitCode": 0,
+      "qapDeltaBytes": "154618822656",
+      "pledgeDeltaAttoFil": "1959519890690924897"
+    },
+    "bafy2bzacechyrr2hlat6mm7vsohxwd7paocwwql5at7zjbpwd4if4nddu3jtq": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827996",
+      "exitCode": 0,
+      "qapDeltaBytes": "154618822656",
+      "pledgeDeltaAttoFil": "1972061040663966215"
+    },
+    "bafy2bzacecddscd4r5ztr3dayvmdximqr7g6ewak4lrktvsmw6lnsbr4jfgm4": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502992429194639505537"
+    },
+    "bafy2bzaceb7shswviyzeeziakerxxexq7ncwrbtqb7vpa6pjdeplm7oz4cope": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "49478023249920",
+      "pledgeDeltaAttoFil": "406599256336943140414"
+    },
+    "bafy2bzacec3jrunw5zywiujfpxpyy4j5ay6xw7yhroas7mfjqlme264qqpi36": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508254029842489765804"
+    },
+    "bafy2bzaceaq6hv6ue554fz6ds5otq2zl6a57zbiyopgkdcjf3x4z3owzukgue": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508257225483976170165"
+    },
+    "bafy2bzacecrrctyii5ufe4q6ze4rwrgkr3rvpdshfdwlant7hyuriivbf62gg": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508258479234156465913"
+    },
+    "bafy2bzacec3tcsgj7t4uxoqjzcgpa667kwb34754s2diax4gowufihegxlxuc": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "16389595201536",
+      "pledgeDeltaAttoFil": "133284412908357612836"
+    },
+    "bafy2bzacedh547e2z3h3hdnjm5uuwmhl4x3hyhqhv5cayu3hodvobyarlhqwe": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503030986260975533174"
+    },
+    "bafy2bzacecialggngzotjbbtlbxk23amjwrvsfaftfj4xx5urrsour25n24f2": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503018976877522508732"
+    },
+    "bafy2bzaceds5fngtebyeefxpn6yhgpxmb4f56wyer5ieqp3ax7xkjspcn72h6": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503003902273773322495"
+    },
+    "bafy2bzacebl46boikraqkjqc6vhvbcdcui65vtkfdgds2jhknbp7dosbtbjoy": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508259259273586936277"
+    },
+    "bafy2bzaceat6vjw3t5h6fy5cnxdbjrpfegouvs6lkqreqj5a4p7t4fzhfjoag": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508258796081393021446"
+    },
+    "bafy2bzacebebttewk7pbxwpnf5mqzubx64uzxnxacrwp3puvty3s5c4mdplr4": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508277492417109356402"
+    },
+    "bafy2bzacecnfwdw23n7yxmgcz2yiena4p6xwgiz57cfkbtegfofrs2oks65ao": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508296223417698975072"
+    },
+    "bafy2bzacea4istzyg3tqvdvyqwc7ei4zq4rttwyebl6mgktnqxdtsg4y5oolc": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508296681463409744149"
+    },
+    "bafy2bzaceccb26iaeghmb226wa7h4j3x2brcldvkknsg5xhloe6sw4qsksq3m": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508293020115268613330"
+    },
+    "bafy2bzacecibw3ns2bnzhfafu4ws2znadhdsoxeyr4lrvl4asbbgspfaag4ky": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02825282",
+      "exitCode": 0,
+      "qapDeltaBytes": "2473901162496",
+      "pledgeDeltaAttoFil": "20436666545189566663"
+    },
+    "bafy2bzaceb5rebz2jkpba2zukiroytyibivxfehvvgr7wqjium74wetlmjo6i": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02826007",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "3932585454577850894"
+    },
+    "bafy2bzacear37pvttf6y64q6xgukc42zjuaqxvsic3r3pxft6kozmahxj23ho": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508288253224886230212"
+    },
+    "bafy2bzaceaszyqjtfxkjv45lexuadaahmys7qcqjzaj6ypydofnla6azlybpi": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508282606167891490872"
+    },
+    "bafy2bzacec7a76pip2w6cljqtangbiaeg7wrrjqcxbv22uhkdpd4e5eu3qsqw": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03645007",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "508277611347102996332"
+    },
+    "bafy2bzacedizmiwdangtseh3bk6hrrlijhczhgkyutsntkvfn6x2dhhprorfe": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03663684",
+      "exitCode": 0,
+      "qapDeltaBytes": "8967891714048",
+      "pledgeDeltaAttoFil": "73550646714927874693"
+    },
+    "bafy2bzacedgnihgbz7iayg3pqbmtbzgii7adwvspkzlozvugum6jk3talkn22": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f03284098",
+      "exitCode": 0,
+      "qapDeltaBytes": "58136677318656",
+      "pledgeDeltaAttoFil": "481469131158026577961"
+    },
+    "bafy2bzaceazboq3rs3ixclo56pa3rc5g67glkxj73tyvi45pyd27xn2bpkmzk": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02828269",
+      "exitCode": 0,
+      "qapDeltaBytes": "2164663517184",
+      "pledgeDeltaAttoFil": "17858144185712273723"
+    },
+    "bafy2bzaceccju4vvgd6sng4xmlt5blwvgkj52hlmytztvsuetnshwgeh2drpi": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503021785003535183146"
+    },
+    "bafy2bzacecx5djjmdithsysdt4oajo6wxzepdgielxoxo3p7fdrjpcicksqd2": {
+      "height": 6542077,
+      "time": "2026-11-13T11:18:30.000Z",
+      "miner": "f02827711",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503009970708684302870"
+    },
+    "bafy2bzaceahwt6bhf7bnsfbsjsqjib5bl5gddgapl7lq3k7eavmzssqoonume": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507227924046574450143"
+    },
+    "bafy2bzacecsubfc7jja2omi7aievn46ad5aurybd2r6v6ecpoexkvnmsk5aiu": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507224677524884419221"
+    },
+    "bafy2bzacedj3t3otw43634j5a5s4m6qfp6mgid7i3ala5mc7h6zslfptmlocg": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507231610822093028069"
+    },
+    "bafy2bzacea5gmbd2cm74nrlgbf2q7tnr4euzy6jndjyeoopiz4mfw5rtylzvw": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507264007054815007897"
+    },
+    "bafy2bzacecxm5hoglja3eorayduukbyzxuc7kh6gtxgkz53yea76lmf3asjsc": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507264296686937908181"
+    },
+    "bafy2bzaced7hkghlgcd2flkulfm3lmzkkbfi327uac5qqi27ec3mp42pzzhlw": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507262499437649625111"
+    },
+    "bafy2bzaced25pynhrpb75nos6nxcwrjbwl7n5chidrvornwrwiyefzme6mwrq": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507262447147503460237"
+    },
+    "bafy2bzacea5ehulnsmsa236yz5tlogz77nmdthuwmqlkp5axtck7omr6jm7be": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507262615583225422388"
+    },
+    "bafy2bzaceciwllyfjvvpbylc4fkyqjunkpvzdb2py5cfi3qhu4d4ypo7nmsg6": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507262044535960735529"
+    },
+    "bafy2bzaceaoqpl3xqduknjbq6mipnufsupfn7r6pzqrq6j7q44u4xza5hf75q": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507260753233227035937"
+    },
+    "bafy2bzaceagq23asi3au5hz64ivm6pupvux5wc7nxl4jjptn26b7bq4cpzx7s": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507258705129540104924"
+    },
+    "bafy2bzacedq5zxiu7e7cr7x4gploakt6mfoeplmevgxygktr3nnxq5oks2u4a": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503652477086114341094"
+    },
+    "bafy2bzacec3rfoti6qkjc2yin7z32bdoent2gvwrvd364sjxsl7lhvyya63nu": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503643994055901347511"
+    },
+    "bafy2bzacedq4i44cgudgqry56duawaot3n4mdkkutfdabiwaaadyxnorpmxps": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503626265531123038672"
+    },
+    "bafy2bzacecon7pimuh2u2ajnwme5ps2egxv6wnw2oc67kexdvgsh4y6l3mm4a": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507255124996606345409"
+    },
+    "bafy2bzacebxj6xserrcoviafqpb4ps2l44kxt3fgng62whoevmnlnttslekiw": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503710131139009182669"
+    },
+    "bafy2bzacebzitvd27zgtrg56m3qetof2ltwn4wxtdlhlpps5yasatd7srflwe": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "504013328712424826366"
+    },
+    "bafy2bzaceb56b5o6uhz5e3kxinjtsw7lhxfhy7gopopd2fqcoscb3bbbqtxbu": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827448",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2519994844388474697"
+    },
+    "bafy2bzacedzqtob3aw2wkq4kqih6f5xwy7b7arusqbzxkptaln2zx5iqz4beu": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507251720709609351974"
+    },
+    "bafy2bzaceb7pjmf6hxkysy7ssc4fojp6rjj5vtzjtoke67i5hyhbmdlr7jobk": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "507249355324348855287"
+    },
+    "bafy2bzacea5lknwsf2r5isfflht5lfimgxjjwrzldabkifesmuzxu3piicexq": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "502940339890249552241"
+    },
+    "bafy2bzaceanshysgqoyhhx64ety74qeca2xareh3uqcgck4n3pu72b4jx6aao": {
+      "height": 6542078,
+      "time": "2026-11-13T11:19:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503023945054107263255"
+    },
+    "bafy2bzaceaurhs543ve5r325et6gyrtbfs25rx7a5vhnu3c75cu5h4flccacc": {
+      "height": 6542079,
+      "time": "2026-11-13T11:19:30.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "6803228196864",
+      "pledgeDeltaAttoFil": "55358572112401047740"
+    },
+    "bafy2bzacecshpk3ftlvnu2ck4buke2tmeycqf5mnipnxwjd75rujqzlglmw3a": {
+      "height": 6542079,
+      "time": "2026-11-13T11:19:30.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503262927322632544265"
+    },
+    "bafy2bzacecvrisnnzacdqm37jvycjvlhr27nuzooqq4i46kdy54allygwyxtq": {
+      "height": 6542079,
+      "time": "2026-11-13T11:19:30.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503268661895283224669"
+    },
+    "bafy2bzaced3qilfjro2uqs7mqpfve5zz3mcbmuhaytmldjen4udp7sg47rblg": {
+      "height": 6542079,
+      "time": "2026-11-13T11:19:30.000Z",
+      "miner": "f02827377",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "503502393214178963287"
+    },
+    "bafy2bzaceba22hyx2jcdspauv7zzqq6z54uesnw35pdehzva2syzqjpn25s2g": {
+      "height": 6542079,
+      "time": "2026-11-13T11:19:30.000Z",
+      "miner": "f03663680",
+      "exitCode": 0,
+      "qapDeltaBytes": "27212912787456",
+      "pledgeDeltaAttoFil": "223179433787560017275"
+    },
+    "bafy2bzacecwtu3wlizt57bnjiv64sfp6xomvhwwmd3fbbqmdelizyaqzbm3wc": {
+      "height": 6542169,
+      "time": "2026-11-13T12:04:30.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25542289582286731626"
+    },
+    "bafy2bzacebf2r3i5sdxks74bhlvnczezxof6zb6p4isaqxmpnvmwt2redsg5c": {
+      "height": 6545093,
+      "time": "2026-11-14T12:26:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4908309656757295917"
+    },
+    "bafy2bzacedq7s45okgiijzvftn2lwkoya5heumo7nrmejajg5fxo5x6ybksla": {
+      "height": 6549734,
+      "time": "2026-11-16T03:07:00.000Z",
+      "miner": "f02826371",
+      "exitCode": 0,
+      "qapDeltaBytes": "48859547959296",
+      "pledgeDeltaAttoFil": "406767206277323100429"
+    },
+    "bafy2bzacedgdbx6q2um6ffkg7tijkjkpm2asvxow4zkcskhh7ibac55qmvisi": {
+      "height": 6549734,
+      "time": "2026-11-16T03:07:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "26594437496832",
+      "pledgeDeltaAttoFil": "220519213904360258840"
+    },
+    "bafy2bzaceavwh7tetr5mqbuaudwb7rfyg5qguaprncmeptxy7ma6ncrpusqgu": {
+      "height": 6549734,
+      "time": "2026-11-16T03:07:00.000Z",
+      "miner": "f02827667",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "514308095274898223833"
+    },
+    "bafy2bzaceaijz2ky72x5ft6kdrbhkz53dtvytmnougefd5pndnqpshlqh7prc": {
+      "height": 6549736,
+      "time": "2026-11-16T03:08:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "3401614098432",
+      "pledgeDeltaAttoFil": "28311972026187152820"
+    },
+    "bafy2bzaceagdxorv6dctkrzmexdhcft4pxmym37h6sakue5e5xgakznx7shn4": {
+      "height": 6549736,
+      "time": "2026-11-16T03:08:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "514838278129533180432"
+    },
+    "bafy2bzacearpwna64txpvsez7atnsn5jbg7r4tqy32tw3ub7qu2gsolfj4ioc": {
+      "height": 6549736,
+      "time": "2026-11-16T03:08:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "514839051368469775960"
+    },
+    "bafy2bzacedrmg34pstui7f7ksrq6tu74hd5ht6hmr7unf455ne6afg4lksehu": {
+      "height": 6549736,
+      "time": "2026-11-16T03:08:00.000Z",
+      "miner": "f02825740",
+      "exitCode": 0,
+      "qapDeltaBytes": "51024211476480",
+      "pledgeDeltaAttoFil": "424784910957295016631"
+    },
+    "bafy2bzaced6ehylembnqfzfvpef5cmc55kb7fibg64lmdlzsstxjkjsm4yt6s": {
+      "height": 6549736,
+      "time": "2026-11-16T03:08:00.000Z",
+      "miner": "f02827493",
+      "exitCode": 0,
+      "qapDeltaBytes": "61847529062400",
+      "pledgeDeltaAttoFil": "514834959161272541862"
+    },
+    "bafy2bzacedvlrtafqdj7t7b7i6tadtniehhzfjoqaytit7a2jk6o77nlqqgmc": {
+      "height": 6550027,
+      "time": "2026-11-16T05:33:30.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "74217034874880",
+      "pledgeDeltaAttoFil": "597891812620803661175"
+    },
+    "bafy2bzaced3u3pyhcpfypzsau6fu5aeguk4p5463xocusigosbwghngecdp76": {
+      "height": 6550834,
+      "time": "2026-11-16T12:17:00.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25918460967234656875"
+    },
+    "bafy2bzacedxmpzdtqptgvpkca3xotlfnqa4zpwp2i2vgjjqu2kx5wyzrqvx5q": {
+      "height": 6551077,
+      "time": "2026-11-16T14:18:30.000Z",
+      "miner": "f01083931",
+      "exitCode": 0,
+      "qapDeltaBytes": "2783138807808",
+      "pledgeDeltaAttoFil": "23321156981830083780"
+    },
+    "bafy2bzacedjyi5py6jtq3p5oaxaqlp575cd726jmy3646qsshveod3ygciy6e": {
+      "height": 6554017,
+      "time": "2026-11-17T14:48:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4895729204790692280"
+    },
+    "bafy2bzacebfbtzpaeayylaj5m6h4mmxifwkilcje6bacf56aeft63sjeoy7zo": {
+      "height": 6559352,
+      "time": "2026-11-19T11:16:00.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25548712245297769700"
+    },
+    "bafy2bzacedyffs273dt6topxzqniwupnzeibikkrdpow3cxw6s7k2pxlefw3k": {
+      "height": 6561782,
+      "time": "2026-11-20T07:31:00.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25662147159908654111"
+    },
+    "bafy2bzacecmzurw47edj6xz7jmxgp3nvn7zoq2auxmp2uiyh3cchtq5qpyhfe": {
+      "height": 6561784,
+      "time": "2026-11-20T07:32:00.000Z",
+      "miner": "f01878411",
+      "exitCode": 0,
+      "qapDeltaBytes": "309237645312",
+      "pledgeDeltaAttoFil": "2567521975218061717"
+    },
+    "bafy2bzacecbwqow7ozifyyyj64vk3dic2nxznlkve4evgywichdhmagxexjsk": {
+      "height": 6570190,
+      "time": "2026-11-23T05:35:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "45767171506176",
+      "pledgeDeltaAttoFil": "360668404259300064010"
+    },
+    "bafy2bzaced5fdn2ijhsdpfvony2jh2rvczzr6nw2qpyai6kn6cykqtylpxgx2": {
+      "height": 6571003,
+      "time": "2026-11-23T12:21:30.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25563852289014333461"
+    },
+    "bafy2bzacecjvrutkzk5uydndxjnrxnhyr4tl5lwallkmiwj2ro7m7v7jkflxg": {
+      "height": 6571028,
+      "time": "2026-11-23T12:34:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4904618083258104398"
+    },
+    "bafy2bzacedfy3alxm3m6wrbp63lkqbprncj4xbmzfshdpkgfcfryum2hq4bqy": {
+      "height": 6576294,
+      "time": "2026-11-25T08:27:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "45148696215552",
+      "pledgeDeltaAttoFil": "355988971448134777558"
+    },
+    "bafy2bzaceanfv6facbcb6cqw25ataolixgoeq7yletepwplffkuxp32j4ikem": {
+      "height": 6579519,
+      "time": "2026-11-26T11:19:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4959564773331886051"
+    },
+    "bafy2bzacedyhrloschbq7ih6zawyirgpymc5hvip32zp7dcinufp3ygrnw6j6": {
+      "height": 6588452,
+      "time": "2026-11-29T13:46:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4929286575284503127"
+    },
+    "bafy2bzaced5goys7b4bkvwscwscwij5lwibiisiq3ue35dikm3fuxdo2uwwji": {
+      "height": 6589760,
+      "time": "2026-11-30T00:40:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "46076409151488",
+      "pledgeDeltaAttoFil": "365051751800060512579"
+    },
+    "bafy2bzacead6qweqqan7ezefsrp5mi7p2wsnk32vplrhpmsjk22qv4i3q3rm6": {
+      "height": 6591445,
+      "time": "2026-11-30T14:42:30.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25725329317478464225"
+    },
+    "bafy2bzaceayel4abj6xplpwe64jzugv6sij42mmnj6pk322hxxn554ei53q4m": {
+      "height": 6602639,
+      "time": "2026-12-04T11:59:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4945209500143321479"
+    },
+    "bafy2bzacect3hb5bxdc45nq2wbgpx7qwcp4ucyq23ldjsztw3ppqxmhs4dnds": {
+      "height": 6610594,
+      "time": "2026-12-07T06:17:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "81638738362368",
+      "pledgeDeltaAttoFil": "651342758824703873420"
+    },
+    "bafy2bzacech446bxjvfrjpk6djcpl26hld2l7si65lphst33ut7rxusrjm6ko": {
+      "height": 6612955,
+      "time": "2026-12-08T01:57:30.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "4987133304068127027"
+    },
+    "bafy2bzacebiwtqdbsr7qbllahqvn2bkuz7kbnsea4bovegnmad2vt24rbpwiw": {
+      "height": 6614613,
+      "time": "2026-12-08T15:46:30.000Z",
+      "miner": "f0137489",
+      "exitCode": 0,
+      "qapDeltaBytes": "3092376453120",
+      "pledgeDeltaAttoFil": "25962482051663649675"
+    },
+    "bafy2bzaceajl4lsiqeyya4wjzsnpzmlepbbhdttezslwex423t2vl5gipzp66": {
+      "height": 6620224,
+      "time": "2026-12-10T14:32:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "5013612984025561855"
+    },
+    "bafy2bzaceacn3z3v4gkvgp5zawoosmcn7txqaa7xn7f5e6xfjlgaeqweu5wbc": {
+      "height": 6625538,
+      "time": "2026-12-12T10:49:00.000Z",
+      "miner": "f0448660",
+      "exitCode": 0,
+      "qapDeltaBytes": "618475290624",
+      "pledgeDeltaAttoFil": "5000044055882917171"
+    },
+    "bafy2bzacebeercd2edknfpcliahnzly5mbhndiieegeseax3762rboannlbdo": {
+      "height": 6630696,
+      "time": "2026-12-14T05:48:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "12369505812480",
+      "pledgeDeltaAttoFil": "100792841635424327699"
+    }
+  },
+  "miners": {
+    "f01104909": {
+      "owner": "f1dnfppjrehzwrj6jpsxfxvvyfyjtjfa5gp6rgvkq",
+      "sectorSize": 34359738368
+    },
+    "f0448660": {
+      "owner": "f3wis5ehco4omtxzu3hhjxul7mq6bvv6yxg2ukvbt2aydmvrvlyoryndpxodwf6saopatupyg3qinv2gp5z2ja",
+      "sectorSize": 68719476736
+    },
+    "f0137489": {
+      "owner": "f3wuksx4zuchtmu4r7lcvzkkrzl53zlxuut4a5ijied6kgytwsnkdvg6pyse6ur3d3qdunyofqkwvr4z36bjya",
+      "sectorSize": 34359738368
+    },
+    "f01878411": {
+      "owner": "f3q64itjjiepocygnncl4s2phfoyt5tfco3enhwlg2eum7oeyj2z557cvtv4xukmewy2xctvvdt4yeycuqgjha",
+      "sectorSize": 34359738368
+    },
+    "f01083931": {
+      "owner": "f410fjf7g7plogecbf66famhdlhekonsatkp2un7hxqq",
+      "sectorSize": 34359738368
+    },
+    "f02827493": {
+      "owner": "f1jl2rr7gxfb7gb64ryodjm2p2p63szndk3q724fy",
+      "sectorSize": 34359738368
+    },
+    "f02825740": {
+      "owner": "f12siayhhjaj7idxyqnbkmwslpdv3qisvccb4fk2q",
+      "sectorSize": 34359738368
+    },
+    "f02826371": {
+      "owner": "f1zxs5kye3r5u6g2wppnpcm2v6xrqt372acb7hg7a",
+      "sectorSize": 34359738368
+    },
+    "f02827667": {
+      "owner": "f1fefpgfy43pwxnqe3uovvoa5gfkfhawb3isz5dbi",
+      "sectorSize": 34359738368
+    },
+    "f02827377": {
+      "owner": "f1q7f57gfzcnnx2cauwaxoprxhdlheg3rtwmjfy5q",
+      "sectorSize": 34359738368
+    },
+    "f03663680": {
+      "owner": "f1bbolpwzwniwqft3zbctsz53x5gxms6pmeudqouq",
+      "sectorSize": 34359738368
+    },
+    "f02827448": {
+      "owner": "f16wrj5dabag2mgniw5ah236lxqi5r6vlhyr2pjda",
+      "sectorSize": 34359738368
+    },
+    "f02827565": {
+      "owner": "f1kl2xcw634e7oko2o3faqjf5jp5cppnrz3ynh4ti",
+      "sectorSize": 34359738368
+    },
+    "f03558501": {
+      "owner": "f1qhlqoxonxxb2q6bk7uh6lsqac4adpmnrj5gpzhi",
+      "sectorSize": 34359738368
+    },
+    "f02826588": {
+      "owner": "f1gouqa4ndxqkga7femxc7iorqd72oza5o7nbdpby",
+      "sectorSize": 34359738368
+    },
+    "f02827996": {
+      "owner": "f1orhq4pp4xsv4pjtdjkobyywr4fx62h52wuhahfi",
+      "sectorSize": 34359738368
+    },
+    "f03645007": {
+      "owner": "f1kalhqg6ilb5gyqmtv7ollzok2w2b3q562dhirwy",
+      "sectorSize": 34359738368
+    },
+    "f02827711": {
+      "owner": "f1g3c5yjb5bhaz4hhxkkigsxfmtefaog5hxffazrq",
+      "sectorSize": 34359738368
+    },
+    "f02825282": {
+      "owner": "f1vkm6msyr5bhifrqwp3yrrgrxafbd3vmmm2ifchq",
+      "sectorSize": 34359738368
+    },
+    "f02826007": {
+      "owner": "f1xbt55nfjxek2nrlgyx4x2qctykhyr4wlwj5j3wq",
+      "sectorSize": 34359738368
+    },
+    "f03663684": {
+      "owner": "f1wrckepvh2tztjhhylafsokfk7axve32q4uas6ay",
+      "sectorSize": 34359738368
+    },
+    "f03284098": {
+      "owner": "f1rpi5sko7geubfhvf4u6ygl3wf2cu6zcv3wsyo7a",
+      "sectorSize": 34359738368
+    },
+    "f02828269": {
+      "owner": "f1z3tjziilpvmrczbzunvcvgofzwpekmp6twtobsa",
+      "sectorSize": 34359738368
+    },
+    "f03644142": {
+      "owner": "f1tkf74xwjhfqlb5lf7nzl3xjcxhyzdzzg632dpda",
+      "sectorSize": 34359738368
+    },
+    "f02825420": {
+      "owner": "f1k46rgkuwply2r6zidnqqec7logpa455u4ovqp6q",
+      "sectorSize": 34359738368
+    },
+    "f02826715": {
+      "owner": "f1avblrmoivhppoeokrbdzplnwdqq7czlnywo745a",
+      "sectorSize": 34359738368
+    },
+    "f02828242": {
+      "owner": "f1u5ca63px4f5fbbuxn2drqsxwwjeosyz743rmmsq",
+      "sectorSize": 34359738368
+    },
+    "f03623232": {
+      "owner": "f1lzbznyn7f7eqxl6njzkiisb7cb4f7g4pabfp53q",
+      "sectorSize": 34359738368
+    },
+    "f03253580": {
+      "owner": "f1ogn7hj62kp6vou5ky2wvj63hftjfd5vijxwkrua",
+      "sectorSize": 34359738368
+    },
+    "f03253497": {
+      "owner": "f17qb5hbbecofejepazio2mc6aomykyntse4wtz5y",
+      "sectorSize": 34359738368
+    },
+    "f02826815": {
+      "owner": "f1sgr7bs2zlyxhtf7ak54x5wpfjoeofdfulquncwi",
+      "sectorSize": 34359738368
+    },
+    "f02827694": {
+      "owner": "f15dqw6hhurk2n5mccadak3fgsbquncqjd4t4ia2a",
+      "sectorSize": 34359738368
+    },
+    "f03610683": {
+      "owner": "f1auwt2yyasgw4bbeblsy6x2o2y3iqt6haf4rx2qq",
+      "sectorSize": 34359738368
+    },
+    "f02827151": {
+      "owner": "f1twwatxyuvckkqql74j4o4qxe7wgsiieeql3k73q",
+      "sectorSize": 34359738368
+    },
+    "f03499693": {
+      "owner": "f1vktlqnpfrw3kk3gczvxxr2zpvnfmophstmhhama",
+      "sectorSize": 34359738368
+    },
+    "f03499694": {
+      "owner": "f1zgobgwxyxurfj2dz3i5elu3ftlmspsbv3licobi",
+      "sectorSize": 34359738368
+    },
+    "f02826253": {
+      "owner": "f14jjbhrxaeac2364ths46fvcrbfajo53twzw2eta",
+      "sectorSize": 34359738368
+    },
+    "f02860783": {
+      "owner": "f3qm6c6jx3vuqilrz3gnaq76xy7jec6tjqrnzqtbl3lfcrg56x4grk6wz6rvczahtzmdyz5ftis7oeryxomcaq",
+      "sectorSize": 68719476736
+    },
+    "f01082688": {
+      "owner": "f03338164",
+      "sectorSize": 34359738368
+    },
+    "f01081439": {
+      "owner": "f03338164",
+      "sectorSize": 34359738368
+    },
+    "f02826602": {
+      "owner": "f3scf6h3yspsldzxvy5qnmptpvmzg6qujiw7goxshc56hlaoptrre2p2b3ffrhi5mw34fylojiyllxoynmyd3a",
+      "sectorSize": 34359738368
+    },
+    "f03234631": {
+      "owner": "f1tttrzvex4cdlhbl47r2ncr24bsa7u2yyypy4teq",
+      "sectorSize": 34359738368
+    },
+    "f02846602": {
+      "owner": "f1xbn7bsiptvwwpmt2sh6bmasxh4bor5td4rn7x5i",
+      "sectorSize": 34359738368
+    },
+    "f03623016": {
+      "owner": "f17v3wd25oo7ks2sq42xnrlgd4izsylkge2bvqmky",
+      "sectorSize": 34359738368
+    },
+    "f03644166": {
+      "owner": "f17v3wd25oo7ks2sq42xnrlgd4izsylkge2bvqmky",
+      "sectorSize": 34359738368
+    },
+    "f03644168": {
+      "owner": "f17v3wd25oo7ks2sq42xnrlgd4izsylkge2bvqmky",
+      "sectorSize": 34359738368
+    },
+    "f03623017": {
+      "owner": "f17v3wd25oo7ks2sq42xnrlgd4izsylkge2bvqmky",
+      "sectorSize": 34359738368
+    },
+    "f02860778": {
+      "owner": "f3sthlfdg2q5ltsi77wvfegqvvzuu4c6m5r3vd6cpgiuooaaqymvrublc6vkvxdsfvl3flh2r5wpiqubgzp6bq",
+      "sectorSize": 68719476736
+    },
+    "f03046733": {
+      "owner": "f1a6cnxhc7cj2hcwjjkijh5cpvfnodyafn64fdsha",
+      "sectorSize": 34359738368
+    }
+  },
+  "replaced": {}
+}

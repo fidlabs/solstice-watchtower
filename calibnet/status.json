@@ -11,8 +11,8 @@
   "postPeriod": 240,
   "verificationWindow": 480,
   "swa": "0x66C11A9F6dfEC3c1557958cF9f575a023EB01421",
-  "lastEpoch": 4330393,
-  "lastRun": "2026-12-14T08:53:44.649Z",
+  "lastEpoch": 4330458,
+  "lastRun": "2026-12-14T09:26:08.135Z",
   "reads": {
     "f02 state": "{\"SWAActor\":\"t0200118\",\"SWATimelockEpochs\":720,\"StreamsRoot\":{\"/\":\"bafy2bzacec4ud4i7ix24xl2x7fuz25oas5j7k7h4tkc6rsejmj77ovbvwn7wu\"}}",
     "balance of f099 (burn)": "{\"address\":\"0xff00000000000000000000000000000000000063\",\"attoFil\":\"48716952490984598903145205\"}",
@@ -305,8 +305,18 @@
     "SRA aggregatedFilecoinPayVolume(76)": "{\"usd\":\"0\"}",
     "SRA fpvOf(76, 0xfF0000000000000000000000000000000000005a)": "{\"fpv\":{\"usd\":\"0\"}}",
     "SRA fpvOf(76, 0x72ad7C4d27fC9C2bDF8fde34ddd9BcbE34648AF3)": "{\"fpv\":{\"usd\":\"0\"}}",
-    "SRA fpvOf(76, 0x22B1a2668fbFcb38AaD33E2d1e0b157216a22421)": "{\"fpv\":{\"usd\":\"0\"}}"
+    "SRA fpvOf(76, 0x22B1a2668fbFcb38AaD33E2d1e0b157216a22421)": "{\"fpv\":{\"usd\":\"0\"}}",
+    "balance of sender (FilOz watchtower)": "{\"address\":\"t1njhcrrzo6sggv36oxe5dk6errbt7oee6dp5snba\",\"attoFil\":\"204999774846269525428\"}",
+    "balance of cranker (irenegia watchtower, previous)": "{\"address\":\"0x049Ba5f9551c4372E1F9dCde82146E39D6689c7E\",\"attoFil\":\"291234300\"}",
+    "balance of claimer (irenegia watchtower, previous)": "{\"address\":\"t17onisyvqkb5h6ix43jplk45x7xfpbydvs34encq\",\"attoFil\":\"7928326838\"}"
   },
   "pending": {},
-  "slackPending": []
+  "slackPending": [],
+  "lastClaim": {
+    "t0199897": 4138963,
+    "t0163912": 4328927,
+    "t090": 4328927,
+    "t0200442": 4149038,
+    "t0200206": 4149038
+  }
 }
