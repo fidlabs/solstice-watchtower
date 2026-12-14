@@ -2,54 +2,55 @@
 // Backup cranker: sends the two permissionless Solstice calls when they are due and nobody else sent them.
 //   submitShares(q)       on the SRA, for the latest bound quarter q while lastSubmittedQuarter < q
 //   quarterlyGateCheck()  on the SWA, once quarter lastCheckedQuarter + 1 is bound and steps < 8
-// Each call is simulated first (eth_call); a call that would revert is never sent, so a run with nothing due costs
-// nothing. Backup, not a race: a call is sent only once its quarter has been bound for crankDelayEpochs (30 minutes on
-// calibnet, one day on mainnet), which leaves the primary cranker (fidlabs/solstice-cranker) time to act first.
-// The delay is measured from the binding epoch, which is a pure function of the chain and the config, so nothing has to
-// be remembered between runs: a run that cannot save state can never reset the clock and keep the backup from firing.
-// Quarter numbers are FIP-0118's, as the SRA's call arguments (lib/chain.js). Without CRANK_KEY the run is a dry run. Exit 1 when something failed.
+// Each call is simulated first (Filecoin.StateCall); a call that would revert is never sent, so a run with nothing due
+// costs nothing. Backup, not a race: a call is sent only once its quarter has been bound for crankDelayEpochs (30
+// minutes on calibnet, one day on mainnet), which leaves the primary cranker (fidlabs/solstice-cranker) time to act
+// first. The delay is measured from the binding epoch, which is a pure function of the chain and the config, so nothing
+// has to be remembered between runs: a run that cannot save state can never reset the clock and keep the backup from
+// firing. Quarter numbers are FIP-0118's, as the SRA's call arguments (lib/chain.js).
+// The sender is the network's one f1 account (lib/sender.js), the same one that sends the f02 Claim: each call goes out
+// as a native InvokeEVM message to the contract (an f1 cannot sign an Ethereum transaction), at most crankMaxFeeFil per
+// message. Without SENDER_KEY, with a placeholder in the config, or while the sender has no FIL, the run is a dry run.
+// --now skips the delay (for a manual test: the call is sent as soon as its simulation passes). Exit 1 when something
+// failed.
 import { readFileSync } from 'node:fs'
-import { createPublicClient, createWalletClient, http, encodeFunctionData, parseEther, formatEther } from 'viem'
-import { privateKeyToAccount } from 'viem/accounts'
+import { createPublicClient, http, encodeFunctionData } from 'viem'
+import { RPC } from 'iso-filecoin/rpc'
+import { from as fromAddress } from 'iso-filecoin/address'
 import { abi, decodeRevert } from '../lib/evm.js'
-import { dueCalls } from '../lib/chain.js'
+import { makeRpc, dueCalls } from '../lib/chain.js'
 import { alert } from '../lib/notify.js'
+import {
+  prepareSender,
+  isoNetwork,
+  INVOKE_EVM,
+  invokeEvmParams,
+  evmReturnHex,
+  lotusMessage,
+  prepareMessage,
+  maxFee,
+  pushPrepared,
+  pendingCount,
+  waitForMessage,
+} from '../lib/sender.js'
 
 const cfg = JSON.parse(readFileSync(process.argv[2] ?? 'config/calibnet.json', 'utf8'))
-const DELAY = cfg.crankDelayEpochs ?? 60 // 30 minutes at 30 s per epoch
-// The most one message may cost (gas x maxFeePerGas). Fee data comes from the endpoint; without a ceiling a broken or
+const DELAY = process.argv.includes('--now') ? 0 : (cfg.crankDelayEpochs ?? 60) // 60 = 30 minutes at 30 s per epoch
+// The most one message may cost (gas limit x fee cap). Gas comes from the endpoint; without a ceiling a broken or
 // hostile endpoint could spend the whole wallet on one call.
-const MAX_FEE = parseEther(String(cfg.crankMaxFeeFil ?? '0.1'))
-const RECEIPT_TIMEOUT_MS = 480_000
-const chain = {
-  id: cfg.chainId,
-  name: cfg.network,
-  nativeCurrency: { name: 'FIL', symbol: 'FIL', decimals: 18 },
-  rpcUrls: { default: { http: [cfg.rpcUrl] } },
-}
-const pub = createPublicClient({ chain, transport: http(cfg.rpcUrl) })
-const key =
-  process.env.CRANK_KEY &&
-  (process.env.CRANK_KEY.trim().startsWith('0x') ? process.env.CRANK_KEY.trim() : '0x' + process.env.CRANK_KEY.trim())
-const account = key ? privateKeyToAccount(key) : null
-// The key must be the configured backup cranker wallet: a secret pasted under the wrong name is caught here, not on chain.
-const expected = cfg.wallets?.['cranker (watchtower backup)']
-if (account && account.address.toLowerCase() !== expected?.toLowerCase())
-  throw new Error(`CRANK_KEY is the key of ${account.address}, not of the configured cranker ${expected}`)
-const wallet = account ? createWalletClient({ account, chain, transport: http(cfg.rpcUrl) }) : null
+const MAX_FEE = BigInt(Math.round(Number(cfg.crankMaxFeeFil ?? 0.1) * 1e6)) * 10n ** 12n
+const LAND_TIMEOUT_MS = 480_000
+const fil = (atto) => (Number(atto / 10n ** 12n) / 1e6).toFixed(6)
+const pub = createPublicClient({ transport: http(cfg.rpcUrl) })
+const rpc = makeRpc(cfg.rpcUrl)
 
 // Refuse an endpoint on another chain: the SRA and SWA have the same addresses on calibnet and mainnet.
 const reported = await pub.getChainId()
 if (reported !== cfg.chainId)
   throw new Error(`the endpoint reports chain ${reported}, but ${cfg.network} is chain ${cfg.chainId}`)
 
-// The revert data sits somewhere down viem's error chain; decode it with the contracts' ABI, else keep viem's words.
-const revertReason = (err) => {
-  for (let e = err; e; e = e.cause)
-    if (typeof e.data === 'string' && e.data.startsWith('0x') && e.data.length > 2) return decodeRevert(e.data)
-  return err.shortMessage ?? err.message
-}
-
+const sender = await prepareSender(cfg, rpc)
+const { why, simFrom } = sender
 const head = Number(await pub.getBlockNumber())
 const word = async (address, slot) => BigInt(await pub.getStorageAt({ address, slot }))
 // SRA: SraStorageQuarter at QUARTER_SLOT, lastSubmittedQuarter in the low 8 bytes (SraStorage.sol).
@@ -62,19 +63,26 @@ const lastChecked = Number((await word(cfg.swa, '0x' + GATE.toString(16))) & 0xf
 const steps = Number((await word(cfg.swa, '0x' + (GATE + 3n).toString(16))) & 0xffffffffffffffffn)
 const { quarter: q, latestBound, due: calls } = dueCalls(cfg, { head, lastSubmitted, lastChecked, steps })
 console.log(
-  `${cfg.network} epoch ${head} (quarter ${q || 'before activation'}) · latest bound ${latestBound ?? '-'} · lastSubmittedQuarter ${lastSubmitted} · gate lastCheckedQuarter ${lastChecked}, steps ${steps} · ${account ? 'key ' + account.address : 'DRY RUN, no key'}`,
+  `${cfg.network} epoch ${head} (quarter ${q || 'before activation'}) · latest bound ${latestBound ?? '-'} · lastSubmittedQuarter ${lastSubmitted} · gate lastCheckedQuarter ${lastChecked}, steps ${steps} · ${why || 'sender ' + sender.address}`,
 )
 const due = calls.map((c) => ({ ...c, to: c.name === 'submitShares' ? cfg.sra : cfg.swa }))
 if (!due.length) console.log('nothing due')
 
+const iso = new RPC({ api: cfg.rpcUrl, network: isoNetwork(cfg) })
 const failures = []
 for (const call of due) {
   try {
-    const data = encodeFunctionData({ abi, functionName: call.name, args: call.args })
-    try {
-      await pub.call({ to: call.to, data, account: account?.address })
-    } catch (err) {
-      console.log(`${call.key}: not possible now (${revertReason(err)})`)
+    // The exact message that would be sent, run against the current state: a revert comes back as exit code 33 with
+    // the revert data as the return, decoded with the contracts' ABI.
+    const message = {
+      to: fromAddress(call.to, isoNetwork(cfg)).toString(),
+      method: INVOKE_EVM,
+      params: invokeEvmParams(encodeFunctionData({ abi, functionName: call.name, args: call.args })),
+    }
+    const { MsgRct } = await rpc('Filecoin.StateCall', [lotusMessage({ ...message, from: simFrom }), null])
+    if (MsgRct.ExitCode !== 0) {
+      const reason = MsgRct.ExitCode === 33 ? decodeRevert(evmReturnHex(MsgRct.Return)) : `exit code ${MsgRct.ExitCode}`
+      console.log(`${call.key}: not possible now (${reason})`)
       continue
     }
     const waited = head - call.since
@@ -84,37 +92,45 @@ for (const call of due) {
       )
       continue
     }
-    if (!wallet) {
+    if (why) {
       console.log(`${call.key}: would send now (dry run)`)
       continue
     }
 
-    const gas = ((await pub.estimateGas({ account, to: call.to, data })) * 14n) / 10n
-    const fees = await pub.estimateFeesPerGas()
-    const maxCost = gas * fees.maxFeePerGas
-    if (maxCost > MAX_FEE) {
-      const msg = `held back: could cost up to ${formatEther(maxCost)} FIL, above the ${formatEther(MAX_FEE)} FIL cap (crankMaxFeeFil); the next run tries again`
+    // One sender for crank and Claim: never stack a message on one of ours that has not landed yet.
+    const pending = await pendingCount(rpc, sender.address)
+    if (pending > 0) {
+      console.log(`${call.key}: ${sender.address} has ${pending} message(s) pending; the next run tries again`)
+      continue
+    }
+    const m = await prepareMessage(iso, sender.account, message)
+    const fee = maxFee(m)
+    if (fee > MAX_FEE) {
+      const msg = `held back: could cost up to ${fil(fee)} FIL, above the ${fil(MAX_FEE)} FIL cap (crankMaxFeeFil); the next run tries again`
       console.log(`${call.key}: ${msg}`)
       await alert({ severity: 'warn', title: `backup cranker: ${call.key} held back by the fee cap`, text: msg }, cfg)
       continue
     }
-    const hash = await wallet.sendTransaction({
-      to: call.to,
-      data,
-      gas,
-      maxFeePerGas: fees.maxFeePerGas,
-      maxPriorityFeePerGas: fees.maxPriorityFeePerGas,
-    })
-    console.log(`${call.key}: sent ${hash}`)
-    const receipt = await pub.waitForTransactionReceipt({ hash, timeout: RECEIPT_TIMEOUT_MS })
-    console.log(`${call.key}: ${receipt.status} in block ${receipt.blockNumber}`)
-    if (receipt.status !== 'success')
-      throw new Error(`${hash} reverted on chain in block ${receipt.blockNumber} after a passing simulation`)
+    const cid = await pushPrepared(iso, sender.account, m)
+    console.log(`${call.key}: sent ${cid}, max fee ${fil(fee)} FIL`)
+    const landed = await waitForMessage(rpc, cid, LAND_TIMEOUT_MS)
+    if (!landed) {
+      const msg = `${cid} not on chain after ${LAND_TIMEOUT_MS / 60000} minutes; the next run checks again and sends nothing on top of it`
+      console.log(`${call.key}: ${msg}`)
+      await alert({ severity: 'warn', title: `backup cranker: ${call.key} not landed yet`, text: msg }, cfg)
+      continue
+    }
+    const { ExitCode, Return } = landed.receipt
+    if (ExitCode !== 0)
+      throw new Error(
+        `${cid} failed on chain at epoch ${landed.height} after a passing simulation: exit code ${ExitCode}${ExitCode === 33 ? ' ' + decodeRevert(evmReturnHex(Return)) : ''}`,
+      )
+    console.log(`${call.key}: success at epoch ${landed.height}`)
     await alert(
       {
         severity: 'warn',
         title: `backup cranker sent ${call.key}`,
-        text: `the primary cranker had not sent it ${DELAY} epochs after binding · ${hash}`,
+        text: `the primary cranker had not sent it ${DELAY} epochs after binding · ${cid}`,
       },
       cfg,
     )
