@@ -8,13 +8,16 @@ its raw data and message id for that.
 
 - Page: `site/index.html`, a static file that reads the record from this repository and f02 live from the public
   endpoint. Being re-hosted at watchtower.fidl.tech; the original is at https://solsticewatchtower.eth.limo/.
+- Record: the [`data`](https://github.com/fidlabs/solstice-watchtower/tree/data) branch, one folder per network, with
+  the history of every record commit. `main` keeps `site/data/` only as a frozen copy from before the move (December
+  2026); it is no longer updated there.
 - Design history and decisions: [DESIGN.md](DESIGN.md). How each FIP-0118 action can be observed on chain:
   [OBSERVABILITY.md](OBSERVABILITY.md). Scope: https://github.com/filecoin-project/solstice/issues/69
 
 A scheduled workflow (`.github/workflows/read.yml`, every 10 minutes, plus an outside timer) has two jobs:
 
 - **read** (can push, holds no key): the reader appends what landed to `site/data/<network>/records.jsonl` and commits
-  it; `bin/watch.js` then checks the chain for overdue calls and alerts (`submitShares(q)` not landed
+  it to the `data` branch; `bin/watch.js` then checks the chain for overdue calls and alerts (`submitShares(q)` not landed
   `absenceAlertHours` after binding, critical past the backup delay or in the last week of the window; the gate check
   after `gateAlertHours`). Mainnet and calibnet are separate steps: one failing never skips the other.
   On mainnet, `bin/fees.js` then recomputes the FIP-0118 FIL price (Section 2.3) from every Filecoin Pay fee-auction
@@ -66,7 +69,9 @@ claims before epoch 6540000 from transactions decoded on Blockscout; if the job 
 alert names the epochs it could not read. `MIN_LOT` from quarter 2 depends on quarter 1's bound volume, which is not
 computed yet: from quarter 2 claims are marked provisional and use `MIN_LOT_FLOOR`.
 
-Needs Node.js 22 or newer.
+Needs Node.js 22 or newer. The scripts and the page expect the record in `site/data`. `main` holds a frozen copy; the
+current record is on the `data` branch: `git fetch origin data && git archive origin/data | tar -x -C site/data`
+(don't commit the result to `main`).
 
 | Command                                                                           | What it does                                                                                                                    |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |

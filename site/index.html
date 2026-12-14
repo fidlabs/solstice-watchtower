@@ -950,9 +950,10 @@
       // The f02 decoder is the same file the reader uses.
       import { decodeStreamsState, computeWeight as weightNow, fromBase64 } from './lib/f02.js'
 
-      // The repo the scheduled job commits the record to. The page asks it first, so the record is fresh even when
-      // this page was published long ago; the copy bundled next to the page is the fallback.
-      const REPO_RAW = 'https://raw.githubusercontent.com/fidlabs/solstice-watchtower/main/site/'
+      // The data branch of this repo, where the scheduled job commits the record; it holds what is site/data/ here, at
+      // its root. The page asks it first, so the record is fresh even when this page was published long ago; the copy
+      // bundled next to the page (data/) is the fallback.
+      const REPO_RAW = 'https://raw.githubusercontent.com/fidlabs/solstice-watchtower/refs/heads/data/'
       const STALE_MINUTES = 60
       // The email alert service (alerts-service/). Empty: the sign-up form stays hidden. Its ALLOWED_ORIGINS must include
       // the origin this page is served from.
@@ -972,7 +973,9 @@
       }
       const requested = new URLSearchParams(location.search).get('data')
       const dataset = requested in NOTES ? requested : 'mainnet'
-      const dir = `data/${dataset}/`
+      const dir = `${dataset}/`
+      // Where the bundled copy sits next to the page.
+      const BUNDLED = 'data/'
       const $ = (id) => document.getElementById(id)
       const esc = (s) =>
         String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
@@ -1103,9 +1106,9 @@
               .then((x) => ((from = 'the repo'), x))
               .catch((err) => {
                 if (displayedLastRun) throw err
-                return load('')
+                return load(BUNDLED)
               })
-          : load(''))
+          : load(BUNDLED))
         const records = text
           .split('\n')
           .filter(Boolean)
@@ -1142,7 +1145,7 @@
         $('head').innerHTML =
           `last epoch read ${status.lastEpoch} (${utc(epochTime(status.lastEpoch))}) · ` +
           (quarterNow ? `quarter ${quarterNow} now` : 'before activation') +
-          ` · <a href="${dir}records.jsonl">record file</a>`
+          ` · <a href="${BUNDLED}${dir}records.jsonl">record file</a>`
         // The network note is background, not a warning: it sits in the footer. Only warnings (the stopped reader) go on top.
         if (NOTES[dataset]) $('netnote').innerHTML = `<p><b>About this network.</b> ${esc(NOTES[dataset])}</p>`
         $('head').innerHTML +=
