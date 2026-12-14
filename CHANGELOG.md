@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.0](https://github.com/fidlabs/solstice-watchtower/compare/v2.0.1...v2.1.0) (2026-12-14)
+
+
+### Features
+
+* fee-auction alerts for the FIP-0118 FIL price (USDFC and axlUSDC) ([#13](https://github.com/fidlabs/solstice-watchtower/issues/13)) ([63c700b](https://github.com/fidlabs/solstice-watchtower/commit/63c700b893635fdc87840f0fa098c7fe95129e12))
+* write and read the record on the data branch ([#20](https://github.com/fidlabs/solstice-watchtower/issues/20)) ([b981b9d](https://github.com/fidlabs/solstice-watchtower/commit/b981b9dbdd69d0872509ea1014a73ad0489f5006))
+
 ## [2.0.1](https://github.com/fidlabs/solstice-watchtower/compare/v2.0.0...v2.0.1) (2026-12-09)
 
 
