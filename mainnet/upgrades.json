@@ -1,8 +1,8 @@
 {
   "network": "mainnet",
-  "lastRun": "2026-12-14T09:28:43.205Z",
+  "lastRun": "2026-12-14T09:53:57.915Z",
   "source": "https://filfox.info/api/v1/message/list?method=UpgradeSectorQuality, then /message/<cid>/subcalls and /address/<miner>",
-  "unread": 2,
+  "unread": 1,
   "messages": {
     "bafy2bzacebpjxjyvp6xccoolgw7wdslzbxaeb7ity3ubswm7fyij4ugk3xa6w": {
       "height": 6470458,
