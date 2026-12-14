@@ -1,12 +1,16 @@
-# Every 10 minutes: the reader records what landed and commits it, the absence check says what has not landed, then the
-# backup cranker and the Claim keeper run in a separate job that holds the keys but cannot push.
+# Every 10 minutes: the reader records what landed and commits it to the data branch, the absence check says what has
+# not landed, then the backup cranker and the Claim keeper run in a separate job that holds the keys but cannot push.
 #
 #   read    contents: write, no private key. Reads the public endpoints, appends the record, checks for overdue calls,
-#           commits site/data. Each network is its own step and a failure in one never skips the other.
+#           commits site/data to the data branch. Each network is its own step and a failure in one never skips the
+#           other.
 #   backup  contents: read, no git credential, the keys (environment `production`). Runs after `read` (so the Claim
 #           keeper sees the Claims just recorded) whether or not `read` succeeded. Nothing it does depends on a file it
 #           has to save: the crank delay is measured from the binding epoch, the Claim interval from the record.
 #
+# The code comes from main, the record from the data branch into site/data, so the record never lands on main and a
+# merge to main during a run can't refuse the record's push. main still tracks a frozen copy of site/data (the record
+# up to the move to data, 2026-12); the data checkout replaces it on the runner and nothing commits it back to main.
 # Either job fails (red) when one of its steps failed, after all its steps have run. Rules for when it fails: DESIGN.md.
 name: read
 on:
@@ -33,19 +37,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
-      contents: write # to commit the record; this job holds no private key
+      contents: write # to commit the record to the data branch; this job holds no private key
     env:
       # The email alert service (alerts-service/): optional; without it, alerts go to Slack and the log only.
       ALERT_SERVICE_URL: ${{ vars.ALERT_SERVICE_URL }}
       ALERT_SERVICE_TOKEN: ${{ secrets.ALERT_SERVICE_TOKEN }}
       WATCHTOWER_PAGE_URL: ${{ vars.WATCHTOWER_PAGE_URL }}
     steps:
-      # ref: main, not the commit that triggered the run: a run that waited in the concurrency queue must start from the
-      # previous run's push, or its own push is refused (seen 2026-09-28 00:30 UTC, two runs started at the same moment).
-      # The git credential stays on the runner because this job pushes.
+      # Both checkouts take the branch head, not the commit that triggered the run: a run that waited in the concurrency
+      # queue must start from the previous run's push to data (seen 2026-09-28 00:30 UTC, two runs started at the same
+      # moment). The git credential stays on the runner because this job pushes.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: data
+          path: site/data
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
@@ -83,14 +91,15 @@ jobs:
         continue-on-error: true
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
-      - name: Commit the record if it changed
+      - name: Commit the record to the data branch if it changed
         if: ${{ !cancelled() }}
+        working-directory: site/data
         run: |
           git config user.name "watchtower reader"
           git config user.email "actions@users.noreply.github.com"
-          git add site/data/calibnet site/data/mainnet
-          git diff --cached --quiet || git commit -m "record: $(jq -r .lastEpoch site/data/mainnet/status.json)"
-          git push
+          git add calibnet mainnet
+          git diff --cached --quiet || git commit -m "record: $(jq -r .lastEpoch mainnet/status.json)"
+          git push origin HEAD:data
       # watch_* fail when a call is overdue: that is the alert, already sent; the red run makes the Actions tab agree.
       - name: Fail the job if a step failed
         if: ${{ steps.read_mainnet.outcome == 'failure' || steps.watch_mainnet.outcome == 'failure' || steps.fees_mainnet.outcome == 'failure' || steps.read_calibnet.outcome == 'failure' || steps.watch_calibnet.outcome == 'failure' }}
@@ -114,10 +123,16 @@ jobs:
       ALERT_SERVICE_TOKEN: ${{ secrets.ALERT_SERVICE_TOKEN }}
       WATCHTOWER_PAGE_URL: ${{ vars.WATCHTOWER_PAGE_URL }}
     steps:
+      # This job never pushes: no git credential next to the keys.
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          ref: main # the record the read job just pushed
-          persist-credentials: false # this job never pushes; no git credential next to the keys
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: data # the record the read job just pushed: the Claim keeper reads the last Claims from it
+          path: site/data
+          persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
