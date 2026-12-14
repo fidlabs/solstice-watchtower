@@ -64,15 +64,16 @@ step's log.
 ## The record
 
 The record lives on the [`data`](https://github.com/fidlabs/solstice-watchtower/tree/data) branch, one folder per
-network: `mainnet/` and `calibnet/`. Only the `read` job pushes to it. `main` holds only code, so merges to `main` never
-collide with a run.
+network: `mainnet/` and `calibnet/`, with the history of every record commit since the start (split from `main` in
+December 2026). Only the `read` job pushes to it, so merges to `main` never collide with a run. `main` still tracks
+`site/data/` as a frozen copy of the record up to the move; it is no longer updated there.
 
 - Both jobs check out `main` and then `data` into `site/data/`, where the scripts read and write the record (`dataDir`
   in each `config/*.json`).
 - The page fetches the record from `data` when it opens; the copy bundled into the site image is its fallback.
-- To run the scripts or serve the page locally: `git worktree add site/data data`, then `npm run read` or
-  `npm run page`. `site/data/` is ignored on `main`. Don't push local runs to `data`: the next `read` run would start
-  from them.
+- To run the scripts or serve the page locally with the current record: `git fetch origin data` and
+  `git archive origin/data | tar -x -C site/data`, then `npm run read` or `npm run page`. Don't commit the refreshed
+  `site/data/` to `main`, and don't push local runs to `data`: the next `read` run would start from them.
 
 ## Sending wallets
 

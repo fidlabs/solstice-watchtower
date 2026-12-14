@@ -18,6 +18,15 @@ jobs:
         with:
           node-version: 26
           cache: npm
+      # main keeps site/data/ as a frozen copy of the record (the live record is on the data branch). FilOzone's main
+      # deletes it and ignores it, so a sync merge that takes their side by mistake fails here instead of landing.
+      - name: The frozen record stays on main
+        run: |
+          for f in calibnet/alerts.json calibnet/records.jsonl calibnet/status.json \
+                   mainnet/alerts.json mainnet/fees.json mainnet/records.jsonl mainnet/status.json; do
+            test -f "site/data/$f" || { echo "::error::site/data/$f is missing"; exit 1; }
+          done
+          if grep -qE '^/?site/data/?$' .gitignore; then echo "::error::.gitignore ignores site/data"; exit 1; fi
       - run: npm ci
       - run: for f in bin/*.js lib/*.js site/lib/*.js; do node --check "$f"; done
       - run: npm run lint:check

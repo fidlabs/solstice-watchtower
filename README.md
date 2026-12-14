@@ -8,8 +8,9 @@ its raw data and message id for that.
 
 - Page: `site/index.html`, a static file that reads the record from this repository and f02 live from the public
   endpoint. Hosted at https://watchtower.fidl.tech; FilOzone's copy is at https://solsticewatchtower.eth.limo/.
-- Record: the [`data`](https://github.com/fidlabs/solstice-watchtower/tree/data) branch, one folder per network. `main`
-  holds only code.
+- Record: the [`data`](https://github.com/fidlabs/solstice-watchtower/tree/data) branch, one folder per network, with
+  the history of every record commit. `main` keeps `site/data/` only as a frozen copy from before the move (December
+  2026); it is no longer updated there.
 - Design history and decisions: [DESIGN.md](DESIGN.md). How each FIP-0118 action can be observed on chain:
   [OBSERVABILITY.md](OBSERVABILITY.md). Scope: https://github.com/filecoin-project/solstice/issues/69
 
@@ -72,8 +73,9 @@ computed yet: from quarter 2 claims are marked provisional and use `MIN_LOT_FLOO
 
 How to keep it running (the record, the sender wallets, Slack): [OPERATIONS.md](OPERATIONS.md).
 
-Needs Node.js 22 or newer. The scripts and the page expect the record in `site/data`: after cloning, run
-`git worktree add site/data data`.
+Needs Node.js 22 or newer. The scripts and the page expect the record in `site/data`. `main` holds a frozen copy; the
+current record is on the `data` branch: `git fetch origin data && git archive origin/data | tar -x -C site/data`
+(don't commit the result to `main`).
 
 | Command                                                                           | What it does                                                                                                                    |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |

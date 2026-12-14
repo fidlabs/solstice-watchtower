@@ -8,8 +8,9 @@
 #           Claim keeper sees the Claims just recorded) whether or not `read` succeeded. Nothing it does depends on a
 #           file it has to save: the crank delay is measured from the binding epoch, the Claim interval from the record.
 #
-# The code comes from main, the record from the data branch into site/data (gitignored on main), so the record never
-# lands on main and a merge to main during a run can't refuse the record's push.
+# The code comes from main, the record from the data branch into site/data, so the record never lands on main and a
+# merge to main during a run can't refuse the record's push. main still tracks a frozen copy of site/data (the record
+# up to the move to data, 2026-12); the data checkout replaces it on the runner and nothing commits it back to main.
 # Either job fails (red) when one of its steps failed, after all its steps have run. Rules for when it fails: DESIGN.md.
 name: read
 on:

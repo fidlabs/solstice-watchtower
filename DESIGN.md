@@ -352,8 +352,9 @@ height 6531055) replayed on Glif with `Filecoin.StateReplay` gave the same 2.81 
    the PDP explorer (`pdp.filecoin.cloud`): fixed page files, data fetched by the browser on load (there from
    a Goldsky index; checked 2026-09-18 by listing the page's requests). Known delay: up to about 65 minutes
    (hourly runs, plus a 5-minute cache on raw files, `cache-control: max-age=300`).
-   The record has its own branch so that `main` holds only code: every change to `main` goes through a PR, and
-   a merge to `main` during a run can't refuse the run's push.
+   The record has its own branch so that record commits stay off `main`: every change to `main` goes through a PR,
+   and a merge to `main` during a run can't refuse the run's push. In the fidlabs fork `main` still tracks
+   `site/data/` as a frozen copy from before the move (December 2026).
    Rejected for now: re-uploading the whole folder on every change and re-pointing a name (ENS or a domain)
    to the newest CID. It adds the upload time and the gateway lag to the delay, needs a name someone has to
    give us and two secrets in CI, and none of the team's explorers works that way. It stays the later option
