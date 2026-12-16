@@ -485,7 +485,9 @@ test('rpc: a rate limit is retried (5 tries, longer waits); any other error from
     }
     return () => calls
   }
-  const limit = { body: { jsonrpc: '2.0', id: 1, error: { code: -32000, message: 'You have exceeded the free rate limit' } } }
+  const limit = {
+    body: { jsonrpc: '2.0', id: 1, error: { code: -32000, message: 'You have exceeded the free rate limit' } },
+  }
   const ok = { body: { jsonrpc: '2.0', id: 1, result: 'head' } }
   try {
     const rpc = makeRpc('http://node.test/rpc/v1')
