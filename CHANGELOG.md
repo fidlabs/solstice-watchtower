@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.1](https://github.com/fidlabs/solstice-watchtower/compare/v2.2.0...v2.2.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* retry RPC calls that hit a rate limit ([12ecca0](https://github.com/fidlabs/solstice-watchtower/commit/12ecca0fbd727885f97876afbba7e0375eabda19))
+
 ## [2.2.0](https://github.com/fidlabs/solstice-watchtower/compare/v2.1.0...v2.2.0) (2026-12-14)
 
 
