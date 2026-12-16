@@ -4,7 +4,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import * as dagCbor from '@ipld/dag-cbor'
 import { encodeFunctionData, encodeErrorResult } from 'viem'
-import { quarterOf, quarterStart, bindingEpoch, dueCalls } from '../lib/chain.js'
+import { quarterOf, quarterStart, bindingEpoch, dueCalls, makeRpc } from '../lib/chain.js'
 import {
   decodeActorEvent,
   decodeStreamsState,
@@ -467,6 +467,55 @@ test('slack outbox: a failed post is kept in status.slackPending and sent first 
   assert.deepEqual(status.slackPending, [])
   delete process.env.SLACK_WEBHOOK
   global.fetch = realFetch
+})
+
+test('rpc: a rate limit is retried (5 tries, longer waits); any other error from the node is not (mock node)', async () => {
+  const realFetch = global.fetch
+  const realSetTimeout = global.setTimeout
+  const waits = []
+  global.setTimeout = (fn, ms) => (waits.push(ms), fn()) // no real waiting: only the delays asked for are kept
+  const node = (answers) => {
+    let calls = 0
+    global.fetch = async () => {
+      // a node error, which ends any retry loop: a runaway loop fails the test instead of hanging it
+      if (calls >= 10) throw Object.assign(new Error('runaway retry loop'), { rpc: {} })
+      const a = answers[Math.min(calls++, answers.length - 1)]
+      if (a instanceof Error) throw a
+      return { status: a.status ?? 200, json: async () => a.body }
+    }
+    return () => calls
+  }
+  const limit = { body: { jsonrpc: '2.0', id: 1, error: { code: -32000, message: 'You have exceeded the free rate limit' } } }
+  const ok = { body: { jsonrpc: '2.0', id: 1, result: 'head' } }
+  try {
+    const rpc = makeRpc('http://node.test/rpc/v1')
+
+    // JSON-RPC error with a rate limit message, twice: the third try answers
+    let calls = node([limit, limit, ok])
+    assert.equal(await rpc('Filecoin.ChainHead'), 'head')
+    assert.equal(calls(), 3)
+    assert.deepEqual(waits.splice(0), [3000, 6000])
+
+    // HTTP 429 with a body that is not JSON, every time: five tries, then the error goes out
+    calls = node([{ status: 429, body: undefined }])
+    await assert.rejects(rpc('Filecoin.ChainHead'), /HTTP 429/)
+    assert.equal(calls(), 5)
+    assert.deepEqual(waits.splice(0), [3000, 6000, 9000, 12000])
+
+    // any other error from the node: no retry
+    calls = node([{ body: { jsonrpc: '2.0', id: 1, error: { code: 1, message: 'actor not found' } } }])
+    await assert.rejects(rpc('Filecoin.StateGetActor'), /actor not found/)
+    assert.equal(calls(), 1)
+    assert.deepEqual(waits.splice(0), [])
+
+    // a network error after three rate limits stops at once (it used to loop for ever: attempt === 3 never matched)
+    calls = node([limit, limit, limit, new Error('fetch failed')])
+    await assert.rejects(rpc('Filecoin.ChainHead'), /fetch failed/)
+    assert.equal(calls(), 4)
+  } finally {
+    global.fetch = realFetch
+    global.setTimeout = realSetTimeout
+  }
 })
 
 test('backup cranker: what is due comes from chain state and the binding epoch alone', () => {
