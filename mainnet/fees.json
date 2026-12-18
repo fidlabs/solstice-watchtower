@@ -1,5 +1,5 @@
 {
- "lastEpoch": 6641500,
+ "lastEpoch": 6641620,
  "seededFrom": "Blockscout (filecoin.blockscout.com) transaction inputs, decoded; epochs 6470280-6539999 predate the node trace lookback; epochs 6574112-6582427 (one claim, tx 0x1fb355b6…, 2026-11-25) also from Blockscout: they fell out of the node's trace lookback while the check was not yet running",
  "pricing": {
   "seed": [
@@ -456,6 +456,27 @@
    "available": "6589461",
    "partial": false,
    "minPrice": "24520645308902086",
+   "overpaid": false,
+   "status": "outside band"
+  },
+  {
+   "epoch": 6641549,
+   "time": "2026-12-18T00:14:30.000Z",
+   "quarter": 1,
+   "tx": "0x013a138567ed7a7ff45cf310358b35e95837409e84095c174446ba9a4a9856e2",
+   "pos": 0,
+   "contract": "0x23b1e018f08bb982348b15a86ee926eebf7f4daa",
+   "token": "0xeb466342c4d449bc9f53a865d5cb90586f405215",
+   "symbol": "axlUSDC",
+   "lot": "133565909",
+   "fil": "28910551964608821",
+   "claimer": "0x81f6A8aA5F7323D76d233946FD52cd3879b81608",
+   "sender": "0x81f6a8aa5f7323d76d233946fd52cd3879b81608",
+   "usd": "133565909000000000000",
+   "unknownClaimer": false,
+   "available": "133565909",
+   "partial": false,
+   "minPrice": "28906576192852149",
    "overpaid": false,
    "status": "outside band"
   }
@@ -6665,6 +6686,16 @@
    "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
    "from": "0x305025D07c1DEe47F25a4990179eFf2becddCA0B",
    "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3580": {
+   "token": "0xeb466342c4d449bc9f53a865d5cb90586f405215",
+   "from": "0x34f143468CAF0961f0b700aB3A07b20963166719",
+   "operator": "0xE1Ee0a4c050db89882Feabffd421085084BbDe4e"
+  },
+  "3581": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x305025D07c1DEe47F25a4990179eFf2becddCA0B",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
   }
  },
  "bindingsSeen": [
@@ -6693,19 +6724,19 @@
    "decimals": 6
   }
  },
- "lastRun": "2026-12-17T23:53:14.769Z",
+ "lastRun": "2026-12-18T00:53:29.431Z",
  "status": {
   "USDFC": {
-   "potUsd": 0.33566684423906334,
-   "auctionPriceFil": 1.7662339758268066,
-   "wholePotUsdPerFil": 0.190046,
+   "potUsd": 0.33890604772031147,
+   "auctionPriceFil": 1.7517194184448885,
+   "wholePotUsdPerFil": 0.19347,
    "lastPrintUsdPerFil": 0.470236
   },
   "axlUSDC": {
-   "potUsd": 0.093547,
-   "auctionPriceFil": 0.028994169603352767,
-   "wholePotUsdPerFil": 3.226407,
-   "lastPrintUsdPerFil": 268.694185
+   "potUsd": 0,
+   "auctionPriceFil": 0.11502360527766885,
+   "wholePotUsdPerFil": 0,
+   "lastPrintUsdPerFil": 4619.970907
   },
   "referenceUsdPerFil": 1497.879433
  }
