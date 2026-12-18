@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.2](https://github.com/fidlabs/solstice-watchtower/compare/v2.2.1...v2.2.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* bump Node to 26.15.1 ([#24](https://github.com/fidlabs/solstice-watchtower/issues/24)) ([deedb6e](https://github.com/fidlabs/solstice-watchtower/commit/deedb6e122fcc73bee6112898f60fee4ad691822))
+
 ## [2.2.1](https://github.com/fidlabs/solstice-watchtower/compare/v2.2.0...v2.2.1) (2026-12-16)
 
 
