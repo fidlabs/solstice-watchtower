@@ -1,5 +1,5 @@
 {
- "lastEpoch": 6644198,
+ "lastEpoch": 6644260,
  "seededFrom": "Blockscout (filecoin.blockscout.com) transaction inputs, decoded; epochs 6470280-6539999 predate the node trace lookback; epochs 6574112-6582427 (one claim, tx 0x1fb355b6…, 2026-11-25) also from Blockscout: they fell out of the node's trace lookback while the check was not yet running",
  "pricing": {
   "seed": [
@@ -521,6 +521,27 @@
    "minPrice": "406277558661970325",
    "overpaid": false,
    "status": "outside band"
+  },
+  {
+   "epoch": 6644249,
+   "time": "2026-12-18T22:44:30.000Z",
+   "quarter": 1,
+   "tx": "0xa2045b0eb9b9241a0f7bd83edf5660c51bfcbe03530d003063363aa9c4b00aa7",
+   "pos": 0,
+   "contract": "0x23b1e018f08bb982348b15a86ee926eebf7f4daa",
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "symbol": "USDFC",
+   "lot": "3625165049579227983",
+   "fil": "1468968496190138010",
+   "claimer": "0x81f6A8aA5F7323D76d233946FD52cd3879b81608",
+   "sender": "0xca11bde05977b3631167028862be2a173976ca11",
+   "usd": "3625165049579227983",
+   "unknownClaimer": false,
+   "available": "367594769549942995",
+   "partial": false,
+   "minPrice": "1462517866895467043",
+   "overpaid": false,
+   "status": "outside band"
   }
  ],
  "rails": {
@@ -699,6 +720,11 @@
    "from": "0x3E4E5f067cfdA2F16Aade21912B8324c3D9624F8",
    "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
   },
+  "186": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x3E4E5f067cfdA2F16Aade21912B8324c3D9624F8",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
   "188": {
    "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
    "from": "0x3E4E5f067cfdA2F16Aade21912B8324c3D9624F8",
@@ -737,6 +763,41 @@
   "239": {
    "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
    "from": "0xB23C210A37989a36C4361dFc42FeC4011AfA85b9",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "240": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xF557909631DEa5fB147fb8cfe6c8dbbb1cab60F6",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "241": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x4596e00b95C4963b0Adb6C73b1B91Da4d2002040",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "242": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x8a3F485c0daDBb12e99eDdBd64Ef9e603fC81A8f",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "243": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xE713EbFE8277A5c83C375557C71f1Ccb71091873",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "244": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x3D0fb1eeC9Be99c9108FC3EC208f0D474E1B83dB",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "245": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x3F72f8d40A819b2F9F1dc791C5A38f7Fb4EE517D",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "246": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xe6aB4aca93020dDa853cEB54285D23A82F6f3CCD",
    "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
   },
   "257": {
@@ -6801,18 +6862,18 @@
    "decimals": 6
   }
  },
- "lastRun": "2026-12-18T22:22:22.717Z",
+ "lastRun": "2026-12-18T22:53:23.236Z",
  "status": {
   "USDFC": {
-   "potUsd": 0.365969769549943,
-   "auctionPriceFil": 1.467151386405696,
-   "wholePotUsdPerFil": 0.249442,
-   "lastPrintUsdPerFil": 0.470236
+   "potUsd": 0.002038469790714194,
+   "auctionPriceFil": 5.843638561772753,
+   "wholePotUsdPerFil": 0.000348,
+   "lastPrintUsdPerFil": 2.46783
   },
   "axlUSDC": {
-   "potUsd": 0.050547,
-   "auctionPriceFil": 1.541407055724297,
-   "wholePotUsdPerFil": 0.032792,
+   "potUsd": 0.051938,
+   "auctionPriceFil": 1.5348494016500176,
+   "wholePotUsdPerFil": 0.033839,
    "lastPrintUsdPerFil": 27.729777
   },
   "referenceUsdPerFil": 1497.879433
