@@ -1,6 +1,6 @@
 {
   "network": "mainnet",
-  "lastRun": "2026-12-19T00:54:39.980Z",
+  "lastRun": "2026-12-19T01:27:54.772Z",
   "source": "https://filfox.info/api/v1/message/list?method=UpgradeSectorQuality, then /message/<cid>/subcalls and /address/<miner>",
   "unread": 1,
   "messages": {
