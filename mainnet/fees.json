@@ -1,5 +1,5 @@
 {
- "lastEpoch": 6652901,
+ "lastEpoch": 6653020,
  "seededFrom": "Blockscout (filecoin.blockscout.com) transaction inputs, decoded; epochs 6470280-6539999 predate the node trace lookback; epochs 6574112-6582427 (one claim, tx 0x1fb355b6…, 2026-11-25) also from Blockscout: they fell out of the node's trace lookback while the check was not yet running",
  "pricing": {
   "seed": [
@@ -7074,6 +7074,66 @@
    "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
    "from": "0x8f160dDdb98A7DFD08ffFcBEe2009AAd8b96998b",
    "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3637": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x1c103692Fa4A9731dd16a406D380818dAF2f1b44",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3638": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x02f34B8Dc05463F699CeB80D05d48EFd760449D1",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3639": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x8f160dDdb98A7DFD08ffFcBEe2009AAd8b96998b",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3640": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x732F3cc4b4281923f26C88CA4d3e26fe518F1cc2",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3641": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xA0bCb21399e34A158828A067644A000a48E33Da6",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3642": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xab5e44e17a24a0e5ef6B2bF435A3f32d858d4e2a",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3643": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xdc3d4d3042896614Db9D70dce935d0e7B748c715",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3644": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x6d46D391efeCe6b19e1F06a89F2C36AbC2a4d51E",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3645": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x6d46D391efeCe6b19e1F06a89F2C36AbC2a4d51E",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3646": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x3fA4A287260a182774f40152807D3A1270d025cF",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3647": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0x6d46D391efeCe6b19e1F06a89F2C36AbC2a4d51E",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
+  },
+  "3648": {
+   "token": "0x80b98d3aa09ffff255c3ba4a241111ff1262f045",
+   "from": "0xdc3d4d3042896614Db9D70dce935d0e7B748c715",
+   "operator": "0x8408502033C418E1bbC97cE9ac48E5528F371A9f"
   }
  },
  "bindingsSeen": [
@@ -7102,18 +7162,18 @@
    "decimals": 6
   }
  },
- "lastRun": "2026-12-21T22:53:47.467Z",
+ "lastRun": "2026-12-21T23:53:23.001Z",
  "status": {
   "USDFC": {
-   "potUsd": 0.80463125650543,
-   "auctionPriceFil": 3.2257282053361234,
-   "wholePotUsdPerFil": 0.249441,
+   "potUsd": 0.8837975929163897,
+   "auctionPriceFil": 3.1994398170665272,
+   "wholePotUsdPerFil": 0.276235,
    "lastPrintUsdPerFil": 2.46783
   },
   "axlUSDC": {
    "potUsd": 0.326256,
-   "auctionPriceFil": 0.8472473020890899,
-   "wholePotUsdPerFil": 0.385077,
+   "auctionPriceFil": 0.8403425771340112,
+   "wholePotUsdPerFil": 0.388241,
    "lastPrintUsdPerFil": 27.729777
   },
   "referenceUsdPerFil": 1497.879433
