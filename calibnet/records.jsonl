@@ -4791,3 +4791,5 @@
 {"kind":"read","epoch":4365559,"time":"2026-12-26T13:52:30.000Z","quarter":90,"source":"SRA","name":"SRA fpvOf(89, 0x72ad7C4d27fC9C2bDF8fde34ddd9BcbE34648AF3)","fields":{"fpv":{"usd":"0"}}}
 {"kind":"read","epoch":4365559,"time":"2026-12-26T13:52:30.000Z","quarter":90,"source":"SRA","name":"SRA fpvOf(89, 0x22B1a2668fbFcb38AaD33E2d1e0b157216a22421)","fields":{"fpv":{"usd":"0"}}}
 {"kind":"read","epoch":4366279,"time":"2026-12-26T19:52:30.000Z","quarter":90,"source":"SRA","name":"SRA aggregatedFilecoinPayVolume(89)","fields":{"usd":"0"}}
+{"kind":"message","epoch":4366366,"time":"2026-12-26T20:36:00.000Z","quarter":90,"source":"SRA","name":"submitShares","fields":{"q":"89"},"from":"0xff000000000000000000000000000000000312ea","ok":true,"tx":"0xaa436ed4ea45072ef9ce5c3edf78537642c7a66180d9933614a904e6c7b88c44","raw":{"input":"0x6e78e1d50000000000000000000000000000000000000000000000000000000000000059"}}
+{"kind":"read","epoch":4366399,"time":"2026-12-26T20:52:30.000Z","quarter":90,"source":"balance","name":"balance of sender (FilOz watchtower)","fields":{"address":"t1njhcrrzo6sggv36oxe5dk6errbt7oee6dp5snba","attoFil":"204999733648837969226"}}
