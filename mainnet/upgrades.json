@@ -1,6 +1,6 @@
 {
   "network": "mainnet",
-  "lastRun": "2026-12-29T07:54:48.997Z",
+  "lastRun": "2026-12-29T08:54:50.465Z",
   "source": "https://filfox.info/api/v1/message/list?method=UpgradeSectorQuality, then /message/<cid>/subcalls and /address/<miner>",
   "unread": 1,
   "messages": {
@@ -3947,6 +3947,14 @@
       "exitCode": 0,
       "qapDeltaBytes": "14534169329664",
       "pledgeDeltaAttoFil": "123362400250967314561"
+    },
+    "bafy2bzaceao7ggsww3jojqybddou4tz3ergbszwxvrczhy7t4kdd4shhup5sk": {
+      "height": 6674266,
+      "time": "2026-12-29T08:53:00.000Z",
+      "miner": "f01104909",
+      "exitCode": 0,
+      "qapDeltaBytes": "16698832846848",
+      "pledgeDeltaAttoFil": "140954812403770037260"
     }
   },
   "miners": {
