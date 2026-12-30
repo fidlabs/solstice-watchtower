@@ -4850,3 +4850,4 @@
 {"kind":"read","epoch":4377081,"time":"2026-12-30T13:53:30.000Z","quarter":94,"source":"SRA","name":"SRA fpvOf(93, 0xfF0000000000000000000000000000000000005a)","fields":{"fpv":{"usd":"0"}}}
 {"kind":"read","epoch":4377081,"time":"2026-12-30T13:53:30.000Z","quarter":94,"source":"SRA","name":"SRA fpvOf(93, 0x72ad7C4d27fC9C2bDF8fde34ddd9BcbE34648AF3)","fields":{"fpv":{"usd":"0"}}}
 {"kind":"read","epoch":4377081,"time":"2026-12-30T13:53:30.000Z","quarter":94,"source":"SRA","name":"SRA fpvOf(93, 0x22B1a2668fbFcb38AaD33E2d1e0b157216a22421)","fields":{"fpv":{"usd":"0"}}}
+{"kind":"read","epoch":4377784,"time":"2026-12-30T19:45:00.000Z","quarter":94,"source":"SRA","name":"SRA aggregatedFilecoinPayVolume(93)","fields":{"usd":"0"}}
